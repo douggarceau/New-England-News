@@ -1,16 +1,6 @@
 {
- "asof": "2026-11-28T10:00:00-05:00",
+ "asof": "2026-11-29T12:00:00-05:00",
  "items": [
-  {
-   "h": "Boston Today and Tonight: Gershwin, Botti and Bonobo",
-   "sum": "Tonight's picks: the Boston Symphony Orchestra's Gershwin and Respighi at 8:00 PM, Chris Botti at 8:00 PM and Bonobo at 7:00 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=today-and-tonight-2026-11-28",
-   "story": "today-and-tonight-2026-11-28",
-   "town": "Boston",
-   "date": "2026-11-28",
-   "rank": 1
-  },
   {
    "h": "Boston Ballet's 'Nutcracker' Returns to the Opera House Nov. 27",
    "sum": "Mikko Nissinen's holiday staple opens the day after Thanksgiving and runs through New Year's Eve.",
@@ -19,38 +9,6 @@
    "story": "boston-ballet-nutcracker-2026",
    "town": "Downtown",
    "date": "2026-11-26",
-   "rank": 2
-  },
-  {
-   "h": "Handel and Haydn's Messiah at Symphony Hall, Nov. 27-29",
-   "sum": "Harry Christophers leads the Handel and Haydn Society in its 173rd annual Messiah Nov. 27, 28 and 29 at Symphony Hall, Boston.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=handel-haydn-messiah-symphony-hall-2026",
-   "story": "handel-haydn-messiah-symphony-hall-2026",
-   "town": "Back Bay",
-   "date": "2026-11-27",
-   "rank": 2
-  },
-  {
-   "h": "Copley Square Lights Its Tree and Reopens the Park, Nov. 30",
-   "sum": "Monday, Nov. 30, from 5:00 to 6:00 PM at 560 Boylston Street, with arts and crafts, Santa and Rudolph, and music from the Boston Children's Chorus.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=copley-square-tree-lighting-2026",
-   "story": "copley-square-tree-lighting-2026",
-   "lead": true,
-   "town": "Back Bay",
-   "date": "2026-11-28",
-   "rank": 2
-  },
-  {
-   "h": "Thibaudet Plays Gershwin as Yamada Leads Respighi at Symphony Hall",
-   "sum": "Friday, Nov. 27, at 1:30 p.m. and Saturday, Nov. 28, at 8:00 p.m. at Symphony Hall, 301 Massachusetts Ave., Back Bay.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=bso-gershwin-respighi-fountains-of-rome-2026",
-   "story": "bso-gershwin-respighi-fountains-of-rome-2026",
-   "box": true,
-   "town": "Back Bay",
-   "date": "2026-11-28",
    "rank": 2
   },
   {
@@ -92,16 +50,6 @@
    "town": "Back Bay",
    "date": "2026-11-28",
    "rank": 3
-  },
-  {
-   "h": "Boston Tuba Christmas Brings Brass to The Steps Plaza, Nov. 28",
-   "sum": "Saturday, November 28, from 12:30 to 1:30 PM at The Steps Plaza in Downtown Boston, with a festive tuba and brass program.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-tuba-christmas-steps-plaza-2026",
-   "story": "boston-tuba-christmas-steps-plaza-2026",
-   "town": "Downtown Crossing",
-   "date": "2026-11-26",
-   "rank": 4
   },
   {
    "h": "The Book of Esther in the Age of Rembrandt at the Gardner",
@@ -201,6 +149,38 @@
    "town": "Boston",
    "date": "2026-11-26",
    "rank": 9
+  },
+  {
+   "h": "Copley Square Lights Its Tree and Reopens the Park, Nov. 30",
+   "sum": "Monday, Nov. 30, from 5:00 to 6:00 PM at 560 Boylston Street, with arts and crafts, Santa and Rudolph, and music from the Boston Children's Chorus.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=copley-square-tree-lighting-2026",
+   "story": "copley-square-tree-lighting-2026",
+   "lead": true,
+   "town": "Copley Square",
+   "date": "2026-11-29",
+   "rank": 1
+  },
+  {
+   "h": "Handel and Haydn's Messiah at Symphony Hall, Nov. 27-29",
+   "sum": "Harry Christophers leads the Handel and Haydn Society in its 173rd annual Messiah Nov. 27, 28 and 29 at Symphony Hall, Boston.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=handel-haydn-messiah-symphony-hall-2026",
+   "story": "handel-haydn-messiah-symphony-hall-2026",
+   "box": true,
+   "town": "Back Bay",
+   "date": "2026-11-29",
+   "rank": 2
+  },
+  {
+   "h": "ICA Boston Turns 90 With a Look Back at Its Own Exhibitions",
+   "sum": "Nine chronological mini-shows recreate landmark ICA exhibitions, through March 7.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=ica-boston-90-years-2026",
+   "story": "ica-boston-90-years-2026",
+   "town": "Seaport",
+   "date": "2026-11-29",
+   "rank": 3
   }
  ]
 }
