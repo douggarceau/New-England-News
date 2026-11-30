@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-29T12:00:00-05:00",
+ "asof": "2026-11-30T07:35:00-05:00",
  "items": [
   {
    "h": "Boston Ballet's 'Nutcracker' Returns to the Opera House Nov. 27",
@@ -10,16 +10,6 @@
    "town": "Downtown",
    "date": "2026-11-26",
    "rank": 2
-  },
-  {
-   "h": "Holiday Pops 2026: 41 Shows, Symphony Hall Dec. 3-28",
-   "sum": "The Boston Pops' holiday season adds a Muppet movie night and a sensory-friendly concert; tickets are on sale now.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=holiday-pops-2026-symphony-hall",
-   "story": "holiday-pops-2026-symphony-hall",
-   "town": "Back Bay",
-   "date": "2026-11-26",
-   "rank": 3
   },
   {
    "h": "Boston Baroque Rings In the New Year at Sanders Theatre",
@@ -151,28 +141,6 @@
    "rank": 9
   },
   {
-   "h": "Copley Square Lights Its Tree and Reopens the Park, Nov. 30",
-   "sum": "Monday, Nov. 30, from 5:00 to 6:00 PM at 560 Boylston Street, with arts and crafts, Santa and Rudolph, and music from the Boston Children's Chorus.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=copley-square-tree-lighting-2026",
-   "story": "copley-square-tree-lighting-2026",
-   "lead": true,
-   "town": "Copley Square",
-   "date": "2026-11-29",
-   "rank": 1
-  },
-  {
-   "h": "Handel and Haydn's Messiah at Symphony Hall, Nov. 27-29",
-   "sum": "Harry Christophers leads the Handel and Haydn Society in its 173rd annual Messiah Nov. 27, 28 and 29 at Symphony Hall, Boston.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=handel-haydn-messiah-symphony-hall-2026",
-   "story": "handel-haydn-messiah-symphony-hall-2026",
-   "box": true,
-   "town": "Back Bay",
-   "date": "2026-11-29",
-   "rank": 2
-  },
-  {
    "h": "ICA Boston Turns 90 With a Look Back at Its Own Exhibitions",
    "sum": "Nine chronological mini-shows recreate landmark ICA exhibitions, through March 7.",
    "outlet": "The Boston Rambler",
@@ -181,6 +149,38 @@
    "town": "Seaport",
    "date": "2026-11-29",
    "rank": 3
+  },
+  {
+   "h": "Copley Square Lights Its Tree and Reopens the Park, Nov. 30",
+   "sum": "Monday, Nov. 30, from 5:00 to 6:00 PM at 560 Boylston Street, with arts and crafts, Santa and Rudolph, and music from the Boston Children's Chorus.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=copley-square-tree-lighting-2026",
+   "story": "copley-square-tree-lighting-2026",
+   "lead": true,
+   "town": "Back Bay",
+   "date": "2026-11-30",
+   "rank": 2
+  },
+  {
+   "h": "Holiday Pops 2026: 41 Shows, Symphony Hall Dec. 3-28",
+   "sum": "The Boston Pops' holiday season adds a Muppet movie night and a sensory-friendly concert; tickets are on sale now.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=holiday-pops-2026-symphony-hall",
+   "story": "holiday-pops-2026-symphony-hall",
+   "box": true,
+   "town": "Boston",
+   "date": "2026-11-30",
+   "rank": 2
+  },
+  {
+   "h": "Boston Today and Tonight: Copley Tree Lighting, A Sinatra Christmas",
+   "sum": "Monday, November 30: the Copley Square tree lighting at 5:00 PM and A Sinatra Christmas at City Winery Boston at 7:30 PM lead the evening in Back Bay and the West End.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-11-30",
+   "story": "today-and-tonight-2026-11-30",
+   "town": "Boston",
+   "date": "2026-11-30",
+   "rank": 1
   }
  ]
 }
