@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://thebostonrambler.com/sitemap.xml
+Sitemap: https://thebostonrambler.com/news-sitemap.xml
