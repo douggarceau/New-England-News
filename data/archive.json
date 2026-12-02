@@ -3559,5 +3559,46 @@
    "hyde park branch library boston",
    "lower mills library"
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-01",
+  "topic": "family",
+  "date": "2026-12-01",
+  "until": "2026-12-01",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Holiday Variety at Passim, Sasha Alex Sloan",
+  "dek": "Tonight: The Mainliners at The Rockwell at 7:00 PM, Love Has Come at Club Passim at 8:00 PM and Sasha Alex Sloan at Brighton Music Hall at 8:00 PM.",
+  "body": [
+   "Boston has a quiet Tuesday night, with holiday variety at Club Passim in Cambridge, rock in Somerville and Allston, and a metal show at MGM Music Hall at Fenway. Here is what is on the calendar for tonight.",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, for grown-ups\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"7 PM\", \"Sabaton: Legends on Tour at MGM Music Hall at Fenway\", \"MGM Music Hall at Fenway, Fenway\"], [\"7 PM\", \"The Mainliners at The Rockwell\", \"The Rockwell, Somerville\"], [\"8 PM\", \"Love Has Come: A Holiday Variety Show at Club Passim\", \"Club Passim, Cambridge\"], [\"8 PM\", \"Sasha Alex Sloan: And The Crowd Goes Mild Tour ft Macy Todd at Brighton Music Hall\", \"Brighton Music Hall, Allston\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "MGM Music Hall at Fenway",
+    "title": "Sabaton: Legends on Tour",
+    "date": "2026-12-01",
+    "url": "https://www.ticketmaster.com/sabaton-legends-on-tour-boston-massachusetts-12-01-2026/event/010063270E5C8C0A"
+   },
+   {
+    "outlet": "The Rockwell",
+    "title": "The Mainliners",
+    "date": "2026-12-01",
+    "url": "https://therockwell.org/calendar/the-mainliners/"
+   },
+   {
+    "outlet": "Club Passim",
+    "title": "Love Has Come: A Holiday Variety Show",
+    "date": "2026-12-01",
+    "url": "https://www.passim.org/live-music/events/love-has-come-a-holiday-variety-show/"
+   },
+   {
+    "outlet": "Brighton Music Hall",
+    "title": "Sasha Alex Sloan: And The Crowd Goes Mild Tour ft Macy Todd",
+    "date": "2026-12-01",
+    "url": "https://www.ticketmaster.com/sasha-alex-sloan-and-the-crowd-boston-massachusetts-12-01-2026/event/0100653EE3C72939"
+   }
+  ]
  }
 ]
