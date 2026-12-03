@@ -3600,5 +3600,46 @@
     "url": "https://www.ticketmaster.com/sasha-alex-sloan-and-the-crowd-boston-massachusetts-12-01-2026/event/0100653EE3C72939"
    }
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-02",
+  "topic": "family",
+  "date": "2026-12-02",
+  "until": "2026-12-02",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Hooly J Chan, Kat Wallace, Genevieve Artadi",
+  "dek": "Hooly J Chan at The Rockwell at 7:00 PM, Shep Rose at City Winery at 7:30 PM, and Kat Wallace and Steven Manwaring at Club Passim at 8:00 PM.",
+  "body": [
+   "Wednesday night in Boston runs on live music and a few sit-down shows. Below are the picks with listed start times, all taken from each venue's own listing.",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, for grown-ups\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"7 PM\", \"Hooly J Chan Full Band and Jessye DeSilva\", \"The Rockwell, Somerville\"], [\"7:30 PM\", \"Shep Rose\", \"City Winery Boston, West End\"], [\"8 PM\", \"Kat Wallace & Steven Manwaring perform Time (The Revelator)\", \"Club Passim, Cambridge\"], [\"8 PM\", \"Genevieve Artadi ft. Louis Cole & Chiquita Magic\", \"Brighton Music Hall, Allston\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "The Rockwell",
+    "title": "Hooly J Chan",
+    "date": "Dec 2, 2026",
+    "url": "https://therockwell.org/calendar/hooly-j-chan/"
+   },
+   {
+    "outlet": "City Winery Boston",
+    "title": "Shep Rose",
+    "date": "Dec 2, 2026",
+    "url": "https://tickets.citywinery.com/event/shep-rose-nothing-in-moderation-unfiltered-live-6nia4k"
+   },
+   {
+    "outlet": "Club Passim",
+    "title": "Kat Wallace and Steven Manwaring",
+    "date": "Dec 2, 2026",
+    "url": "https://www.passim.org/live-music/events/kat-wallace-steven-manwaring-perform-time-the-revelator/"
+   },
+   {
+    "outlet": "Brighton Music Hall",
+    "title": "Genevieve Artadi",
+    "date": "Dec 2, 2026",
+    "url": "https://www.ticketmaster.com/genevieve-artadi-ft-louis-cole-chiquita-boston-massachusetts-12-02-2026/event/01006504CDD5AE81"
+   }
+  ]
  }
 ]
