@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T07:45:00-05:00",
+ "asof": "2026-12-04T07:40:00-05:00",
  "items": [
   {
    "h": "Andrea Bocelli Brings Romanza's 30th Tour to TD Garden, Dec. 10",
@@ -7,19 +7,8 @@
    "outlet": "The Boston Rambler",
    "url": "?story=andrea-bocelli-td-garden-dec-10-2026",
    "story": "andrea-bocelli-td-garden-dec-10-2026",
-   "box": true,
    "town": "West End",
    "date": "2026-12-03",
-   "rank": 2
-  },
-  {
-   "h": "Boston Ballet's 'Nutcracker' Returns to the Opera House Nov. 27",
-   "sum": "Mikko Nissinen's holiday staple opens the day after Thanksgiving and runs through New Year's Eve.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-ballet-nutcracker-2026",
-   "story": "boston-ballet-nutcracker-2026",
-   "town": "Downtown",
-   "date": "2026-11-26",
    "rank": 2
   },
   {
@@ -53,56 +42,6 @@
    "rank": 3
   },
   {
-   "h": "The Book of Esther in the Age of Rembrandt at the Gardner",
-   "sum": "On view through January 18, 2027 in the Hostetter Gallery at the Isabella Stewart Gardner Museum on the Fenway.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=gardner-book-of-esther-rembrandt-2026",
-   "story": "gardner-book-of-esther-rembrandt-2026",
-   "town": "Fenway",
-   "date": "2026-11-26",
-   "rank": 5
-  },
-  {
-   "h": "Picasso, Miró and Dalí Turn the Page at the MFA Through Jan. 24",
-   "sum": "Through January 24, 2027, the MFA's Torf Gallery shows Spanish artists' illustrated books, with a virtual lecture on December 9 at 6:30 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=mfa-picasso-miro-dali-unbound-2026",
-   "story": "mfa-picasso-miro-dali-unbound-2026",
-   "town": "Fenway",
-   "date": "2026-11-26",
-   "rank": 5
-  },
-  {
-   "h": "Sing We Noel: Christmas Music From England and Early America",
-   "sum": "Sunday, December 6, at 6:30 PM at Gordon Chapel in Old South Church, Back Bay.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=sing-we-noel-camerata-dec-6-2026",
-   "story": "sing-we-noel-camerata-dec-6-2026",
-   "town": "Back Bay",
-   "date": "2026-11-26",
-   "rank": 6
-  },
-  {
-   "h": "SoWa Christmas Market Opens Nov. 20 With 100-Plus Local Makers",
-   "sum": "Opening night is Friday, November 20, from 4:00 to 9:00 PM at SoWa Power Station in the South End.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=sowa-christmas-market-opens-nov-20-2026",
-   "story": "sowa-christmas-market-opens-nov-20-2026",
-   "town": "South End",
-   "date": "2026-11-26",
-   "rank": 6
-  },
-  {
-   "h": "Huntington Premieres 'Adia & Clora Snatch Joy' Nov. 24 to Dec. 13",
-   "sum": "The new play begins its run tonight and continues through Dec. 13 at the Huntington.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=huntington-adia-clora-snatch-joy-2026",
-   "story": "huntington-adia-clora-snatch-joy-2026",
-   "town": "Fenway",
-   "date": "2026-11-26",
-   "rank": 6
-  },
-  {
    "h": "Christmas in Olde/New England at the Church of the Covenant, Dec. 5",
    "sum": "Musicians of the Old Post Road and Convivium Musicum sing early American and Christmas music on Newbury Street.",
    "outlet": "The Boston Rambler",
@@ -122,45 +61,15 @@
    "rank": 7
   },
   {
-   "h": "Places We Carry: SMFA at Tufts Juried Student Show Opens at the MFA",
-   "sum": "Opens Saturday, Nov. 21, in the Edward H. Linde Gallery at the Museum of Fine Arts in Fenway and runs through April 18, 2027.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=places-we-carry-smfa-tufts-mfa-2026",
-   "story": "places-we-carry-smfa-tufts-mfa-2026",
-   "town": "Boston",
-   "date": "2026-11-26",
-   "rank": 8
-  },
-  {
-   "h": "Unvarnished at the MFA: Conservators Restore a Dutch Group Portrait",
-   "sum": "Opens Dec. 9 in the William A. Coolidge Gallery at the Museum of Fine Arts, 465 Huntington Avenue in the Fenway, and runs through Feb. 14, 2028.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=mfa-unvarnished-dutch-group-portrait-2026",
-   "story": "mfa-unvarnished-dutch-group-portrait-2026",
-   "town": "Fenway",
-   "date": "2026-11-26",
-   "rank": 8
-  },
-  {
    "h": "Boston Pops' Holiday Pops 2026: 41 Shows at Symphony Hall, Dec. 3-28",
    "sum": "The Boston Pops' holiday season adds a Muppet movie night and a sensory-friendly concert; tickets are on sale now.",
    "outlet": "The Boston Rambler",
    "url": "?story=holiday-pops-2026-symphony-hall",
    "story": "holiday-pops-2026-symphony-hall",
-   "lead": true,
    "town": "Back Bay",
-   "date": "2026-12-03",
-   "rank": 2
-  },
-  {
-   "h": "Boston Today and Tonight: Holiday Pops, Bravata and Kaldor",
-   "sum": "Holiday Pops at Symphony Hall at 7:30 PM headlines a Thursday that also has Michael Bravata's release show at the Rockwell at 7:00 PM and Connie Kaldor at Club Passim at 8:00 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=today-and-tonight-2026-12-03",
-   "story": "today-and-tonight-2026-12-03",
-   "town": "Boston",
-   "date": "2026-12-03",
-   "rank": 1
+   "date": "2026-12-04",
+   "rank": 2,
+   "lead": true
   },
   {
    "h": "Handel and Haydn's Baroque Christmas at Jordan Hall, Dec. 17 and 20",
@@ -171,6 +80,27 @@
    "town": "Fenway",
    "date": "2026-12-03",
    "rank": 3
+  },
+  {
+   "h": "Sara Bareilles and Matt Nathanson at Agganis Arena, Dec. 5",
+   "sum": "Saturday, Dec. 5, at 7:30 PM at Agganis Arena on the Boston University campus, with Sara Bareilles, Matt Nathanson, Phillip Phillips and Izzy Escobar on Mix 104.1's Deck the Hall Ball.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=sara-bareilles-deck-the-hall-agganis-2026",
+   "story": "sara-bareilles-deck-the-hall-agganis-2026",
+   "box": true,
+   "town": "Boston",
+   "date": "2026-12-04",
+   "rank": 2
+  },
+  {
+   "h": "Boston Today and Tonight: Holiday Pops, Nikki Glaser and Passim",
+   "sum": "The Boston Pops' Holiday Pops plays Symphony Hall at 3:00 PM, and Nikki Glaser takes the MGM Music Hall at Fenway stage at 7:00 PM.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-04",
+   "story": "today-and-tonight-2026-12-04",
+   "town": "Boston",
+   "date": "2026-12-04",
+   "rank": 1
   }
  ]
 }

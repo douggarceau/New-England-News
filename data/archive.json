@@ -3641,5 +3641,58 @@
     "url": "https://www.ticketmaster.com/genevieve-artadi-ft-louis-cole-chiquita-boston-massachusetts-12-02-2026/event/01006504CDD5AE81"
    }
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-03",
+  "topic": "family",
+  "date": "2026-12-03",
+  "until": "2026-12-03",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Holiday Pops, Bravata and Kaldor",
+  "dek": "Holiday Pops at Symphony Hall at 7:30 PM headlines a Thursday that also has Michael Bravata's release show at the Rockwell at 7:00 PM and Connie Kaldor at Club Passim at 8:00 PM.",
+  "body": [
+   "Thursday in Boston has a classical centerpiece and a few smaller rooms worth the trip. The Boston Pops is in the middle of its Holiday Pops run at Symphony Hall, and the Rockwell and Club Passim both have music on tonight.",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, for grown-ups\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"7:00 PM\", \"Michael Bravata: \\\"The Montcalms\\\" Release Show\", \"The Rockwell, Somerville\"], [\"7:30 PM\", \"Holiday Pops 2026\", \"Symphony Hall, Back Bay\"], [\"7:30 PM\", \"Gianmarco Soresi: The Misery Loves Tour\", \"Wilbur Theatre, Downtown\"], [\"8:00 PM\", \"Singers Showcase: Forever Whitney Houston\", \"Berklee Performance Center, Back Bay\"], [\"8:00 PM\", \"Connie Kaldor\", \"Club Passim, Cambridge\"], [\"8:00 PM\", \"Nikki Glaser: The Stunning Tour\", \"MGM Music Hall at Fenway, Fenway\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Boston Symphony Orchestra",
+    "title": "Holiday Pops 2026",
+    "date": "2026-12-03",
+    "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-03-19:30"
+   },
+   {
+    "outlet": "The Rockwell",
+    "title": "Michael Bravata: “The Montcalms” Release Show",
+    "date": "2026-12-03",
+    "url": "https://therockwell.org/calendar/michael-bravata-the-montcalms/"
+   },
+   {
+    "outlet": "Club Passim",
+    "title": "Connie Kaldor",
+    "date": "2026-12-03",
+    "url": "https://www.passim.org/live-music/events/connie-kaldor/"
+   },
+   {
+    "outlet": "Wilbur Theatre",
+    "title": "Gianmarco Soresi: The Misery Loves Tour",
+    "date": "2026-12-03",
+    "url": "https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-boston-massachusetts-12-03-2026/event/0100653DD0454A52"
+   },
+   {
+    "outlet": "Berklee Performance Center",
+    "title": "Singers Showcase: Forever Whitney Houston",
+    "date": "2026-12-03",
+    "url": "https://www.berklee.edu/BPC/events/singers-showcase-forever-whitney-houston"
+   },
+   {
+    "outlet": "MGM Music Hall at Fenway",
+    "title": "Nikki Glaser: The Stunning Tour",
+    "date": "2026-12-03",
+    "url": "https://www.ticketmaster.com/nikki-glaser-the-stunning-tour-boston-massachusetts-12-03-2026/event/01006392CFF218F5"
+   }
+  ]
  }
 ]
