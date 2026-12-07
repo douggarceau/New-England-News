@@ -3938,5 +3938,93 @@
    "back bay christmas concert",
    "newbury street events"
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-06",
+  "topic": "family",
+  "date": "2026-12-06",
+  "until": "2026-12-06",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Holiday Pops, Sing We Noel and Jim James",
+  "dek": "Holiday Pops at 11:00 AM and 3:00 PM at Symphony Hall, and Sing We Noel at 6:30 PM at Old South Church in the Back Bay.",
+  "body": [
+   "Sunday in Boston means two Holiday Pops performances at Symphony Hall, a Christmas concert at Old South Church in the Back Bay, and a few shows across town. Here is where to be, with times from each venue's own listing.",
+   "## For kids and families",
+   "#T {\"title\": \"Families, Sunday December 6\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"11:00 AM\", \"2026 Holiday Pops Kids' Matinee\", \"Symphony Hall, 301 Massachusetts Ave, Back Bay\"], [\"3:00 PM\", \"Holiday Pops 2026\", \"Symphony Hall, 301 Massachusetts Ave, Back Bay\"]]}",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, December 6\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"6:30 PM\", \"Sing We Noel: Christmas Music from England and Early America\", \"Gordon Chapel, Old South Church, 645 Boylston St, Back Bay\"], [\"7:00 PM\", \"LUCY (Cooper B. Handy)\", \"The Rockwell, Somerville\"], [\"7:30 PM\", \"Kate Voegele \\\"Then & Now\\\" Tour\", \"City Winery Haymarket Lounge, Boston\"], [\"8:00 PM\", \"Jim James (Solo Acoustic) - Wowed Out Tour\", \"Wilbur Theatre, Downtown\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Boston Symphony Orchestra",
+    "title": "2026 Holiday Pops Kids' Matinee",
+    "date": "Dec 6, 2026",
+    "url": "https://www.bso.org/events/kids-matinee-2026?performance=2026-12-06-11:00"
+   },
+   {
+    "outlet": "Boston Symphony Orchestra",
+    "title": "Holiday Pops 2026",
+    "date": "Dec 6, 2026",
+    "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-06-15:00"
+   },
+   {
+    "outlet": "Early Music America",
+    "title": "Sing We Noel: Christmas Music from England and Early America",
+    "date": "Dec 6, 2026",
+    "url": "https://www.earlymusicamerica.org/events/sing-we-noel-christmas-music-from-england-and-early-america-8/"
+   },
+   {
+    "outlet": "The Rockwell",
+    "title": "LUCY (Cooper B. Handy)",
+    "date": "Dec 6, 2026",
+    "url": "https://therockwell.org/calendar/lucy-cooper-b-handy/"
+   },
+   {
+    "outlet": "City Winery",
+    "title": "Kate Voegele Then & Now Tour",
+    "date": "Dec 6, 2026",
+    "url": "https://tickets.citywinery.com/event/kate-voegele-then-and-now-tour-44myiq"
+   },
+   {
+    "outlet": "Ticketmaster",
+    "title": "Jim James (Solo Acoustic) - Wowed Out Tour",
+    "date": "Dec 6, 2026",
+    "url": "https://www.ticketmaster.com/jim-james-solo-acoustic-wowed-out-boston-massachusetts-12-06-2026/event/010064F78CD5C349"
+   }
+  ]
+ },
+ {
+  "slug": "sing-we-noel-camerata-dec-6-2026",
+  "topic": "music",
+  "date": "2026-11-12",
+  "until": "2026-12-06",
+  "minutes": 1,
+  "title": "Camerata's Sing We Noel Brings Christmas Carols to Old South Church, Dec. 6",
+  "dek": "Sunday, December 6, at 6:30 PM at Gordon Chapel in Old South Church, Back Bay.",
+  "body": [
+   "On Sunday, December 6, at 6:30 PM, Camerata presents Sing We Noel, a program of Christmas music from England and early America. The concert takes place in Gordon Chapel at Old South Church, on Boylston Street in Back Bay, a short walk from Copley Square.",
+   "The program's title and description point to a repertoire of carols and sacred song from two traditions that shaped how the season sounded in both places. Early music in a church setting tends to be intimate, so the evening suits listeners who want to hear voices and small ensembles up close rather than in a large hall.",
+   "Tickets range from $11 to $81. The listing links to the ticket seller from its event page, and it does not state an RSVP or registration requirement, so it is worth checking the ticket page before you go. The chapel is at 645 Boylston Street, Boston, MA 02116.",
+   "For anyone planning a December outing, this is a quieter alternative to the larger holiday productions downtown. Arrive a few minutes before the 6:30 PM start to find your seat and take in the room."
+  ],
+  "sources": [
+   {
+    "outlet": "Early Music America",
+    "title": "Sing We Noel: Christmas Music from England and Early America",
+    "date": "2026-11-12",
+    "url": "https://www.earlymusicamerica.org/events/sing-we-noel-christmas-music-from-england-and-early-america-8/"
+   }
+  ],
+  "seo_title": "Camerata Sing We Noel at Old South Church, Dec. 6",
+  "seo_desc": "Camerata presents Sing We Noel, Christmas music from England and early America, Sunday, Dec. 6 at 6:30 PM in Gordon Chapel at Old South Church in Back Bay.",
+  "keywords": [
+   "sing we noel camerata",
+   "old south church christmas concert",
+   "gordon chapel boston",
+   "back bay christmas concerts",
+   "early american christmas music",
+   "boston holiday concerts 2026"
+  ]
  }
 ]
