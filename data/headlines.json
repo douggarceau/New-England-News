@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07T08:00:00-05:00",
+ "asof": "2026-12-08T08:00:00-05:00",
  "items": [
   {
    "h": "Boston Pops' Holiday Pops 2026: 41 Shows at Symphony Hall, Dec. 3-28",
@@ -23,6 +23,17 @@
    "rank": 2
   },
   {
+   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
+   "sum": "The wheel on the Rose Kennedy Greenway runs $4 rides, with drone shows on Boston Common on Dec. 12 and Dec. 19 at 6:00 PM and 8:00 PM.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
+   "story": "boston-frostival-ferris-wheel-greenway-2026",
+   "town": "Downtown",
+   "date": "2026-12-08",
+   "rank": 2,
+   "lead": true
+  },
+  {
    "h": "Handel and Haydn's Baroque Christmas at Jordan Hall, Dec. 17 and 20",
    "sum": "Schütz's Die Weihnachtshistorie with the H+H Orchestra and Chorus, conducted by Jonathan Cohen.",
    "outlet": "The Boston Rambler",
@@ -33,12 +44,30 @@
    "rank": 3
   },
   {
+   "h": "Frostival Drone Shows Light Up Boston Common on Dec. 12 and 19",
+   "sum": "Two 15-minute drone shows are set for Boston Common at 6:00 PM and 8:00 PM on each date.",
+   "outlet": "Time Out Boston",
+   "url": "https://www.timeout.com/boston/news/a-festive-75-foot-ferris-wheel-is-bringing-4-rides-to-the-boston-waterfront-this-december-120226",
+   "town": "Boston Common",
+   "date": "2026-12-03",
+   "rank": 5
+  },
+  {
    "h": "Boston Lyric Opera's The Queen of Spades Plays Symphony Hall in January",
    "sum": "Jan. 29 at 7:30 PM and Jan. 31 at 2:00 PM, with Andris Nelsons conducting.",
    "outlet": "Boston Lyric Opera",
    "url": "https://blo.org/spades/",
    "town": "Back Bay",
    "date": "2026-12-06",
+   "rank": 7
+  },
+  {
+   "h": "Frostival Lodge Opens in Copley Square on Jan. 22",
+   "sum": "The Frostival Lodge in Copley Square opens January 22, 2027, daily from 11:00 AM to 9:00 PM through March 5, 2027.",
+   "outlet": "Time Out Boston",
+   "url": "https://www.timeout.com/boston/news/a-festive-75-foot-ferris-wheel-is-bringing-4-rides-to-the-boston-waterfront-this-december-120226",
+   "town": "Copley Square",
+   "date": "2026-12-03",
    "rank": 7
   },
   {
@@ -96,15 +125,13 @@
    "rank": 11
   },
   {
-   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
-   "sum": "The wheel on the Rose Kennedy Greenway runs $4 rides, with drone shows on Boston Common on Dec. 12 and Dec. 19 at 6:00 PM and 8:00 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
-   "story": "boston-frostival-ferris-wheel-greenway-2026",
-   "lead": true,
-   "town": "Downtown",
-   "date": "2026-12-07",
-   "rank": 2
+   "h": "Galaxie Is Set to Open in Brighton This Winter",
+   "sum": "The restaurant will be at 525 Western Ave. in Brighton.",
+   "outlet": "Boston.com",
+   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
+   "town": "Brighton",
+   "date": "2026-12-03",
+   "rank": 12
   }
  ]
 }

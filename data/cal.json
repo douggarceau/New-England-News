@@ -1,51 +1,6 @@
 {
- "asof": "2026-12-07T08:00:00-05:00",
+ "asof": "2026-12-08T08:00:00-05:00",
  "events": [
-  {
-   "date": "2026-12-07",
-   "time": "",
-   "artists": "First Monday at Jordan Hall: Celebrating Lionel Tertis and Pablo Casals",
-   "venue": "Jordan Hall",
-   "hood": "Fenway",
-   "genre": "classical",
-   "price": "No charge",
-   "ages": "",
-   "url": "https://necmusic.edu/events/first-monday-at-jordan-hall-celebrating-lionel-tertis-and-pablo-casals/",
-   "src": "necmusic.edu",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-07",
-   "time": "7 PM",
-   "artists": "Jeffrey Martin",
-   "venue": "Club Passim",
-   "hood": "Cambridge",
-   "genre": "live",
-   "price": "$45 / Members $40",
-   "ages": "",
-   "url": "https://www.passim.org/live-music/events/jeffrey-martin/",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-07",
-   "time": "8 PM",
-   "artists": "Country 102.5's Acoustic Christmas",
-   "venue": "Roadrunner",
-   "hood": "Brighton",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://www.axs.com/events/1662612/country-102-5-s-acoustic-christmas-tickets",
-   "src": "Vivid Seats",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
   {
    "date": "2026-12-08",
    "time": "6:30 PM",
