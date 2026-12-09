@@ -2,6 +2,46 @@
  "asof": "2026-12-08T08:00:00-05:00",
  "items": [
   {
+   "h": "MIT Researchers Track an AI Data Center's Smog From Orbit",
+   "sum": "A NASA satellite caught nitrogen oxide plumes from a Memphis supercomputer site at 19 times the rate expected for controlled turbines.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=tech-boston-mit-satellite-data-center-pollution-2026-12-09",
+   "story": "tech-boston-mit-satellite-data-center-pollution-2026-12-09",
+   "town": "Cambridge",
+   "date": "2026-12-09",
+   "rank": 5
+  },
+  {
+   "h": "Demis Hassabis Tells a Packed Kresge Auditorium AI Went Commercial Too Fast",
+   "sum": "The Google DeepMind co-founder and Nobel laureate sat down with MIT President Sally Kornbluth and called human judgment essential to discovery.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=tech-boston-hassabis-kresge-kornbluth-2026-12-09",
+   "story": "tech-boston-hassabis-kresge-kornbluth-2026-12-09",
+   "town": "Cambridge",
+   "date": "2026-12-09",
+   "rank": 5
+  },
+  {
+   "h": "MIT and Carnegie Mellon Teach Robots Which Memories to Keep",
+   "sum": "A system called Workspace Models hit about 92 percent success on pick-and-place tasks, roughly 25 points ahead of the next-best method.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=tech-boston-mit-cmu-robot-workspace-memory-2026-12-09",
+   "story": "tech-boston-mit-cmu-robot-workspace-memory-2026-12-09",
+   "town": "Cambridge",
+   "date": "2026-12-09",
+   "rank": 5
+  },
+  {
+   "h": "Greater Boston Startups Raise Less Money, Except in AI",
+   "sum": "A new State of Boston Startups report counts AI deals up from 34 to 44 while health care rounds fell from 148 to 118.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=tech-boston-startup-funding-ai-rounds-2026-12-09",
+   "story": "tech-boston-startup-funding-ai-rounds-2026-12-09",
+   "town": "Boston",
+   "date": "2026-12-09",
+   "rank": 5
+  },
+  {
    "h": "Boston Pops' Holiday Pops 2026: 41 Shows at Symphony Hall, Dec. 3-28",
    "sum": "The Boston Pops' holiday season adds a Muppet movie night and a sensory-friendly concert; tickets are on sale now.",
    "outlet": "The Boston Rambler",
