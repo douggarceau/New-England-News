@@ -1,6 +1,78 @@
 {
- "asof": "2026-12-08T08:00:00-05:00",
+ "asof": "2026-12-09T07:45:00-05:00",
  "items": [
+  {
+   "h": "Frostival Drone Shows Light Up Boston Common on Dec. 12 and 19",
+   "sum": "Two 15-minute drone shows are set for Boston Common at 6:00 PM and 8:00 PM on each date.",
+   "outlet": "Time Out Boston",
+   "url": "https://www.timeout.com/boston/news/a-festive-75-foot-ferris-wheel-is-bringing-4-rides-to-the-boston-waterfront-this-december-120226",
+   "town": "Boston Common",
+   "date": "2026-12-03",
+   "rank": 5
+  },
+  {
+   "h": "Boston Lyric Opera's The Queen of Spades Plays Symphony Hall in January",
+   "sum": "Jan. 29 at 7:30 PM and Jan. 31 at 2:00 PM, with Andris Nelsons conducting.",
+   "outlet": "Boston Lyric Opera",
+   "url": "https://blo.org/spades/",
+   "town": "Back Bay",
+   "date": "2026-12-06",
+   "rank": 7
+  },
+  {
+   "h": "Frostival Lodge Opens in Copley Square on Jan. 22",
+   "sum": "The Frostival Lodge in Copley Square opens January 22, 2027, daily from 11:00 AM to 9:00 PM through March 5, 2027.",
+   "outlet": "Time Out Boston",
+   "url": "https://www.timeout.com/boston/news/a-festive-75-foot-ferris-wheel-is-bringing-4-rides-to-the-boston-waterfront-this-december-120226",
+   "town": "Copley Square",
+   "date": "2026-12-03",
+   "rank": 7
+  },
+  {
+   "h": "Le Petit Four Bakery Plans a Fenway-Kenmore Location for 2027",
+   "sum": "The French bakery known for its butter croissants is taking the former Wahlburgers space at 132 Brookline Ave.",
+   "outlet": "Boston.com",
+   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
+   "town": "Fenway-Kenmore",
+   "date": "2026-12-03",
+   "rank": 9
+  },
+  {
+   "h": "Murlene's Caribbean Cuisine & Cocktails Sets a Dorchester Opening",
+   "sum": "The Murl's Kitchen team plans a permanent restaurant at 12-14 Bowdoin St. for January or February 2027.",
+   "outlet": "Boston.com",
+   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
+   "town": "Dorchester",
+   "date": "2026-12-03",
+   "rank": 10
+  },
+  {
+   "h": "Galaxie Is Set to Open in Brighton This Winter",
+   "sum": "The restaurant will be at 525 Western Ave. in Brighton.",
+   "outlet": "Boston.com",
+   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
+   "town": "Brighton",
+   "date": "2026-12-03",
+   "rank": 12
+  },
+  {
+   "h": "The Notebook Runs at the Emerson Colonial Theatre Through Dec. 20",
+   "sum": "The Broadway musical opened Dec. 8 and runs through Dec. 20.",
+   "outlet": "Axios Boston",
+   "url": "https://www.axios.com/local/boston/2026/12/07/boston-events-guide-december-7-11-2026",
+   "town": "Theater District",
+   "date": "2026-12-07",
+   "rank": 6
+  },
+  {
+   "h": "Holiday Market at Snowport Runs All Week in the Seaport",
+   "sum": "The market is open 11:00 AM to 8:00 PM Monday through Thursday and until 9:00 PM Friday.",
+   "outlet": "Axios Boston",
+   "url": "https://www.axios.com/local/boston/2026/12/07/boston-events-guide-december-7-11-2026",
+   "town": "Seaport",
+   "date": "2026-12-07",
+   "rank": 9
+  },
   {
    "h": "Google says Gemini 4 Neon passed 100 trillion tokens in two weeks",
    "sum": "Sundar Pichai reports record Gemini usage as Google's mid-priced model gains developers and reaches Search.",
@@ -117,10 +189,10 @@
    "outlet": "The Boston Rambler",
    "url": "?story=andrea-bocelli-td-garden-dec-10-2026",
    "story": "andrea-bocelli-td-garden-dec-10-2026",
-   "box": true,
    "town": "West End",
    "date": "2026-12-06",
-   "rank": 2
+   "rank": 2,
+   "box": true
   },
   {
    "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
@@ -129,7 +201,7 @@
    "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
    "story": "boston-frostival-ferris-wheel-greenway-2026",
    "town": "Downtown",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "rank": 2,
    "lead": true
   },
@@ -144,94 +216,44 @@
    "rank": 3
   },
   {
-   "h": "Frostival Drone Shows Light Up Boston Common on Dec. 12 and 19",
-   "sum": "Two 15-minute drone shows are set for Boston Common at 6:00 PM and 8:00 PM on each date.",
-   "outlet": "Time Out Boston",
-   "url": "https://www.timeout.com/boston/news/a-festive-75-foot-ferris-wheel-is-bringing-4-rides-to-the-boston-waterfront-this-december-120226",
-   "town": "Boston Common",
-   "date": "2026-12-03",
-   "rank": 5
-  },
-  {
-   "h": "Boston Lyric Opera's The Queen of Spades Plays Symphony Hall in January",
-   "sum": "Jan. 29 at 7:30 PM and Jan. 31 at 2:00 PM, with Andris Nelsons conducting.",
-   "outlet": "Boston Lyric Opera",
-   "url": "https://blo.org/spades/",
-   "town": "Back Bay",
-   "date": "2026-12-06",
-   "rank": 7
-  },
-  {
-   "h": "Frostival Lodge Opens in Copley Square on Jan. 22",
-   "sum": "The Frostival Lodge in Copley Square opens January 22, 2027, daily from 11:00 AM to 9:00 PM through March 5, 2027.",
-   "outlet": "Time Out Boston",
-   "url": "https://www.timeout.com/boston/news/a-festive-75-foot-ferris-wheel-is-bringing-4-rides-to-the-boston-waterfront-this-december-120226",
-   "town": "Copley Square",
-   "date": "2026-12-03",
-   "rank": 7
-  },
-  {
-   "h": "Ci Siamo Opens Its Doors in the Seaport",
-   "sum": "Union Square Hospitality Group's Ci Siamo opens at 200 Seaport Blvd on December 2.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/01/5-restaurants-we-cant-wait-to-try-in-december-2026/",
-   "town": "Seaport",
-   "date": "2026-12-01",
-   "rank": 8
-  },
-  {
-   "h": "Tacos Mejor Is Open in Hub Hall",
-   "sum": "Carlos Gaytán's Tacos Mejor is now open at 80 Causeway St in the West End.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/01/5-restaurants-we-cant-wait-to-try-in-december-2026/",
-   "town": "West End",
-   "date": "2026-12-01",
-   "rank": 9
-  },
-  {
-   "h": "Le Petit Four Bakery Plans a Fenway-Kenmore Location for 2027",
-   "sum": "The French bakery known for its butter croissants is taking the former Wahlburgers space at 132 Brookline Ave.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
-   "town": "Fenway-Kenmore",
-   "date": "2026-12-03",
-   "rank": 9
-  },
-  {
-   "h": "Michette Is Open in Cambridge",
-   "sum": "The Michette cafe is now open at 305 Webster Ave in Cambridge.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/01/5-restaurants-we-cant-wait-to-try-in-december-2026/",
+   "h": "Midwinter Revels: American Crossroads at Sanders Theatre, Dec. 11 to 28",
+   "sum": "The Solstice production has a preview on Dec. 11 and runs through Dec. 28.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=midwinter-revels-american-crossroads-sanders-2026",
    "town": "Cambridge",
-   "date": "2026-12-01",
-   "rank": 10
+   "date": "2026-12-09",
+   "rank": 3,
+   "story": "midwinter-revels-american-crossroads-sanders-2026"
   },
   {
-   "h": "Murlene's Caribbean Cuisine & Cocktails Sets a Dorchester Opening",
-   "sum": "The Murl's Kitchen team plans a permanent restaurant at 12-14 Bowdoin St. for January or February 2027.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
-   "town": "Dorchester",
-   "date": "2026-12-03",
-   "rank": 10
+   "h": "Thursday Nights at the Gardner Offer No-Charge Admission on Dec. 10",
+   "sum": "Admission runs from 5:00 PM to 9:00 PM, and timed-entry registration is highly recommended.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=gardner-thursday-nights-dec-10-2026",
+   "town": "Fenway",
+   "date": "2026-12-09",
+   "rank": 3,
+   "story": "gardner-thursday-nights-dec-10-2026"
   },
   {
-   "h": "Fumo Sets a Mid-December Opening Downtown",
-   "sum": "Fumo is slated to open in mid-December at 9 Park Street Place, the former No. 9 Park space.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/01/5-restaurants-we-cant-wait-to-try-in-december-2026/",
+   "h": "A Tree for Boston: Park Ranger Talk at the Common on Dec. 11",
+   "sum": "The 12:30 PM talk at the Boston Common Christmas tree is listed at no charge.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=tree-for-boston-common-dec-11-2026",
    "town": "Downtown",
-   "date": "2026-12-01",
-   "rank": 11
+   "date": "2026-12-09",
+   "rank": 4,
+   "story": "tree-for-boston-common-dec-11-2026"
   },
   {
-   "h": "Galaxie Is Set to Open in Brighton This Winter",
-   "sum": "The restaurant will be at 525 Western Ave. in Brighton.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/03/best-restaurant-openings-december-3-2026/",
-   "town": "Brighton",
-   "date": "2026-12-03",
-   "rank": 12
+   "h": "Boston Today and Tonight: Kat Edmonson, Gallant and Mark Lipman",
+   "sum": "Kat Edmonson's holiday show at City Winery Boston starts at 7:30 PM, with Gallant at Brighton Music Hall at 8:00 PM.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-09",
+   "town": "Boston",
+   "date": "2026-12-09",
+   "rank": 1,
+   "story": "today-and-tonight-2026-12-09"
   }
  ]
 }
