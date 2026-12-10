@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T07:45:00-05:00",
+ "asof": "2026-12-10T08:00:00-05:00",
  "items": [
   {
    "h": "Frostival Drone Shows Light Up Boston Common on Dec. 12 and 19",
@@ -174,38 +174,6 @@
    "rank": 5
   },
   {
-   "h": "Boston Pops' Holiday Pops 2026: 41 Shows at Symphony Hall, Dec. 3-28",
-   "sum": "The Boston Pops' holiday season adds a Muppet movie night and a sensory-friendly concert; tickets are on sale now.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=holiday-pops-2026-symphony-hall",
-   "story": "holiday-pops-2026-symphony-hall",
-   "town": "Back Bay",
-   "date": "2026-12-06",
-   "rank": 2
-  },
-  {
-   "h": "Andrea Bocelli Brings Romanza's 30th Tour to TD Garden, Dec. 10",
-   "sum": "Thursday, Dec. 10, at 8:00 PM at TD Garden in the West End.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=andrea-bocelli-td-garden-dec-10-2026",
-   "story": "andrea-bocelli-td-garden-dec-10-2026",
-   "town": "West End",
-   "date": "2026-12-06",
-   "rank": 2,
-   "box": true
-  },
-  {
-   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
-   "sum": "The wheel on the Rose Kennedy Greenway runs $4 rides, with drone shows on Boston Common on Dec. 12 and Dec. 19 at 6:00 PM and 8:00 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
-   "story": "boston-frostival-ferris-wheel-greenway-2026",
-   "town": "Downtown",
-   "date": "2026-12-09",
-   "rank": 2,
-   "lead": true
-  },
-  {
    "h": "Handel and Haydn's Baroque Christmas at Jordan Hall, Dec. 17 and 20",
    "sum": "Schütz's Die Weihnachtshistorie with the H+H Orchestra and Chorus, conducted by Jonathan Cohen.",
    "outlet": "The Boston Rambler",
@@ -246,14 +214,36 @@
    "story": "tree-for-boston-common-dec-11-2026"
   },
   {
-   "h": "Boston Today and Tonight: Kat Edmonson, Gallant and Mark Lipman",
-   "sum": "Kat Edmonson's holiday show at City Winery Boston starts at 7:30 PM, with Gallant at Brighton Music Hall at 8:00 PM.",
+   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
+   "sum": "The wheel on the Rose Kennedy Greenway runs $4 rides, with drone shows on Boston Common on Dec. 12 and Dec. 19 at 6:00 PM and 8:00 PM.",
    "outlet": "The Boston Rambler",
-   "url": "?story=today-and-tonight-2026-12-09",
+   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
+   "story": "boston-frostival-ferris-wheel-greenway-2026",
+   "lead": true,
+   "town": "Downtown",
+   "date": "2026-12-10",
+   "rank": 2
+  },
+  {
+   "h": "Andrea Bocelli Brings Romanza's 30th Tour to TD Garden, Dec. 10",
+   "sum": "Thursday, Dec. 10, at 8:00 PM at TD Garden, 100 Legends Way, in the West End.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=andrea-bocelli-td-garden-dec-10-2026",
+   "story": "andrea-bocelli-td-garden-dec-10-2026",
+   "box": true,
+   "town": "West End",
+   "date": "2026-12-10",
+   "rank": 2
+  },
+  {
+   "h": "Boston Today and Tonight: Bocelli, Holiday Pops and the Gardner",
+   "sum": "Andrea Bocelli at TD Garden at 8:00 PM, the Holiday Pops at Symphony Hall at 3:00 PM and Thursday Nights at the Gardner from 5:00 PM.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-10",
+   "story": "today-and-tonight-2026-12-10",
    "town": "Boston",
-   "date": "2026-12-09",
-   "rank": 1,
-   "story": "today-and-tonight-2026-12-09"
+   "date": "2026-12-10",
+   "rank": 1
   }
  ]
 }

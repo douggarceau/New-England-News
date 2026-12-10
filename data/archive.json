@@ -4026,5 +4026,82 @@
    "early american christmas music",
    "boston holiday concerts 2026"
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-09",
+  "topic": "family",
+  "date": "2026-12-09",
+  "until": "2026-12-09",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Kat Edmonson, Gallant and Mark Lipman",
+  "dek": "Kat Edmonson's holiday show at City Winery Boston starts at 7:30 PM, with Gallant at Brighton Music Hall at 8:00 PM.",
+  "body": [
+   "Wednesday, December 9, has four evening shows across Boston, Cambridge, Somerville and Allston. The listings below come from each venue's calendar.",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, for grown-ups\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"7:00 PM\", \"Homeboy Sandman, NAHreally, Loman and Jesse Thomas\", \"The Rockwell, Somerville\"], [\"7:30 PM\", \"Kat Edmonson: Have Your Merry Christmas With Me\", \"City Winery Boston, Seaport\"], [\"8:00 PM\", \"Gallant\", \"Brighton Music Hall, Allston\"], [\"8:00 PM\", \"Mark Lipman\", \"Club Passim, Cambridge\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "The Rockwell",
+    "title": "Homeboy Sandman calendar listing",
+    "date": "2026-12-09",
+    "url": "https://therockwell.org/calendar/homeboy-sandman-nahreally-loman-jesse-the-tree/"
+   },
+   {
+    "outlet": "City Winery Boston",
+    "title": "Kat Edmonson listing",
+    "date": "2026-12-09",
+    "url": "https://tickets.citywinery.com/event/kat-edmonson-have-your-merry-christmas-with-me-jnm5wi"
+   },
+   {
+    "outlet": "Brighton Music Hall",
+    "title": "Gallant listing",
+    "date": "2026-12-09",
+    "url": "https://www.ticketmaster.com/gallant-boston-massachusetts-12-09-2026/event/01006503DD4BA128"
+   },
+   {
+    "outlet": "Club Passim",
+    "title": "Mark Lipman listing",
+    "date": "2026-12-09",
+    "url": "https://www.passim.org/live-music/events/mark-lipman/"
+   }
+  ]
+ },
+ {
+  "slug": "holiday-pops-2026-symphony-hall",
+  "topic": "music",
+  "date": "2026-12-06",
+  "until": "2026-12-09",
+  "minutes": 1,
+  "title": "Boston Pops' Holiday Pops 2026: 41 Shows at Symphony Hall, Dec. 3-28",
+  "dek": "The Boston Pops' holiday season adds a Muppet movie night and a sensory-friendly concert; tickets are on sale now.",
+  "body": [
+   "The Boston Pops' Holiday Pops season runs Dec. 3 to 28 this year, with 41 concerts in all. Symphony Hall hosts both the first and last performances, and the orchestra also takes the show on the road around New England.",
+   "## What's new this year",
+   "The Muppet Christmas Carol screens Dec. 27 and 28 with the Pops playing the score live, a natural fit for families. Seven kids' matinees, on Dec. 6, 12, 13, 19, 20, 23 and 24, feature the new BSO x NEC Honors Children Chorus. A new Bravo Club family morning on Dec. 19 at 9 a.m. pairs music with brunch and crafts, and a sensory-friendly concert on Dec. 5 lowers the volume and lighting and offers noise-reducing headphones and quiet rooms. Broadway star Sutton Foster headlines a fundraising concert on Dec. 9.",
+   "The traditional favorites are on the program too, including Sleigh Ride and The Twelve Days of Christmas, plus readings of 'Twas the Night Before Christmas, How the Grinch Stole Christmas and A Christmas Carol.",
+   "#T {\"title\": \"Holiday Pops on the road\", \"head\": [\"Date\", \"City\", \"Venue\"], \"rows\": [[\"Dec. 4\", \"Worcester\", \"Hanover Theatre & Conservatory\"], [\"Dec. 5\", \"Storrs, Conn.\", \"Jorgensen Center for the Performing Arts\"], [\"Dec. 13\", \"Providence, R.I.\", \"PPAC\"], [\"Dec. 19\", \"Manchester, N.H.\", \"SNHU Arena\"], [\"Dec. 20\", \"Lowell\", \"Lowell Memorial Auditorium\"]], \"note\": \"Out-of-town tickets are sold by each host venue.\"}",
+   "## Tickets",
+   "Boston tickets are on sale at bostonpops.org, by phone at 888-266-1200, or at the Symphony Hall box office, 301 Massachusetts Ave. Symphony Hall is next to the Symphony stop on the Green Line E branch. Prime December weekend dates go quickly, so book early."
+  ],
+  "sources": [
+   {
+    "outlet": "The Boston Globe",
+    "title": "Holiday Pops announces 2026 season, with 41 concerts spanning six cities and four states",
+    "date": "2026-09-03",
+    "url": "https://www.bostonglobe.com/2026/09/03/arts/holiday-pops-tickets-2026-season/"
+   }
+  ],
+  "seo_title": "Boston Pops Holiday Pops 2026 at Symphony Hall",
+  "seo_desc": "The Boston Pops play 41 Holiday Pops concerts Dec. 3 to 28, opening and closing at Symphony Hall, with a Muppet Christmas Carol night and kids' matinees.",
+  "keywords": [
+   "holiday pops 2026",
+   "boston pops holiday concerts",
+   "symphony hall boston december",
+   "muppet christmas carol boston pops",
+   "holiday pops tickets",
+   "boston christmas concerts"
+  ]
  }
 ]
