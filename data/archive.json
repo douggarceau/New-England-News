@@ -4290,5 +4290,166 @@
     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-trailer-hbo-tv-series-adaptation/"
    }
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-11",
+  "topic": "family",
+  "date": "2026-12-11",
+  "until": "2026-12-11",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Holiday Pops, Revels and A Christmas Carol",
+  "dek": "Friday, December 11: Holiday Pops at 3:00 PM, then A Christmas Carol and Midwinter Revels at 7:00 PM.",
+  "body": [
+   "Friday, December 11, has a holiday program at Symphony Hall in the afternoon and three evening performances across Boston and Cambridge. Times come from each venue's listing.",
+   "## For kids and families",
+   "#T {\"title\": \"Family picks\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"12:30 PM\", \"A Tree for Boston: Park Ranger talk\", \"Boston Common Christmas Tree, Downtown\"], [\"3:00 PM\", \"Holiday Pops 2026\", \"Symphony Hall, Back Bay\"]]}",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Evening picks\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"7:00 PM\", \"Commonwealth Shakespeare Company: A Christmas Carol\", \"Emerson Cutler Majestic Theatre, Downtown\"], [\"7:00 PM\", \"Midwinter Revels: American Crossroads (preview)\", \"Sanders Theatre, Harvard University, Cambridge\"], [\"7:00 PM\", \"Duane Eubanks Quintet, celebrating Lee Morgan\", \"Scullers Jazz Club, Allston\"], [\"7:00 PM\", \"Under the Covers\", \"Club Passim, Cambridge\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Boston Symphony Orchestra",
+    "title": "Holiday Pops 2026",
+    "date": "2026-12-11",
+    "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-11-15:00"
+   },
+   {
+    "outlet": "City of Boston Park Rangers",
+    "title": "A Tree for Boston",
+    "date": "2026-12-11",
+    "url": "https://www.boston.gov/calendar/tree-boston-1"
+   },
+   {
+    "outlet": "Commonwealth Shakespeare Company",
+    "title": "A Christmas Carol 2026",
+    "date": "2026-12-11",
+    "url": "https://commshakes.org/carol26"
+   },
+   {
+    "outlet": "Revels",
+    "title": "Midwinter Revels: American Crossroads",
+    "date": "2026-12-11",
+    "url": "https://revels.org/event/midwinter/"
+   },
+   {
+    "outlet": "Scullers Jazz Club",
+    "title": "Duane Eubanks Quintet",
+    "date": "2026-12-11",
+    "url": "https://www.ticketweb.com/event/duane-eubanks-quintet-celebrating-the-scullers-jazz-club-tickets/14357254?pl=scullers"
+   },
+   {
+    "outlet": "Club Passim",
+    "title": "Under the Covers",
+    "date": "2026-12-11",
+    "url": "https://www.passim.org/live-music/events/under-the-covers/"
+   }
+  ]
+ },
+ {
+  "slug": "tree-for-boston-common-dec-11-2026",
+  "topic": "family",
+  "date": "2026-12-09",
+  "until": "2026-12-11",
+  "minutes": 1,
+  "title": "A Tree for Boston: Park Ranger Talk at the Common on Dec. 11",
+  "dek": "Friday, December 11, from 12:30 PM to 1:30 PM at the Boston Common Christmas tree in Downtown, at no charge.",
+  "body": [
+   "Boston Park Rangers host A Tree for Boston on Friday, December 11, from 12:30 PM to 1:30 PM at the Boston Common Christmas tree, 140 Tremont Street, in Downtown. The talk is listed as outdoors and at no charge.",
+   "The event page asks why Nova Scotia sends Boston a Christmas tree every year. The Park Ranger's talk is built around that question and is held at the tree itself, so visitors on the Common at midday can hear the answer in person.",
+   "The listing does not print a registration requirement. A contact address for the Boston Park Rangers is on the event page, and the talk sits in the learning and lectures category of the city's calendar. It is a short, midday program that works well for anyone walking through the Common during their lunch break.",
+   "The talk is a short, midday program in the open air on the Common. The Park Rangers' page is the place to check for any change in timing before attending."
+  ],
+  "sources": [
+   {
+    "outlet": "City of Boston",
+    "title": "A Tree For Boston",
+    "date": "2026-12-09",
+    "url": "https://www.boston.gov/calendar/tree-boston-1"
+   }
+  ]
+ },
+ {
+  "slug": "tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
+  "topic": "culture",
+  "beat": "Your data and privacy",
+  "date": "2026-12-07",
+  "until": "2026-12-11",
+  "title": "AI cracked a corner of encryption, and rival labs agree: upgrade now",
+  "dek": "Anthropic's unreleased models found a theoretical attack on lattice math, and OpenAI, Google and the NSA are pushing a faster move to post-quantum encryption.",
+  "body": [
+   "The companies racing to build the smartest AI just did something they almost never do: they agreed on something in public. OpenAI, Anthropic and Google put out a rare joint statement this week backing a U.S. government push to move the world's encryption onto newer, tougher math, the Associated Press reported on December 3. The trigger was research Anthropic published days earlier showing its own unreleased AI models had found a new theoretical way to attack some of the math that keeps data secret online.",
+   "Nobody's bank account got cracked. Every official involved says that. But the episode is the clearest sign yet that AI models are starting to do real, original work in one of the hardest corners of computer science, and that the people guarding your passwords are taking it seriously.",
+   "## What happened",
+   "On November 30, Anthropic said its AI models had identified a new theoretical method for cracking complex math problems used in encryption, according to the AP. The company released four research papers on lattice cryptography and said the results came from unreleased Claude models. In a post on X, Anthropic said the results have no practical, real-world consequences for today's security systems.",
+   "Then the government weighed in. On December 2, the National Security Agency said leading AI companies had disclosed recent discoveries that affect the security of some cryptographic systems in use, the AP reported. In a second statement, co-signed with the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency, the NSA said that after consulting the companies, recent AI advances do not yet pose an immediate and widespread threat.",
+   "Late that Wednesday, OpenAI, Anthropic and Google posted their joint statement saying they strongly support federal guidance urging organizations to switch to post-quantum cryptography standards issued by the National Institute of Standards and Technology. The AP said a statement was also signed by Amazon, Apple, Cloudflare, Microsoft and Oracle.",
+   "## How it works, in plain English",
+   "Encryption is a lock made of math. It works because certain problems are brutally hard to solve without a secret key, even for very fast computers. Lattice cryptography is one family of those problems, built on finding points in huge, many-dimensional grids. What Anthropic described is a new theoretical shortcut through some of those problems. Theoretical is the key word: the AP reports the findings cannot currently be used for practical attacks.",
+   "The bigger, older worry is quantum computers, which could eventually break most of the encryption in use now. Today's quantum machines can't, the AP notes. Post-quantum cryptography is the set of replacement standards designed to hold up against them, and it is what the companies and the NSA are now telling everyone to move to.",
+   "## Who's behind it",
+   "Anthropic did the research and published it. Applied cryptography researcher Nadim Kobeissi, who reviewed the findings before they went out, told the AP the work seemed to be entirely discovered by prompting Claude, and called it a deeply remarkable cryptographic result. The AP also reported that Anthropic said back in July that Claude had found mathematical flaws in cryptographic algorithms, so this is a second round, not a one-off.",
+   "A group of cryptographers from MIT, Stanford and other schools, calling itself the Cryptography Incident Review Group, said the results show why researchers need to keep working with AI labs. A placeholder on its website had helped fuel online speculation before the announcement, the AP said.",
+   "## The numbers",
+   "Four research papers. Eight big tech companies on the record backing the upgrade, by the AP's count. Three federal agencies on the follow-up statement. And a deadline: U.S. and U.K. cyber officials have set a goal of moving to quantum-resistant encryption by the start of 2031, according to the AP. The European Union says it has agreed with member states on a roadmap to protect high-risk systems and encryption by the end of 2030.",
+   "## What the skeptics and the worriers say",
+   "Computer scientist Scott Aaronson wrote on his blog that the breakthrough will not lead to imminent danger for any currently deployed cryptosystems, the AP reported. The U.K. government said there is no imminent risk to everyday encryption, and a spokesperson stressed that this isn't an attack and no data has been compromised.",
+   "Cloudflare CEO Matthew Prince landed on the other end of the mood scale. He told the AP his company was briefed and that it's a big deal, adding: do not ignore this, do not underestimate it. The NSA, for its part, warned that adversaries are already collecting encrypted data now in hopes of decrypting it later, which is why the clock on upgrades matters even if nothing breaks today.",
+   "## Why it matters to you",
+   "The short version: AI models are now finding things in advanced math that human experts call remarkable, and the security world is treating that as a reason to speed up a switch it was already planning. Most of the heavy lifting falls on banks, device makers and the companies that run the internet's plumbing, the AP reported. For regular people, the U.K. government's advice is simple: keep your phone, laptop and apps updated, because that is how the new encryption reaches you.",
+   "## What comes next",
+   "Expect pressure on organizations to move faster toward the 2031 target, and more joint work between AI labs and cryptographers. Not everyone needs to rush at the same speed: University of Surrey researcher Daniel Gardham told the AP that for a small local bakery, 2035 might be fine. For banks, hospitals and anyone holding secrets worth stealing, the message from Washington, London and Brussels is that the time to upgrade is now."
+  ],
+  "sources": [
+   {
+    "outlet": "Associated Press via WSB-TV",
+    "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+    "date": "2026-11-30",
+    "url": "https://www.wsbtv.com/news/technology/anthropic-says-it/ZJTXNXBEN47MZDC5CXB6IKH77Q/"
+   },
+   {
+    "outlet": "Associated Press via NY1",
+    "title": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
+    "date": "2026-12-03",
+    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+   }
+  ],
+  "minutes": 4
+ },
+ {
+  "slug": "nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
+  "topic": "music",
+  "date": "2026-12-07",
+  "until": "2026-12-11",
+  "title": "Foo Fighters Book Citi Field, Fenway and T-Mobile Park for 2027",
+  "dek": "The Take Cover tour adds 19 North American shows, with Public Enemy in Queens, Cage The Elephant in Boston and Viagra Boys in Seattle.",
+  "body": [
+   "Foo Fighters aren't done yet, but they're telling you when they will be. The band announced 19 more North American shows for 2027 on December 2, extending its Take Cover world tour into ballparks, stadiums and amphitheaters from May through August, JamBase and Blabbermouth reported.",
+   "## The local dates",
+   "New York: Friday, July 16, 2027, Citi Field in Queens, with Public Enemy and Nisemono, plus another act JamBase says is still to be announced.",
+   "Boston: Tuesday, July 27, 2027, Fenway Park, with Cage The Elephant and Teen Mortgage.",
+   "Seattle: Wednesday, August 25, 2027, T-Mobile Park, with Viagra Boys and Sprints.",
+   "## The rest of the run",
+   "The tour opens May 11 at American Family Field in Milwaukee, with Garbage on all six May shows, according to JamBase. The July leg leans on Cage The Elephant, with stops in Pittsburgh, Bangor, Moncton and Montreal. August brings The Black Crowes and Bully out west, plus a two-night stand at Shoreline Amphitheatre in Mountain View, California, where St. Vincent opens the second night. The North American run closes August 27 at Providence Park in Portland, Oregon. JamBase says the tour then heads to Europe and is set to wrap September 18 at Croke Park in Dublin.",
+   "## Why now",
+   "The shows back the band's 12th studio album, Your Favorite Toy, which Blabbermouth notes picked up Grammy nominations for Best Rock Album and Best Rock Song. It also sounds like a last call for a while. JamBase, citing Billboard, says Dave Grohl called this the band's last tour for this cycle, after which they can go away for a while. No length was given for the break.",
+   "## Tickets",
+   "The artist presale sign-up closed December 6. Blabbermouth says a newsletter presale runs Tuesday, December 8 at 10 a.m. local time, followed by a general artist presale Wednesday, December 9 from 10 a.m. to 10 p.m. Everything else goes on sale to the general public Thursday, December 10 at 10 a.m. local time through Ticketmaster and AXS, according to JamBase."
+  ],
+  "sources": [
+   {
+    "outlet": "JamBase",
+    "title": "Foo Fighters Expand Take Cover Tour With 19 North American Shows In 2027",
+    "date": "2026-12-02",
+    "url": "https://www.jambase.com/article/foo-fighters-tour-dates-north-america-2027"
+   },
+   {
+    "outlet": "Blabbermouth",
+    "title": "FOO FIGHTERS Announce 2027 North American 'Take Cover' Stadium And Amphitheater Tour",
+    "date": "2026-12-02",
+    "url": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour"
+   }
+  ],
+  "minutes": 1
  }
 ]

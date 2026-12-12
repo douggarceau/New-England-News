@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11T07:40:00-05:00",
+ "asof": "2026-12-12T07:45:00-05:00",
  "items": [
   {
    "h": "Boston Lyric Opera's The Queen of Spades Plays Symphony Hall in January",
@@ -46,26 +46,6 @@
    "story": "nat-frisco-king-samuel-l-jackson-paramount-dec-18-2026-12-08",
    "town": "National",
    "date": "2026-12-08",
-   "rank": 3
-  },
-  {
-   "h": "AI cracked a corner of encryption, and rival labs agree: upgrade now",
-   "sum": "Anthropic's unreleased models found a theoretical attack on lattice math, and OpenAI, Google and the NSA are pushing a faster move to post-quantum encryption.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
-   "story": "tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
-   "town": "National",
-   "date": "2026-12-07",
-   "rank": 3
-  },
-  {
-   "h": "Foo Fighters Book Citi Field, Fenway and T-Mobile Park for 2027",
-   "sum": "The Take Cover tour adds 19 North American shows, with Public Enemy in Queens, Cage The Elephant in Boston and Viagra Boys in Seattle.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
-   "story": "nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
-   "town": "National",
-   "date": "2026-12-07",
    "rank": 3
   },
   {
@@ -119,14 +99,14 @@
    "story": "midwinter-revels-american-crossroads-sanders-2026"
   },
   {
-   "h": "A Tree for Boston: Park Ranger Talk at the Common on Dec. 11",
-   "sum": "The 12:30 PM talk at the Boston Common Christmas tree is listed at no charge.",
+   "h": "Kiss 108 Jingle Ball at TD Garden: sombr, Hilary Duff, Nickelback",
+   "sum": "Sunday, December 13, 6:00 PM at TD Garden in the West End, with sombr, Hilary Duff and Nickelback.",
    "outlet": "The Boston Rambler",
-   "url": "?story=tree-for-boston-common-dec-11-2026",
-   "town": "Downtown",
-   "date": "2026-12-09",
-   "rank": 4,
-   "story": "tree-for-boston-common-dec-11-2026"
+   "url": "?story=kiss-108-jingle-ball-td-garden-2026-12-13",
+   "story": "kiss-108-jingle-ball-td-garden-2026-12-13",
+   "town": "West End",
+   "date": "2026-12-11",
+   "rank": 2
   },
   {
    "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
@@ -135,8 +115,8 @@
    "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
    "story": "boston-frostival-ferris-wheel-greenway-2026",
    "lead": true,
-   "town": "Downtown",
-   "date": "2026-12-11",
+   "town": "Back Bay",
+   "date": "2026-12-12",
    "rank": 2
   },
   {
@@ -147,17 +127,27 @@
    "story": "kiss-108-jingle-ball-td-garden-2026-12-13",
    "box": true,
    "town": "West End",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "rank": 2
   },
   {
-   "h": "Boston Today and Tonight: Holiday Pops, Revels and A Christmas Carol",
-   "sum": "Friday, December 11: Holiday Pops at 3:00 PM, then A Christmas Carol and Midwinter Revels at 7:00 PM.",
+   "h": "Andris Nelsons Leads Tchaikovsky Symphonies 1 and 6 at Symphony Hall",
+   "sum": "Four performances from Thursday, January 7, 2027, at 7:30 PM through Tuesday, January 12, at Symphony Hall in the Back Bay.",
    "outlet": "The Boston Rambler",
-   "url": "?story=today-and-tonight-2026-12-11",
-   "story": "today-and-tonight-2026-12-11",
+   "url": "?story=bso-nelsons-tchaikovsky-symphonies-1-6-2027",
+   "story": "bso-nelsons-tchaikovsky-symphonies-1-6-2027",
+   "town": "Back Bay",
+   "date": "2026-12-12",
+   "rank": 3
+  },
+  {
+   "h": "Boston Today and Tonight: Holiday Pops, Revels and 8-Bit Big Band",
+   "sum": "Holiday Pops at Symphony Hall at 3:00 PM, Midwinter Revels at Sanders Theatre at 2:00 PM and The 8-Bit Big Band at Berklee at 8:00 PM.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-12",
+   "story": "today-and-tonight-2026-12-12",
    "town": "Boston",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "rank": 1
   }
  ]
