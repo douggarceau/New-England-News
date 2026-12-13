@@ -4451,5 +4451,135 @@
    }
   ],
   "minutes": 1
+ },
+ {
+  "slug": "today-and-tonight-2026-12-12",
+  "topic": "family",
+  "date": "2026-12-12",
+  "until": "2026-12-12",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Holiday Pops, Revels and 8-Bit Big Band",
+  "dek": "Holiday Pops at Symphony Hall at 3:00 PM, Midwinter Revels at Sanders Theatre at 2:00 PM and The 8-Bit Big Band at Berklee at 8:00 PM.",
+  "body": [
+   "Saturday, December 12, brings holiday programming across Boston, from a children's matinee at Symphony Hall to a video game music concert at the Berklee Performance Center.",
+   "## For kids and families",
+   "#T {\"title\": \"For kids and families\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"11:00 AM\", \"Holiday Pops Kids' Matinee\", \"Symphony Hall, Back Bay\"], [\"2:00 PM\", \"A Christmas Carol, Commonwealth Shakespeare Company\", \"Emerson Cutler Majestic Theatre, Downtown\"], [\"2:00 PM\", \"Midwinter Revels: American Crossroads\", \"Sanders Theatre, Harvard University, Cambridge\"]]}",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, for grown-ups\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"3:00 PM\", \"Holiday Pops 2026\", \"Symphony Hall, Back Bay\"], [\"7:00 PM\", \"Amanda Carr and the Ken Clark Organ Trio\", \"Scullers Jazz Club, Allston\"], [\"8:00 PM\", \"The 8-Bit Big Band: The Great Video Game Songbook\", \"Berklee Performance Center, Back Bay\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Symphony Hall",
+    "title": "2026 Holiday Pops Kids' Matinee",
+    "date": "2026-12-12",
+    "url": "https://www.bso.org/events/kids-matinee-2026?performance=2026-12-12-11:00"
+   },
+   {
+    "outlet": "Commonwealth Shakespeare Company",
+    "title": "Commonwealth Shakespeare Company: A Christmas Carol",
+    "date": "2026-12-12",
+    "url": "https://commshakes.org/carol26"
+   },
+   {
+    "outlet": "Revels",
+    "title": "Midwinter Revels: American Crossroads",
+    "date": "2026-12-12",
+    "url": "https://revels.org/event/midwinter/"
+   },
+   {
+    "outlet": "Symphony Hall",
+    "title": "Holiday Pops 2026",
+    "date": "2026-12-12",
+    "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-12-15:00"
+   },
+   {
+    "outlet": "berklee.edu",
+    "title": "The 8-Bit Big Band: The Great Video Game Songbook",
+    "date": "2026-12-12",
+    "url": "https://www.berklee.edu/BPC/events/the-8-bit-big-band-the-great-video-game-songbook"
+   }
+  ]
+ },
+ {
+  "slug": "tech-google-gemini-4-neon-100-trillion-tokens-2026-12-08",
+  "topic": "culture",
+  "beat": "The AI race",
+  "date": "2026-12-08",
+  "until": "2026-12-12",
+  "minutes": 4,
+  "title": "Google says Gemini 4 Neon passed 100 trillion tokens in two weeks",
+  "dek": "Sundar Pichai reports record Gemini usage as Google's mid-priced model gains developers and reaches Search.",
+  "body": [
+   "Google says the newest member of its Gemini 4 family is being adopted faster than any model the company has released before. In a short post on X late last week, Alphabet chief executive Sundar Pichai wrote that Gemini 4 Neon had passed 100 trillion cumulative tokens on Google's developer APIs, and that it reached that mark 50 percent faster than earlier Gemini models, according to 9to5Google.",
+   "## What happened",
+   "Pichai's post, reported by 9to5Google on December 4, listed three figures. Neon crossed 100 trillion tokens processed through Google's APIs. Daily active users of Antigravity, Google's AI coding environment, rose more than 60 percent. And subscribers to Google AI Ultra, the company's $100-a-month plan, have more than doubled. Pichai also said usage of the Gemini app has reached all-time highs, though he did not give a user count.",
+   "The business analysis site FourWeekMBA, which tracked the announcement, said Neon reached the 100 trillion mark roughly two weeks after it launched. 9to5Google reported that the model arrived in November, pitched by Google as frontier-level intelligence at efficient costs.",
+   "## How it works in plain English",
+   "A token is a small piece of text, often part of a word, that an AI model reads or writes. Every question a developer's app sends to Neon, and every answer it returns, is counted in tokens. A running total of 100 trillion means businesses and programmers have been routing a very large volume of work through the model in a short time.",
+   "Neon sits in the middle of Google's Gemini 4 lineup, according to FourWeekMBA, which cited Google's own help pages for AI Mode in Search. Gemini 4 Hydrogen is the fast, everyday model available to all AI Mode users. Gemini 4 Carbon is described by Google as its new frontier model in Search, built to reason through the hardest problems. Neon falls between the two in both cost and capability. Neon and Carbon are open in Search to AI Pro and Ultra subscribers 18 and older, and Google says the models may carry daily usage limits.",
+   "## Who is behind it",
+   "Neon comes from Google DeepMind and is sold through Google's developer platform and inside its consumer products. 9to5Google reported separately that Neon is now available in AI Mode in Google Search. Outside Google, the AI search company Perplexity also serves the model. Its chief executive, Aravind Srinivas, wrote on X that Neon had crossed 1.11 trillion cumulative tokens on Perplexity in two weeks, according to FourWeekMBA.",
+   "## The numbers",
+   "Price is a large part of Google's case. FourWeekMBA, citing Google's API pricing page, reported that Neon costs $3 per million input tokens and $15 per million output tokens. Carbon, the top model, costs $4 and $20, which makes Neon about 25 percent cheaper on both counts. The Hans India reported that higher Gemini 4 API rates took effect on December 1, with paid input starting at $4 per million tokens and output at $20.",
+   "9to5Google's Daniel Bader described Neon as relatively affordable, extremely fast and remarkably intelligent. The publication tied the Antigravity growth to a period that followed a widely shared dispute over a banned Google account, after which Google updated the coding tool's terms.",
+   "## What the critics and rivals say",
+   "The figures come from Google and its partners, and they leave questions open. FourWeekMBA noted that Google has not said how much of the 100 trillion tokens came from any single customer, and that a token count measures volume, not the number of people using the model. The 50 percent speed claim compares Neon only with Google's own earlier models, not with competitors. Neither Google nor the reports cited here published head-to-head benchmark results against OpenAI, Anthropic or xAI.",
+   "The rivals are also moving. The Hans India reported that OpenAI plans to retire GPT-5, GPT-5 Mini and earlier versions from its API on December 11, pointing developers to its GPT-6.1 Sol and GPT-6.1 Terra models, and that OpenAI will stop accepting new self-serve fine-tuning jobs on December 15. The same report said there is no confirmed date for the next flagship releases from OpenAI or Anthropic.",
+   "## Why it matters to an ordinary reader",
+   "Most people never call an AI model directly, but they use the apps built on top of one. Developers tend to choose the model that gives acceptable quality at the lowest price, and the tokens they send are a practical measure of which company is winning that choice. A fast-growing middle-tier model means more of the search answers, coding helpers, customer-service chats and writing tools that people use each day may be running on Google's technology.",
+   "Neon's arrival in AI Mode also brings it directly into Google Search, the most widely used gateway to information online. For paying subscribers, the model that answers a complicated search question may now be the same one developers are adopting at scale.",
+   "## What comes next",
+   "FourWeekMBA reported that Google has not announced dates for further Gemini 4 models. The next measures to watch are whether Google publishes independent benchmark results for Neon, whether Ultra subscriber growth holds after the launch period, and how OpenAI's shift of developers to GPT-6.1 changes the competition for API business. For now, Google has made its claim in the plainest terms the industry uses: volume, speed and price."
+  ],
+  "sources": [
+   {
+    "outlet": "9to5Google",
+    "title": "Gemini 4 Neon pushes usage to 'all time highs,' Sundar Pichai says",
+    "date": "2026-12-04",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
+   },
+   {
+    "outlet": "FourWeekMBA",
+    "title": "What Is Gemini 4 Neon? Google's Middle Model, Explained",
+    "date": "2026-12-05",
+    "url": "https://fourweekmba.com/ai-what-is-gemini-4-neon-googles-middle-model-explained/"
+   },
+   {
+    "outlet": "The Hans India",
+    "title": "Upcoming AI Updates in December 2026: Google, OpenAI and More",
+    "date": "2026-12-01",
+    "url": "https://www.thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442"
+   }
+  ]
+ },
+ {
+  "slug": "nat-frisco-king-samuel-l-jackson-paramount-dec-18-2026-12-08",
+  "topic": "culture",
+  "date": "2026-12-08",
+  "until": "2026-12-12",
+  "minutes": 1,
+  "title": "Samuel L. Jackson's Frisco King premieres December 18 on Paramount+",
+  "dek": "Taylor Sheridan's Tulsa King spinoff follows a gangster who sets up shop in suburban Texas.",
+  "body": [
+   "Paramount+ will premiere Frisco King, a new drama starring Samuel L. Jackson, on Friday, December 18, according to TVLine. The series is a spinoff of Tulsa King and is written and executive produced by Taylor Sheridan.",
+   "## The story",
+   "Jackson plays Russell Lee Washington Jr., a gangster who settles in Frisco, Texas, on the advice of Sylvester Stallone's Dwight Manfredi, the lead character of Tulsa King. In the full trailer, released by Paramount+ and reported by TVLine on November 18, Manfredi tells him to look for a place with almost no crime, which leads him to the suburbs.",
+   "The official synopsis, as quoted by TVLine, says Lee finds a hustler's playground beneath the surface of suburban America. He recruits a protégé, a loyal driver and a growing network of partners, and turns small schemes into a larger operation as the stakes rise with each score.",
+   "## The cast",
+   "Stallone appears as Manfredi. TVLine reported that the cast also includes Asa Germann of Gen V as Teddy, a college dropout who becomes Lee's protégé; Kai Caster of Yellowstone as Keith, a hotel valet Lee recruits; Lila Pate of Outer Banks as London, a cheerleader who joins Lee's team; and Savanna Gann of English Teacher as Avery, another cheerleader working for him.",
+   "## Behind the camera",
+   "Sheridan, who created Yellowstone and its related series, leads a large group of executive producers that includes Stallone, Jackson, LaTanya Richardson Jackson, David C. Glasser, Ron Burkle, David Hutkin, Bob Yari, Keith Cox, Christina Alexandra Voros and Michael Friedman. Voros and Friedman each direct four episodes of the first season, according to TVLine. The series is produced by Paramount Television Studios and 101 Studios.",
+   "## How to watch",
+   "Frisco King debuts with two episodes on December 18. New episodes will follow each Friday on Paramount+, TVLine reported. The network has not announced the total number of episodes in the first season."
+  ],
+  "sources": [
+   {
+    "outlet": "TVLine",
+    "title": "Samuel L. Jackson's Frisco King: A Gangster Gains New Ground In Full Trailer",
+    "date": "2026-11-18",
+    "url": "https://www.tvline.com/2320137/frisco-king-season-1-release-date-paramount-plus-samuel-l-jackson"
+   }
+  ]
  }
 ]

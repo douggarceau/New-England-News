@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12T07:45:00-05:00",
+ "asof": "2026-12-13T07:45:00-05:00",
  "items": [
   {
    "h": "Boston Lyric Opera's The Queen of Spades Plays Symphony Hall in January",
@@ -27,26 +27,6 @@
    "town": "Seaport",
    "date": "2026-12-07",
    "rank": 9
-  },
-  {
-   "h": "Google says Gemini 4 Neon passed 100 trillion tokens in two weeks",
-   "sum": "Sundar Pichai reports record Gemini usage as Google's mid-priced model gains developers and reaches Search.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=tech-google-gemini-4-neon-100-trillion-tokens-2026-12-08",
-   "story": "tech-google-gemini-4-neon-100-trillion-tokens-2026-12-08",
-   "town": "National",
-   "date": "2026-12-08",
-   "rank": 3
-  },
-  {
-   "h": "Samuel L. Jackson's Frisco King premieres December 18 on Paramount+",
-   "sum": "Taylor Sheridan's Tulsa King spinoff follows a gangster who sets up shop in suburban Texas.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=nat-frisco-king-samuel-l-jackson-paramount-dec-18-2026-12-08",
-   "story": "nat-frisco-king-samuel-l-jackson-paramount-dec-18-2026-12-08",
-   "town": "National",
-   "date": "2026-12-08",
-   "rank": 3
   },
   {
    "h": "MIT Researchers Track an AI Data Center's Smog From Orbit",
@@ -99,38 +79,6 @@
    "story": "midwinter-revels-american-crossroads-sanders-2026"
   },
   {
-   "h": "Kiss 108 Jingle Ball at TD Garden: sombr, Hilary Duff, Nickelback",
-   "sum": "Sunday, December 13, 6:00 PM at TD Garden in the West End, with sombr, Hilary Duff and Nickelback.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=kiss-108-jingle-ball-td-garden-2026-12-13",
-   "story": "kiss-108-jingle-ball-td-garden-2026-12-13",
-   "town": "West End",
-   "date": "2026-12-11",
-   "rank": 2
-  },
-  {
-   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
-   "sum": "The wheel on the Rose Kennedy Greenway runs $4 rides, with drone shows on Boston Common on Dec. 12 and Dec. 19 at 6:00 PM and 8:00 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
-   "story": "boston-frostival-ferris-wheel-greenway-2026",
-   "lead": true,
-   "town": "Back Bay",
-   "date": "2026-12-12",
-   "rank": 2
-  },
-  {
-   "h": "Kiss 108 Jingle Ball at TD Garden: sombr, Hilary Duff, Nickelback",
-   "sum": "Sunday, December 13, 6:00 PM at TD Garden in the West End, with sombr, Hilary Duff and Nickelback.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=kiss-108-jingle-ball-td-garden-2026-12-13",
-   "story": "kiss-108-jingle-ball-td-garden-2026-12-13",
-   "box": true,
-   "town": "West End",
-   "date": "2026-12-12",
-   "rank": 2
-  },
-  {
    "h": "Andris Nelsons Leads Tchaikovsky Symphonies 1 and 6 at Symphony Hall",
    "sum": "Four performances from Thursday, January 7, 2027, at 7:30 PM through Tuesday, January 12, at Symphony Hall in the Back Bay.",
    "outlet": "The Boston Rambler",
@@ -141,13 +89,45 @@
    "rank": 3
   },
   {
-   "h": "Boston Today and Tonight: Holiday Pops, Revels and 8-Bit Big Band",
-   "sum": "Holiday Pops at Symphony Hall at 3:00 PM, Midwinter Revels at Sanders Theatre at 2:00 PM and The 8-Bit Big Band at Berklee at 8:00 PM.",
+   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
+   "sum": "The wheel on the Rose Kennedy Greenway runs $4 rides, with drone shows on Boston Common on Dec. 12 and Dec. 19 at 6:00 PM and 8:00 PM.",
    "outlet": "The Boston Rambler",
-   "url": "?story=today-and-tonight-2026-12-12",
-   "story": "today-and-tonight-2026-12-12",
+   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
+   "story": "boston-frostival-ferris-wheel-greenway-2026",
+   "lead": true,
+   "town": "Back Bay",
+   "date": "2026-12-13",
+   "rank": 2
+  },
+  {
+   "h": "Kiss 108 Jingle Ball at TD Garden: sombr, Hilary Duff, Nickelback",
+   "sum": "Sunday, December 13, 6:00 PM at TD Garden in the West End, with sombr, Hilary Duff and Nickelback.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=kiss-108-jingle-ball-td-garden-2026-12-13",
+   "story": "kiss-108-jingle-ball-td-garden-2026-12-13",
+   "box": true,
+   "town": "West End",
+   "date": "2026-12-13",
+   "rank": 2
+  },
+  {
+   "h": "Sutton Foster Joins the Boston Pops for Holiday Pops",
+   "sum": "Keith Lockhart leads the Boston Pops at Symphony Hall through December 28.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
+   "story": "boston-pops-holiday-pops-2026-symphony-hall",
+   "town": "Back Bay",
+   "date": "2026-12-13",
+   "rank": 3
+  },
+  {
+   "h": "Boston Today and Tonight: Holiday Pops, Revels and Jingle Ball",
+   "sum": "A Holiday Pops kids' matinee at 11:00 AM, Midwinter Revels at 1:00 PM, and Kiss 108 Jingle Ball at TD Garden at 6:00 PM.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-13",
+   "story": "today-and-tonight-2026-12-13",
    "town": "Boston",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "rank": 1
   }
  ]
