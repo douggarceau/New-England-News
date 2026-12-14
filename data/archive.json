@@ -4581,5 +4581,227 @@
     "url": "https://www.tvline.com/2320137/frisco-king-season-1-release-date-paramount-plus-samuel-l-jackson"
    }
   ]
+ },
+ {
+  "slug": "kiss-108-jingle-ball-td-garden-2026-12-13",
+  "topic": "music",
+  "date": "2026-12-11",
+  "until": "2026-12-13",
+  "minutes": 1,
+  "title": "Kiss 108 Jingle Ball at TD Garden: sombr, Hilary Duff, Nickelback",
+  "dek": "Sunday, December 13, 6:00 PM at TD Garden in the West End, with sombr, Hilary Duff and Nickelback.",
+  "body": [
+   "The Kiss 108 Jingle Ball plays TD Garden on Sunday, December 13, with the show starting at 6:00 PM. Doors are not stated in the listings, so check the ticket page for entry times.",
+   "## The lineup",
+   "The main listing names sombr, Hilary Duff and Nickelback, with TXT also on the bill. A second listing for the same festival at the same arena also names TOMORROW X TOGETHER and The Beaches, so check the ticket page for the final lineup before you go.",
+   "## Tickets",
+   "Tickets went on sale October 2 at noon through the TD Garden box office and ScoreBig, according to TicketNews. The sources reviewed do not state ticket prices. The venue is in the West End, downtown Boston."
+  ],
+  "sources": [
+   {
+    "outlet": "TicketNews",
+    "title": "Kiss 108 Jingle Ball Boston tickets on sale at TD Garden",
+    "date": "2026-09",
+    "url": "https://www.ticketnews.com/2026/09/kiss-108-jingle-ball-boston-tickets-on-sale-at-td-garden/"
+   },
+   {
+    "outlet": "Vivid Seats",
+    "title": "Kiss 108 Jingle Ball listing, TD Garden, December 13, 2026",
+    "date": "2026-12-11",
+    "url": "https://www.vividseats.com/kiss-108-jingle-ball-tickets-boston-td-garden-12-13-2026/production/7610809"
+   }
+  ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-13",
+  "topic": "family",
+  "date": "2026-12-13",
+  "until": "2026-12-13",
+  "title": "Boston Today and Tonight: Holiday Pops, Revels and Jingle Ball",
+  "dek": "A Holiday Pops kids' matinee at 11:00 AM, Midwinter Revels at 1:00 PM, and Kiss 108 Jingle Ball at TD Garden at 6:00 PM.",
+  "body": [
+   "Sunday brings a Holiday Pops kids' matinee to Symphony Hall, the Midwinter Revels to Sanders Theatre in Cambridge, and the Kiss 108 Jingle Ball to TD Garden. The picks below are listed by start time.",
+   "## For kids and families",
+   "#T {\"title\": \"For kids and families\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"11:00 AM\", \"2026 Holiday Pops Kids' Matinee\", \"Symphony Hall, Back Bay\"], [\"1:00 PM\", \"Midwinter Revels: American Crossroads\", \"Sanders Theatre, Cambridge\"], [\"2:00 PM\", \"A Christmas Carol, Commonwealth Shakespeare Company\", \"Emerson Cutler Majestic Theatre, Boston\"], [\"3:00 PM\", \"Holiday Pops 2026\", \"Symphony Hall, Back Bay\"]]}",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Tonight, for grown-ups\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"6:00 PM\", \"Kiss 108 Jingle Ball: Sombr, Hilary Duff, Nickelback\", \"TD Garden, West End\"], [\"6:00 PM\", \"Midwinter Revels: American Crossroads\", \"Sanders Theatre, Cambridge\"], [\"8:00 PM\", \"FORMIDABLE Aznavour: The Story of a Legend\", \"Berklee Performance Center, Boston\"], [\"8:00 PM\", \"An Evening with Lord Huron\", \"MGM Music Hall at Fenway, Boston\"], [\"8:00 PM\", \"Matt Rogers: This Time It's Really Christmas Tour\", \"Wilbur Theatre, Boston\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Symphony Hall",
+    "title": "2026 Holiday Pops Kids' Matinee",
+    "date": "2026-12-13",
+    "url": "https://www.bso.org/events/kids-matinee-2026?performance=2026-12-13-11:00"
+   },
+   {
+    "outlet": "Symphony Hall",
+    "title": "Holiday Pops 2026",
+    "date": "2026-12-13",
+    "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-13-15:00"
+   },
+   {
+    "outlet": "Vivid Seats",
+    "title": "Kiss 108 Jingle Ball: Sombr, Hilary Duff, Nickelback, TXT",
+    "date": "2026-12-13",
+    "url": "https://www.vividseats.com/kiss-108-jingle-ball-tickets-boston-td-garden-12-13-2026/production/7610809"
+   }
+  ],
+  "minutes": 1
+ },
+ {
+  "slug": "tech-boston-mit-satellite-data-center-pollution-2026-12-09",
+  "title": "MIT Researchers Track an AI Data Center's Smog From Orbit",
+  "dek": "A NASA satellite caught nitrogen oxide plumes from a Memphis supercomputer site at 19 times the rate expected for controlled turbines.",
+  "body": [
+   "A team at MIT has shown that the pollution from a single artificial intelligence data center can be measured from space. Their study, published in the Proceedings of the National Academy of Sciences and reported by MIT News on Dec. 9, used NASA's TEMPO air quality satellite to follow nitrogen oxide emissions from SpaceX's Colossus 2 facility in Memphis, Tennessee.",
+   "## What the satellite saw",
+   "Colossus 2 began operating in January 2026 and has run mostly on temporary gas turbines mounted on trailers. The researchers tracked the site from August 2025 through August 2026. They found no detectable plume before late 2025. After that, emissions averaged about 870 kilograms of nitrogen oxides an hour, roughly 1,900 pounds, and peaked near 1,250 kilograms an hour, about 2,750 pounds, in August 2026.",
+   "That rate is 19 times what the team would expect from turbines fitted with standard emissions controls, according to the study. Nitrogen oxides feed smog, ground-level ozone and acid rain. As of July 2026, 14 of the site's 69 turbines had selective catalytic reduction systems, which can remove more than 90 percent of the pollutant.",
+   "\"Turbines that are not equipped with this technology will emit a lot of NOx, which is what we're seeing,\" said Daniel Varon, an assistant professor of aeronautics and astronautics at MIT and an author of the study.",
+   "## How they did it",
+   "TEMPO, launched in April 2023, takes hourly air quality readings over North America. Kevin Gauld, an MIT graduate student and the lead author, averaged those readings into two-week windows and corrected for wind. The team checked its satellite estimates against smokestack measurements from seven U.S. power plants. Researchers from Carbon Mapper, a California nonprofit, also worked on the paper.",
+   "## Why it matters here",
+   "Data centers are multiplying as AI companies race for computing power, and many are coming online before permanent grid connections are ready. The MIT method gives regulators and neighbors a way to check emissions without access to the site. \"We've shown that satellites are a tool for monitoring air pollution from hyperscale AI data centers,\" Varon said."
+  ],
+  "sources": [
+   {
+    "outlet": "MIT News",
+    "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+    "date": "2026-12-09",
+    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+   }
+  ],
+  "topic": "culture",
+  "date": "2026-12-09",
+  "until": "2026-12-13",
+  "minutes": 2,
+  "beat": "Tech"
+ },
+ {
+  "slug": "tech-boston-hassabis-kresge-kornbluth-2026-12-09",
+  "title": "Demis Hassabis Tells a Packed Kresge Auditorium AI Went Commercial Too Fast",
+  "dek": "The Google DeepMind co-founder and Nobel laureate sat down with MIT President Sally Kornbluth and called human judgment essential to discovery.",
+  "body": [
+   "Demis Hassabis, the Nobel laureate who co-founded Google DeepMind, told a full house at MIT's Kresge Auditorium on Dec. 3 that the speed of artificial intelligence's move from the lab to the marketplace is his biggest worry. The conversation, hosted by MIT's McGovern Institute for Brain Research, was led by MIT President Sally Kornbluth, who put audience questions to him, according to MIT News.",
+   "## The race he worries about",
+   "\"AI became a commercial technology a bit quicker than we anticipated, with both the positives and negatives of that,\" said Hassabis, who also leads the drug discovery company Isomorphic Labs and serves as Alphabet's chief scientist. He said the commercial race has sharpened competition and made careful scientific work harder.",
+   "He described two risks: bad actors misusing the systems, and systems drifting from the goals their builders set. He said both need deliberate safeguards, and that universities such as MIT can help by working with industry on safety and transparency and by building tests that probe how these systems actually work.",
+   "## Where people still count",
+   "Hassabis argued that human expertise is not going away. \"It is often much harder to come up with a truly novel hypothesis than actually solve it,\" he said, adding that checking results in the lab still depends on people. He told students he sees new openings for founders and expects demand for in-person human connection to hold.",
+   "He closed on an optimistic note about science and medicine, provided the technology is steered with care. \"We are on the cusp of a new golden age of scientific discovery and wonder,\" he said."
+  ],
+  "sources": [
+   {
+    "outlet": "MIT News",
+    "title": "What does it mean to be a scientist in a world with AI?",
+    "date": "2026-12-07",
+    "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+   }
+  ],
+  "topic": "culture",
+  "date": "2026-12-09",
+  "until": "2026-12-13",
+  "minutes": 1,
+  "beat": "Tech"
+ },
+ {
+  "slug": "tech-boston-mit-cmu-robot-workspace-memory-2026-12-09",
+  "title": "MIT and Carnegie Mellon Teach Robots Which Memories to Keep",
+  "dek": "A system called Workspace Models hit about 92 percent success on pick-and-place tasks, roughly 25 points ahead of the next-best method.",
+  "body": [
+   "Robots forget, and when they try not to, they bog down. A team from MIT and Carnegie Mellon University says it has a fix: teach the machine to keep only what matters. The approach, called Workspace Models, was reported by eWeek on Dec. 3 and by MIT News on Dec. 1.",
+   "## The problem",
+   "A robot that stacks blocks or clears a table has to remember where things were a moment ago, even after they leave its field of view. Saving every past camera frame is not practical, said Pulkit Agrawal, an MIT associate professor who worked on the project. The memory grows too large and the robot slows down.",
+   "## The approach",
+   "The researchers, led by MIT's Nitish Dashora, used two vision-language models to study recordings of robot work and decide which details deserved to be remembered. Those larger models then trained a smaller one to store that information as compact numeric summaries. A lightweight control program reads those summaries and plans its next move in milliseconds.",
+   "In tests, the system succeeded about 92 percent of the time on cube pick-and-place tasks, both in simulation and on a real robot arm. That was roughly 25 percentage points better than the next-best method, eWeek reported.",
+   "## What comes next",
+   "The team noted limits. Computing demands still rise as tasks get longer, and the tests so far involved only cubes. The researchers plan to try recurrent network designs and vision-language models built for robotics. For Greater Boston's robotics companies, many of them founded out of MIT labs, the work points toward machines that can handle long jobs in cluttered rooms without stalling."
+  ],
+  "sources": [
+   {
+    "outlet": "eWeek",
+    "title": "MIT and Carnegie Mellon Teach Robots What to Remember",
+    "date": "2026-12-03",
+    "url": "https://www.eweek.com/news/mit-carnegie-mellon-robot-memory-workspace-models/"
+   },
+   {
+    "outlet": "MIT News",
+    "title": "A new form of memory helps robots learn complex skills",
+    "date": "2026-12-01",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+   }
+  ],
+  "topic": "culture",
+  "date": "2026-12-09",
+  "until": "2026-12-13",
+  "minutes": 1,
+  "beat": "Tech"
+ },
+ {
+  "slug": "tech-boston-startup-funding-ai-rounds-2026-12-09",
+  "title": "Greater Boston Startups Raise Less Money, Except in AI",
+  "dek": "A new State of Boston Startups report counts AI deals up from 34 to 44 while health care rounds fell from 148 to 118.",
+  "body": [
+   "Venture money is getting harder to find for young Greater Boston companies, with one exception: artificial intelligence. That is the finding of the State of Boston Startups report, compiled by Fiona Gallagher with data from the fundraising platform Metal and reported by Axios Boston on Dec. 2.",
+   "## The numbers",
+   "Early-stage startups in the region raised nearly $4 billion by the end of fiscal 2026, Axios reported, but across fewer rounds and fewer industries than the year before. Health care, long the backbone of the Boston startup scene, saw its rounds fall from 148 in fiscal 2025 to 118 in fiscal 2026. AI rounds rose from 34 to 44 over the same period.",
+   "\"AI is the only sector that's growing,\" the report states.",
+   "## A longer road to Series A",
+   "Companies are also waiting longer to graduate. Only 18 percent of the startups that raised seed money in 2022 have reached a Series A round, compared with 40 percent of the 2020 class, according to the report. The median gap between those rounds grew to 27.5 months, up from 18.",
+   "\"The market's getting pickier,\" the report says.",
+   "## What it means",
+   "For founders in Kendall Square, the Seaport and along Route 128, the message is plain: investors are writing fewer checks and asking for more proof first. Those building on AI still have the strongest hand, while biotech and health care companies face the steepest climb."
+  ],
+  "sources": [
+   {
+    "outlet": "Axios Boston",
+    "title": "Greater Boston startups see less fundraising, except for AI",
+    "date": "2026-12-02",
+    "url": "https://www.axios.com/local/boston/2026/12/02/greater-boston-early-stage-startup-ai-boom"
+   }
+  ],
+  "topic": "culture",
+  "date": "2026-12-09",
+  "until": "2026-12-13",
+  "minutes": 1,
+  "beat": "Tech"
+ },
+ {
+  "slug": "huntington-adia-clora-snatch-joy-2026",
+  "topic": "stage",
+  "date": "2026-11-05",
+  "until": "2026-12-13",
+  "minutes": 1,
+  "title": "Huntington Premieres Mfoniso Udofia's 'Adia & Clora Snatch Joy' Nov. 24 to Dec. 13",
+  "dek": "Opens Tuesday, Nov. 24 and runs through Dec. 13 at the Huntington Theatre on Huntington Avenue, with a press opening on Dec. 2.",
+  "body": [
+   "The Huntington Theatre Company opens the world premiere of Adia & Clora Snatch Joy on November 24, with performances through December 13. The play is the final chapter of Mfoniso Udofia's nine-play Ufot Family Cycle, and it is set in the South Carolina marshes.",
+   "## Two Daughters and a Search for Joy",
+   "Clora Abernathy and Adiaha Ufot are two devoted daughters who begin to explore desire, pleasure and joy for themselves. Udofia wrote the book, libretto and lyrics. Michael Ellis Ingram composed the score, which is sung a cappella, so the harmonies of the company's voices carry much of the storytelling. Awoye Timpo directs.",
+   "## Performance Dates",
+   "The press opening is Wednesday, December 2 at 7 p.m. An open-captioned performance takes place Tuesday, December 8 at 7 p.m., and an audio-described performance is set for Saturday, December 12 at 2 p.m. Those performances suit audiences who want captioned or audio-described access.",
+   "## Getting There and Tickets",
+   "The Huntington Theatre is at 264 Huntington Avenue in Boston. Tickets are available through the Huntington's production page, where the full performance schedule appears in the dates and times picker."
+  ],
+  "sources": [
+   {
+    "outlet": "Huntington Theatre Company",
+    "title": "Adia & Clora Snatch Joy",
+    "date": "2026-11-05",
+    "url": "https://www.huntingtontheatre.org/whats-on/adia-clora-snatch-joy/"
+   }
+  ],
+  "seo_title": "Adia & Clora Snatch Joy at the Huntington Theatre",
+  "seo_desc": "The Huntington Theatre Company premieres Mfoniso Udofia's Adia & Clora Snatch Joy, the last play of the Ufot Family Cycle, Nov. 24 to Dec. 13 in Boston.",
+  "keywords": [
+   "adia and clora snatch joy",
+   "huntington theatre company",
+   "mfoniso udofia",
+   "ufot family cycle",
+   "boston theater december 2026",
+   "huntington avenue boston"
+  ]
  }
 ]
