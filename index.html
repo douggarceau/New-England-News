@@ -360,8 +360,8 @@ html body #flagLine::before,html body #flagLine i{display:none!important}
 </style>
 <style>a.sh.sh-nolink{cursor:default}a.sh.sh-nolink:hover{transform:none}</style>
 <link rel="stylesheet" href="theme27.css?v=ce7f7812a6"><style id="t27cloak">html{background:#0A1428}body{opacity:0}</style><script>setTimeout(function(){var c=document.getElementById("t27cloak");c&&c.remove()},2500)</script><style id="noSignIn">/* Reading never needs an account: the Log in box shows only when someone presses Post a comment */html body #subBox:not(.ask),html body #subBox:not(.open){display:none!important}html body #nbSub,html body #nav #nbSub{display:none!important}.cmjoin{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.cmjoin .go{display:inline-flex}html body .cmban,html body p.cmban{margin:6px 0 10px!important;font:400 12px/1.4 var(--tx,Georgia,serif)!important;opacity:.85;color:inherit}html body p.adcp{margin:0 0 14px!important;font:700 17px/1.4 var(--tx,Georgia,serif)!important;color:#F3E9D2!important}html body p.adcp a{color:inherit!important;text-decoration:underline}</style>
-<link rel="stylesheet" href="press.css?v=fde7c8e93c">
-<script src="press.js?v=068a3c808c" data-edition="rambler" defer></script>
+<link rel="stylesheet" href="press.css?v=2cda80643ea">
+<script src="press.js?v=2cda80643ea" data-edition="rambler" defer></script>
 </head>
 <body>
 <title>The Boston Rambler</title><script>window.T27={"a": "#B5123A", "k": "Boston", "n": "RAMBLER", "tz": "America/New_York", "skin": "nautical", "sec": {"now": "#FF2D2D", "news": "#2F8CFF", "music": "#FF8A00", "tech": "#22C55E", "calendar": "#B65CFF", "explore": "#FFD400"}, "secFill": {"now": "#D41C1C", "news": "#1F66D1", "tech": "#13853F", "calendar": "#8A3FD6"}}</script><script src="theme27.js?v=4a0ad71954"></script>
@@ -2787,15 +2787,7 @@ fetch('data/directory.json?'+Math.floor(Date.now()/6e5),{cache:'no-cache'}).then
  sel.innerHTML='<option value="all">All businesses ('+d.items.length+')</option>'+d.cats.map(c=>'<option value="'+E(c)+'">'+E(c)+' ('+d.items.filter(x=>x.c===c).length+')</option>').join('');
  const fillCats=()=>{const h=hood?hood.value:'all',I=d.items.filter(x=>h==='all'||x.h===h),v=sel.value;sel.innerHTML='<option value="all">All businesses ('+I.length+')</option>'+d.cats.filter(c=>I.some(x=>x.c===c)).map(c=>'<option value="'+E(c)+'">'+E(c)+' ('+I.filter(x=>x.c===c).length+')</option>').join('');sel.value=[...sel.options].some(o=>o.value===v)?v:'all'};
  if(hood){hood.innerHTML='<option value="all">All neighborhoods</option>'+(d.hoods||[]).map(h=>'<option value="'+E(h)+'">'+E(h)+' ('+d.items.filter(x=>x.h===h).length+')</option>').join('');hood.hidden=!(d.hoods&&d.hoods.length);hood.addEventListener('change',()=>{fillCats();list.scrollTop=0;draw()})}
- sel.value=d.cats.find(c=>d.items.some(x=>x.c===c))||'all';draw();
- const rc=d.cats.filter(c=>d.items.some(x=>x.c===c));let idle=0,hov=false;
- const busy=()=>hov||q.value.trim()||open||(hood&&hood.value!=='all')||col.contains(document.activeElement);
- ['pointerenter','touchstart'].forEach(ev=>col.addEventListener(ev,()=>{hov=true},{passive:true}));
- col.addEventListener('pointerleave',()=>{hov=false;idle=0});
- ['input','change','click','scroll'].forEach(ev=>col.addEventListener(ev,()=>{idle=0},true));
- if(rc.length>1)setInterval(()=>{if(document.hidden)return;if(busy()){idle=0;return}if((idle+=5)<45)return;idle=0;if(!rc.includes(sel.value)&&sel.value!=='all')return;
-  const nx=rc[(rc.indexOf(sel.value)+1)%rc.length];list.style.transition='opacity .4s';list.style.opacity='0';
-  setTimeout(()=>{sel.value=nx;draw();list.scrollTop=0;list.style.opacity='1'},420)},5000);
+ sel.value='all';draw();
 }).catch(()=>{list.innerHTML='<div class="none">Directory unavailable. Please try again later.</div>'});
 q.addEventListener('input',draw);sel.addEventListener('change',draw);
 list.addEventListener('click',e=>{
