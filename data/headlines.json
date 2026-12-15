@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15T07:30:00-05:00",
+ "asof": "2026-12-15T13:35:00-05:00",
  "items": [
   {
    "h": "Midwinter Revels: American Crossroads at Sanders Theatre, Dec. 11 to 28",
@@ -78,6 +78,26 @@
    "town": "Statewide",
    "date": "2026-12-11",
    "rank": 4
+  },
+  {
+   "h": "Muppet Christmas Carol in Concert with the Boston Pops, Dec. 27 and 28",
+   "sum": "The 1992 film screens at Symphony Hall with the Boston Pops playing the score live at 2:00 PM on both dates.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=muppet-christmas-carol-boston-pops-symphony-hall-2026",
+   "story": "muppet-christmas-carol-boston-pops-symphony-hall-2026",
+   "town": "Back Bay",
+   "date": "2026-12-15",
+   "rank": 5
+  },
+  {
+   "h": "Pink Martini All-Stars present A Season of Stars at Berklee, Dec. 18",
+   "sum": "The 8:00 PM show at the Berklee Performance Center features Ari Shapiro, Edna Vazquez and Jimmie Herrod.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=pink-martini-all-stars-season-of-stars-berklee-2026",
+   "story": "pink-martini-all-stars-season-of-stars-berklee-2026",
+   "town": "Back Bay",
+   "date": "2026-12-15",
+   "rank": 5
   }
  ]
 }
