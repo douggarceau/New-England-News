@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15T13:35:00-05:00",
+ "asof": "2026-12-16T07:45:00-05:00",
  "items": [
   {
    "h": "Midwinter Revels: American Crossroads at Sanders Theatre, Dec. 11 to 28",
@@ -38,10 +38,10 @@
    "outlet": "The Boston Rambler",
    "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
    "story": "boston-frostival-ferris-wheel-greenway-2026",
-   "lead": true,
    "town": "Downtown",
-   "date": "2026-12-15",
-   "rank": 2
+   "date": "2026-12-16",
+   "rank": 2,
+   "lead": true
   },
   {
    "h": "Boston Ballet's Spring Experience 2027 Brings Three Balanchine Works",
@@ -98,6 +98,70 @@
    "town": "Back Bay",
    "date": "2026-12-15",
    "rank": 5
+  },
+  {
+   "h": "Thursday Night at the Gardner Museum Runs 5 to 9 PM on Dec. 17",
+   "sum": "The Isabella Stewart Gardner Museum's Thursday evening program includes art-making, with timed-entry reservations.",
+   "outlet": "Axios Boston",
+   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+   "town": "Boston",
+   "date": "2026-12-14",
+   "rank": 6
+  },
+  {
+   "h": "SoWa Christmas Market Opens Friday With More Than 100 Makers",
+   "sum": "The market runs 4 to 10 PM at SoWa Power Station, with $10 admission and children 12 and under at no charge.",
+   "outlet": "Axios Boston",
+   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+   "town": "Boston",
+   "date": "2026-12-14",
+   "rank": 7
+  },
+  {
+   "h": "Harvard Square Holiday Fair Enters Its Final Weekend",
+   "sum": "Handmade crafts and gifts run from noon to 7 PM Friday at the corner of JFK and Winthrop streets.",
+   "outlet": "Axios Boston",
+   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+   "town": "Cambridge",
+   "date": "2026-12-14",
+   "rank": 8
+  },
+  {
+   "h": "Somerville Lantern Parade Steps Off Thursday Evening",
+   "sum": "Residents carry handmade lanterns from 6 to 7:30 PM, starting at the Community Path at Cedar Street.",
+   "outlet": "Axios Boston",
+   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+   "town": "Somerville",
+   "date": "2026-12-14",
+   "rank": 9
+  },
+  {
+   "h": "Boston City Hall Opens Winter Exhibitions With a Reception Dec. 17",
+   "sum": "The 5 to 7 PM reception introduces new exhibitions by local artists, at no charge.",
+   "outlet": "Axios Boston",
+   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+   "town": "Boston",
+   "date": "2026-12-14",
+   "rank": 10
+  },
+  {
+   "h": "Porter Square Books Hosts a Jolabokaflod Reading Party Dec. 17",
+   "sum": "The Boston Edition event runs 6 to 8 PM with an Icelandic-style book exchange and silent reading.",
+   "outlet": "Axios Boston",
+   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
+   "town": "Seaport",
+   "date": "2026-12-14",
+   "rank": 11
+  },
+  {
+   "h": "Boston Today and Tonight: Holiday Pops and A Christmas Carol",
+   "sum": "Holiday Pops at 3 PM and a Commonwealth Shakespeare Company production at 7 PM lead tonight's listings.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-16",
+   "story": "today-and-tonight-2026-12-16",
+   "town": "Boston",
+   "date": "2026-12-16",
+   "rank": 1
   }
  ]
 }
