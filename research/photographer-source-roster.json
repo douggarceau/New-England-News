@@ -1,0 +1,244 @@
+{
+  "hub": "boston",
+  "category_id": 1,
+  "as_of": "2026-12-16",
+  "description": "Initial source registry. Public professional evidence only; do not infer private information or handles. Existing imported links have not been independently reverified in this batch. New records have public source evidence of local professional activity. Unconfirmed social links remain pending. This is a research roster, not a published public directory or a claim of a newsworthy event.",
+  "counts": {
+    "existing_imported": 0,
+    "new_evidence_reviewed": 11,
+    "total": 11
+  },
+  "records": [
+    {
+      "public_professional_name": "Nathan Smith",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://www.nathansmithphotos.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.nathansmithphotos.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert and emerging local artist photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Cam Cavagnaro",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://www.camcavagnarophoto.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.camcavagnarophoto.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "live events, film and street photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Riff Boston",
+      "actual_city_state": "Greater Boston, MA",
+      "official_urls": [
+        "https://riffboston.com/photography"
+      ],
+      "source_evidence_urls": [
+        "https://riffboston.com/photography"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert photography and music journalism"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Adam Tanner",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://adamtanner.squarespace.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://adamtanner.squarespace.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert and event photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Brent Goldman",
+      "actual_city_state": "Boston and New England",
+      "official_urls": [
+        "https://www.brentgoldmanevents.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.brentgoldmanevents.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "musicians, concerts and events"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Mikayla Ranson",
+      "actual_city_state": "Greater Boston, MA",
+      "official_urls": [
+        "https://mikaylaransonphoto.mypixieset.com/about/"
+      ],
+      "source_evidence_urls": [
+        "https://mikaylaransonphoto.mypixieset.com/about/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert photography and portraits"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Michael Rotiroti",
+      "actual_city_state": "Boston and North Shore, MA",
+      "official_urls": [
+        "https://michaelrotiroti.com/event-photographer-boston.html"
+      ],
+      "source_evidence_urls": [
+        "https://michaelrotiroti.com/event-photographer-boston.html"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concerts and cultural events"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Alyssa May",
+      "actual_city_state": "Boston-area documented music and dance coverage",
+      "official_urls": [
+        "https://alyssamayphoto.com/about-me"
+      ],
+      "source_evidence_urls": [
+        "https://alyssamayphoto.com/about-me"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "local music and dance events"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Ben Stas",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://photos.yardhawk.net/about.html"
+      ],
+      "source_evidence_urls": [
+        "https://photos.yardhawk.net/about.html"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "live music and photojournalism"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Bryan Lasky",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://www.boneydiego.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.boneydiego.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "music, festivals and portraits"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Pham Photography",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://www.pham.photo/"
+      ],
+      "source_evidence_urls": [
+        "https://www.pham.photo/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    }
+  ]
+}
