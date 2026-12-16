@@ -92,7 +92,8 @@
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://www.mlb.com/redsox/tickets/concerts/foo-fighters"
+        "https://www.mlb.com/redsox/tickets/concerts/foo-fighters",
+        "https://www.mlb.com/redsox/tickets/concerts/foo-fighters?partnerId=redirect-bos-foofighters"
       ],
       "verified_at": "2026-12-16",
       "notes": "Subject to final city licensing.",
