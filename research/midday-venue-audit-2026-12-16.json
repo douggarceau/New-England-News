@@ -1,0 +1,2553 @@
+{
+  "edition": "bos",
+  "run_date": "2026-12-16",
+  "run_type": "one_time_midday",
+  "rules_version": "2026-12-16.7",
+  "roster_candidates": 100,
+  "discovery_searches": 100,
+  "category_searches": 68,
+  "coverage_limitations": "One discovery query per category and venue; not all keyword variants or individual social accounts. Direct primary retrieval does not establish full date-level validation. Recurring schedules applied only to advertised days of the immediate week; holiday/special changes still require rechecking. No paid scraping.",
+  "counts": {
+    "primary_retrieved": 60,
+    "blocked": 2,
+    "pending": 38,
+    "venues_with_extracted_events": 19,
+    "new_events": 48,
+    "updated_existing": 10,
+    "duplicate_candidates_merged": 10,
+    "confirmed_cancellations": 0,
+    "skipped": []
+  },
+  "venues": [
+    {
+      "venue": "Symphony Hall",
+      "locality": "Back Bay",
+      "roster_source": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-16-15:00",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.bso.org/pops"
+      ],
+      "primary_event_candidates": 4,
+      "discovery_leads": [
+        {
+          "title": "Symphony Hall (Boston Symphony Orchestra and Boston Pops)",
+          "url": "https://roamboston.com/live-music/venues/symphony-hall/"
+        },
+        {
+          "title": "BSO | Boston Pops",
+          "url": "https://www.bso.org/pops"
+        },
+        {
+          "title": "BSO | Boston Pops",
+          "url": "https://www.bso.org/profiles/boston-pops"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Club Passim",
+      "locality": "Cambridge",
+      "roster_source": "https://www.passim.org/live-music/events/wintery-songs-in-eleventy-part-harmony/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.passim.org/"
+      ],
+      "primary_event_candidates": 9,
+      "discovery_leads": [
+        {
+          "title": "Passim | Live Music | Music Classes | Cambridge | Boston MA",
+          "url": "https://www.passim.org/"
+        },
+        {
+          "title": "Club Passim | Live Music Venue | Live Bands | Cambridge MA",
+          "url": "https://www.passim.org/live-music/"
+        },
+        {
+          "title": "Club Passim | Live Music Venue | Live Bands | Cambridge MA",
+          "url": "https://www.clubpassim.org/live-music/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Emerson Cutler Majestic Theatre",
+      "locality": "Downtown",
+      "roster_source": "https://commshakes.org/carol26",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Emerson Cutler Majestic Theatre, Boston — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=emerson-cutler-majestic-theatre"
+        },
+        {
+          "title": "Holiday Shows in Boston 2026: Nutcracker, Pops and More - Boston Theater",
+          "url": "https://boston.theater/holiday-shows-boston/"
+        },
+        {
+          "title": "Boston's Official Calendar of Events",
+          "url": "https://www.meetboston.com/events/?endDate=&startDate="
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "City Winery Boston",
+      "locality": "West End",
+      "roster_source": "https://tickets.citywinery.com/event/a-puresoul-christmas-mld5ur",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://citywinery.com/pages/locations/boston"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Restaurant & Live Music in the West End | City Winery Boston",
+          "url": "https://citywinery.com/pages/locations/boston"
+        },
+        {
+          "title": "Restaurant & Live Music in the West End | City Winery Boston",
+          "url": "https://citywinery.com/pages/locations/boston?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Acontext_id=&BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=BOHAY-Alice-Howe-11-26-22-7%3A30pm"
+        },
+        {
+          "title": "Restaurant & Live Music in the West End | City Winery Boston",
+          "url": "https://citywinery.com/pages/locations/boston?direct=true"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "City Winery Haymarket Lounge",
+      "locality": "West End",
+      "roster_source": "https://tickets.citywinery.com/event/shakedown-citi-ugk7kx",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://citywinery.com/pages/locations/boston?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Acontext_id=&BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=BOHAY-Alice-Howe-11-26-22-7%3A30pm",
+        "https://bostonartsacademy.org/foundation-event/the-art-of-possibility-with-ronnie-devoe/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Restaurant & Live Music in the West End | City Winery Boston",
+          "url": "https://citywinery.com/pages/locations/boston?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Acontext_id=&BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=BOHAY-Alice-Howe-11-26-22-7%3A30pm"
+        },
+        {
+          "title": "Restaurant & Live Music in the West End | City Winery Boston",
+          "url": "https://citywinery.com/pages/locations/boston?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Acontext_id=&BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=bos-holiday-lp"
+        },
+        {
+          "title": "Restaurant & Live Music in the West End | City Winery Boston",
+          "url": "https://citywinery.com/pages/locations/boston?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Acontext_id=&BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=BOS-Lisa-Bello-Mike-TMRF-5-14-22-8pm"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Jordan Hall",
+      "locality": "Fenway",
+      "roster_source": "https://handelandhaydn.org/concerts/26-27/baroque-christmas/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Jordan Hall Upcoming Shows · Fenway, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/jordan-hall"
+        },
+        {
+          "title": "Jordan Hall — Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/jordan-hall?event=85ae083c-be47-4af2-974d-9c0bad12847e"
+        },
+        {
+          "title": "Jordan Hall — Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/jordan-hall?event=7cc878eb-363a-410c-9f0f-a286a2f750e0"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Big Night Live",
+      "locality": "West End",
+      "roster_source": "https://www.ticketmaster.com/patrice-roberts-i-am-woman-boston-massachusetts-12-17-2026/event/0100643491B6674D",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.bignightlive.com/events",
+        "https://bostonmusicawards.com/product/boston-music-awards-2026/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Concerts & Events | Big Night Live Boston",
+          "url": "https://www.bignightlive.com/events"
+        },
+        {
+          "title": "Upcoming Concerts & Events | Big Night Live Boston",
+          "url": "https://bignightlive.com/events"
+        },
+        {
+          "title": "Big Night Live | Boston Live Music Venue | 110 Causeway St",
+          "url": "https://www.bignightlive.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Wilbur Theatre",
+      "locality": "Downtown",
+      "roster_source": "https://www.ticketmaster.com/christmas-with-the-celts-boston-massachusetts-12-17-2026/event/01006535A783C273",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thewilbur.com/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Home - Wilbur",
+          "url": "https://thewilbur.com/"
+        },
+        {
+          "title": "The Wilbur Schedule 2026-27: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/the-wilbur/"
+        },
+        {
+          "title": "The Wilbur - Boston, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/wilbur-theatre-tickets-boston/venue/8252?tt_scene=anchor_view"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "SoWa Power Station",
+      "locality": "South End",
+      "roster_source": "https://www.sowaboston.com/sowa-christmas-market/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.sowaboston.com/sowa-christmas-market/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "SoWa Christmas Market - SoWa Boston",
+          "url": "https://www.sowaboston.com/sowa-christmas-market/"
+        },
+        {
+          "title": "SoWa Power Station events calendar: 3 upcoming dates, Boston, MA · Suumer",
+          "url": "https://suumer.com/places/venue-a99db8cfab9cd669c6c6"
+        },
+        {
+          "title": "Goings On — SoWa Power Station — events & schedule",
+          "url": "https://www.goingson.co/greaterboston/boston/sowa-power-station"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Sanders Theatre, Harvard University",
+      "locality": "Cambridge",
+      "roster_source": "https://revels.org/event/midwinter/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "What’s Happening in Boston: Events & Things to Do | GoBoston — GoBoston.com",
+          "url": "https://www.goboston.com/whats-happening-boston"
+        },
+        {
+          "title": "Midwinter Revels: American Crossroads, A Solstice Celebration · Cambridge, MA | wknd",
+          "url": "https://wknd.app/r/69aw6f/midwinter-revels-american-crossroads-a-solstice-celebration"
+        },
+        {
+          "title": "Sanders Theatre, Harvard University, Cambridge: upcoming concerts and opera · SymphonyLocator",
+          "url": "https://www.symphonylocator.com/hall/sanders-theatre-cambridge/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Paradise Rock Club",
+      "locality": "Allston",
+      "roster_source": "https://www.ticketmaster.com/street-dogs-wreck-the-halls-boston-massachusetts-12-18-2026/event/01006530E5334BEB",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events | Crossroads Presents",
+          "url": "https://paradiserockclub.net/pages/events"
+        },
+        {
+          "title": "Events | Crossroads Presents",
+          "url": "https://www.paradiserockclub.org/pages/events"
+        },
+        {
+          "title": "Events | Crossroads Presents",
+          "url": "https://paradiserockclubboston.com/pages/events"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Berklee Performance Center",
+      "locality": "Back Bay",
+      "roster_source": "https://www.berklee.edu/BPC/events/pink-martini-all-stars-a-season-of-stars",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.berklee.edu/events/performance-venues/berklee-performance-center"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Berklee Performance Center | Berklee",
+          "url": "https://www.berklee.edu/events/performance-venues/berklee-performance-center"
+        },
+        {
+          "title": "Full Calendar of Events at the Berklee Performance Center | Berklee",
+          "url": "https://www.berklee.edu/BPC/full-calendar-of-events-at-the-bpc"
+        },
+        {
+          "title": "About the Berklee Performance Center | Berklee",
+          "url": "https://www.berklee.edu/events/performance-venues/berklee-performance-center/about-berklee-performance-center"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Brighton Music Hall",
+      "locality": "Allston",
+      "roster_source": "https://www.ticketmaster.com/manic-focus-18-boston-massachusetts-12-18-2026/event/01006545D7F64D76",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://brightonmusichall.com/pages/brighton-music-hall"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Brighton Music Hall | Crossroads Presents",
+          "url": "https://brightonmusichall.com/pages/brighton-music-hall"
+        },
+        {
+          "title": "Brighton Music Hall - Allston - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/124701/brighton-music-hall-allston-tickets"
+        },
+        {
+          "title": "Brighton Music Hall | Crossroads Presents",
+          "url": "https://orpheumtheaterboston.net/pages/brighton-music-hall"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Warehouse XI",
+      "locality": "Somerville",
+      "roster_source": "https://www.axs.com/events/1666903",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Warehouse XI - Somerville - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/131937/warehouse-xi-somerville-tickets/staticDetails"
+        },
+        {
+          "title": "Warehouse XI — Shows, Capacity & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/warehouse-xi"
+        },
+        {
+          "title": "Warehouse XI Tickets and Events | Good Seats",
+          "url": "https://www.goodseats.com/venues/warehouse-xi/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Rockwell",
+      "locality": "Somerville",
+      "roster_source": "https://therockwell.org/calendar/gladdy8rs-12-18/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://therockwell.org/calendar/month/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events for December 2026 – The Rockwell",
+          "url": "https://therockwell.org/calendar/month/"
+        },
+        {
+          "title": "The Rockwell - Somerville - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/131437/the-rockwell-somerville-tickets"
+        },
+        {
+          "title": "The Rockwell, Somerville — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=the-rockwell"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Scullers Jazz Club",
+      "locality": "Allston",
+      "roster_source": "https://www.ticketweb.com/search?q=soulful+motown",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://scullersjazz.com/calendar/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Calendar - Scullers Jazz Club",
+          "url": "https://scullersjazz.com/calendar/"
+        },
+        {
+          "title": "Scullers Jazz Club Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roamboston.com/live-music/venues/scullers-jazz-club/"
+        },
+        {
+          "title": "Scullers Jazz Club - Boston's #1 Jazz Club",
+          "url": "https://scullersjazz.com/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "House of Blues Boston",
+      "locality": "Fenway",
+      "roster_source": "https://www.ticketmaster.com/pigeons-playing-ping-pong-nye-2026-boston-massachusetts-12-31-2026/event/010064EFE3B83EE5",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://boston.houseofblues.com/shows"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "House of Blues Boston - Boston - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/118350/house-of-blues-boston-boston-tickets"
+        },
+        {
+          "title": "House of Blues Boston Show Tickets: 2026 Upcoming Concert Calendar",
+          "url": "https://boston.houseofblues.com/shows"
+        },
+        {
+          "title": "House of Blues Boston Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roamboston.com/live-music/venues/house-of-blues-boston/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Plough and Stars",
+      "locality": "Cambridge",
+      "roster_source": "https://app.songkick.com/concerts/43274107-samantha-farrell-at-plough-and-stars",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ploughandstars.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Plough and Stars — Cambridge, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/cambridge/the-plough-and-stars?event=c6b8b029-fd4d-42ba-8c57-8dade27dcd34"
+        },
+        {
+          "title": "The Plough and Stars",
+          "url": "https://www.ploughandstars.com/"
+        },
+        {
+          "title": "The Plough and Stars Upcoming Shows · Cambridge, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/the-plough-and-stars"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Royale",
+      "locality": "Downtown",
+      "roster_source": "https://www.axs.com/events/1676076/portugal-the-man-in-the-mountain-in-the-cloud-tickets?skin=boweryboston",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://royaleboston.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Royale Boston — Premier Live Music & Events Venue",
+          "url": "https://royaleboston.com/"
+        },
+        {
+          "title": "Royale Boston — Premier Live Music & Events Venue",
+          "url": "https://royaleboston.com/event/leisure/"
+        },
+        {
+          "title": "Royale Boston — Premier Live Music & Events Venue",
+          "url": "https://royaleboston.com/event/szn4/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Roadrunner",
+      "locality": "Brighton",
+      "roster_source": "https://www.axs.com/events/1612796/something-in-the-way-fest-2027-tickets",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.roadrunnerboston.com/plan-your-visit"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Roadrunner Boston",
+          "url": "https://www.roadrunnerboston.com/plan-your-visit"
+        },
+        {
+          "title": "Roadrunner Boston",
+          "url": "https://roadrunnerboston.com/"
+        },
+        {
+          "title": "Roadrunner Boston",
+          "url": "https://roadrunnerboston.com/shows"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Jazz Urbane Cafe",
+      "locality": "Roxbury",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.jazzurbanecafe.com/"
+      ],
+      "primary_event_candidates": 5,
+      "discovery_leads": [
+        {
+          "title": "Jazz Urbane Cafe — Boston Shows — finda.show",
+          "url": "https://www.finda.show/boston-ma/jazz-urbane-cafe"
+        },
+        {
+          "title": "HOME | Jazz Urbane",
+          "url": "https://www.jazzurbanecafe.com/"
+        },
+        {
+          "title": "Jazz Urbane Cafe Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/jazz-urbane-cafe"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Middle East",
+      "locality": "Central Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "blocked",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "blocked_attempt": {
+        "url": "https://www.mideastoffers.com/event/",
+        "reason": "Internal Error ()\n<Cite ref={\"turn818840456view0\"} /> [wordlim: 200] Source: open({\"ref_id\":\"turn237920159search1\",\"lineno\":null}); \nURL https://www.mideastoffers.com/event/ is not accessible via this tool."
+      },
+      "discovery_leads": [
+        {
+          "title": "The Middle East (Upstairs, Downstairs, Corner and ZuZu) Schedule",
+          "url": "https://roamboston.com/live-music/venues/middle-east/"
+        },
+        {
+          "title": "event | The Middle East Restaurant and Nightclub",
+          "url": "https://www.mideastoffers.com/event/"
+        },
+        {
+          "title": "Middle East, Cambridge: upcoming shows | Beacon",
+          "url": "https://app.beacon.buzz/venue/middle-east"
+        }
+      ],
+      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation."
+    },
+    {
+      "venue": "The Burren",
+      "locality": "Davis Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.burren.com/music.html"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Burren - Music 7 days a week: Rock, Trad, Americana, Bluegrass, Indie, jazz...",
+          "url": "https://www.burren.com/music.html"
+        },
+        {
+          "title": "The Burren, Somerville — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=the-burren"
+        },
+        {
+          "title": "The Burren schedule: 50 upcoming shows, Somerville",
+          "url": "https://dosidequests.com/us/ma/somerville/places/burren"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "McCarthy's",
+      "locality": "Porter Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Upstairs at McCarthy's — Shows & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/upstairs-at-mccarthys"
+        },
+        {
+          "title": "McCarthy's & Toad — Cambridge, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/cambridge/mccarthys-and-toad?event=aa3e0003-cc09-4a7b-bb54-b5f6a9203c01"
+        },
+        {
+          "title": "Goings On — Venues in Greater Boston",
+          "url": "https://www.goingson.co/greaterboston/venues"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "New England Conservatory",
+      "locality": "Fenway",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "New England Conservatory Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/new-england-conservatory"
+        },
+        {
+          "title": "New England Conservatory — Shows & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/new-england-conservatory"
+        },
+        {
+          "title": "New England Conservatory Concert Calendar",
+          "url": "https://bostonshows.org/venues/new-england-conservatory.html"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "O'Brien's Pub",
+      "locality": "Allston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://obrienspubboston.com/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "O'Brien's Pub Schedule 2026-27: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/obriens-pub-boston/"
+        },
+        {
+          "title": "O'Brien's Pub, Allston — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=obriens-pub"
+        },
+        {
+          "title": "O'Brien's Pub, Allston - Live music venue",
+          "url": "https://obrienspubboston.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Mad Monkfish",
+      "locality": "Central Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.themadmonkfish.com/jazz-schedule/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "The Mad Monkfish — Shows, Capacity & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/the-mad-monkfish"
+        },
+        {
+          "title": "Jazz Schedule | The Mad Monkfish in Cambridge, MA",
+          "url": "https://www.themadmonkfish.com/jazz-schedule/"
+        },
+        {
+          "title": "The Mad Monkfish — Boston Shows — finda.show",
+          "url": "https://www.finda.show/boston-ma/the-mad-monkfish"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Wally's Cafe",
+      "locality": "Roxbury",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://wallyscafe.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Wally's Café Jazz Club — Live Jazz Nightly in Boston | Est. 1947",
+          "url": "https://wallyscafe.com/"
+        },
+        {
+          "title": "Jam Sessions · Boston · Dec 16, 2026 · Tickets",
+          "url": "https://clubgre2jazz.com/us/shows/jam-sessions-2026-12-16-wally-s-cafe-jazz-club/"
+        },
+        {
+          "title": "Live Jazz This Week in Boston | Jazz DateBook",
+          "url": "https://jazzdatebook.com/boston/this-week"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Club Café",
+      "locality": "Back Bay",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.clubcafe.com/events/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events – Club Café Boston",
+          "url": "https://www.clubcafe.com/events/"
+        },
+        {
+          "title": "Boston’s Best Cabaret and Drag Performance – Club Café Boston",
+          "url": "https://www.clubcafe.com/full-calendar/"
+        },
+        {
+          "title": "Club Café Upcoming Shows · Back Bay, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/club-caf%C3%A9"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Sally O'Brien's",
+      "locality": "Union Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.sallyobriensbar.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Sally O'briens",
+          "url": "https://www.sallyobriensbar.com/"
+        },
+        {
+          "title": "Sally O'Brien's — Shows, Capacity & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/sally-obriens"
+        },
+        {
+          "title": "Sally O'Brien's, Upcoming Events in Somerville on Do617",
+          "url": "https://do617.com/venues/sally-o-brien-s"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Satellite",
+      "locality": "Inman Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Satellite Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/satellite"
+        },
+        {
+          "title": "Satellite — Shows, Capacity, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/satellite"
+        },
+        {
+          "title": "Remnant Satellite Concerts — Cambridge Live Music Schedule & Tickets | Riff Boston",
+          "url": "https://riffboston.com/venues/remnant-satellite"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Lizard Lounge",
+      "locality": "Harvard Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://lizardloungeclub.com/events/summary/?eventDisplay=past&tribe-bar-date=2026-12-23"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Summary of Events from December 10 – December 21 – Lizard Lounge Club",
+          "url": "https://lizardloungeclub.com/events/summary/?eventDisplay=past&tribe-bar-date=2026-12-23"
+        },
+        {
+          "title": "Events from November 23 – December 5 – Lizard Lounge Club",
+          "url": "https://lizardloungeclub.com/events/list/?tribe-bar-date=2026-11-23"
+        },
+        {
+          "title": "Events from December 7 – December 10 – Lizard Lounge Club",
+          "url": "https://lizardloungeclub.com/events/list/?tribe-bar-date=2026-12-02"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Silhouette Lounge",
+      "locality": "Allston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Silhouette Lounge: live music in Boston | MATO",
+          "url": "https://ma.to/venue/thesilhouetteallston"
+        },
+        {
+          "title": "Allston Live Music, Massachusetts · OffGrid Music",
+          "url": "https://offgrid.music/ma/allston"
+        },
+        {
+          "title": "Past events at Silhouette Lounge, Boston | MATO",
+          "url": "https://ma.to/venue/thesilhouetteallston/past"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Square Root",
+      "locality": "Roslindale",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://squarerootrozzie.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Coffee Shop Near Roslindale | the Square Root",
+          "url": "https://squarerootrozzie.com/"
+        },
+        {
+          "title": "Square Root Upcoming Shows · Roslindale, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/square-root"
+        },
+        {
+          "title": "The Square Root - Roslindale · Roslindale: what’s on and directions, 29 coming up | SideQuest",
+          "url": "https://dosidequests.com/us/ma/roslindale/places/square-root-roslindale"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Black Rose",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.blackroseboston.com/about/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Black Rose — Boston Shows — finda.show",
+          "url": "https://www.finda.show/boston-ma/the-black-rose"
+        },
+        {
+          "title": "About The Black Rose - Historic Faneuil Hall Boston",
+          "url": "https://www.blackroseboston.com/about/"
+        },
+        {
+          "title": "The Black Rose Concert Calendar",
+          "url": "https://bostonshows.org/venues/the-black-rose.html"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Druid",
+      "locality": "Inman Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Druid Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/the-druid"
+        },
+        {
+          "title": "The Druid — Shows, Capacity, Bag Policy & T Access | foobos",
+          "url": "https://foobos.net/venue/the-druid"
+        },
+        {
+          "title": "Goings On — Irish Session — Thursday, December 17, 2026 at The Druid",
+          "url": "https://www.goingson.co/greaterboston/cambridge/the-druid/irish-session-2026-12-17"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Lilypad",
+      "locality": "Inman Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.lilypadinman.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Lilypad | Music Venue & Event Space",
+          "url": "https://www.lilypadinman.com/"
+        },
+        {
+          "title": "Lily Pad Schedule 2026-27: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/lilypad-inman/"
+        },
+        {
+          "title": "The Lilypad | Music Venue & Event Space",
+          "url": "https://www.lilypadinman.com/home"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Mr. Dooley's",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.mrdooleys.com/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Mr. Dooley's Boston",
+          "url": "https://www.mrdooleys.com/"
+        },
+        {
+          "title": "Events for December 2026 – Mr. Dooley's Boston",
+          "url": "https://www.mrdooleys.com/events/month/2026-12/"
+        },
+        {
+          "title": "Events from June 15 – July 25 – Mr. Dooley's Boston",
+          "url": "https://www.mrdooleys.com/events/list/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Cantab Lounge",
+      "locality": "Central Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.thecantablounge.com/faq"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Cantab Lounge, Upcoming Events in Cambridge on Do617",
+          "url": "https://do617.com/venues/cantab-lounge"
+        },
+        {
+          "title": "FAQ | The Cantab Lounge",
+          "url": "https://www.thecantablounge.com/faq"
+        },
+        {
+          "title": "The Cantab Lounge | Live Music in Cambridge",
+          "url": "https://www.thecantablounge.com/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Green Dragon Tavern",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.greendragonboston.com/venue/the-green-dragon-tavern/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "The Green Dragon Tavern – The Green Dragon Tavern",
+          "url": "https://www.greendragonboston.com/venue/the-green-dragon-tavern/"
+        },
+        {
+          "title": "Events from December 15 – December 21 – The Green Dragon Tavern",
+          "url": "https://www.greendragonboston.com/events/list/"
+        },
+        {
+          "title": "Events for December 2026 – The Green Dragon Tavern",
+          "url": "https://www.greendragonboston.com/events/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Toad",
+      "locality": "Porter Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Toad — Shows, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/toad"
+        },
+        {
+          "title": "Toad Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/toad"
+        },
+        {
+          "title": "Past shows at Toad | foobos",
+          "url": "https://new.foobos.net/venue/toad/history"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "ZuZu",
+      "locality": "Central Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "ZuZu Venue Calendar & Indie Shows | Indie DateBook",
+          "url": "https://indiedatebook.com/boston/venue/zuzu"
+        },
+        {
+          "title": "ZuZu Upcoming Shows · Central Square, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/zuzu"
+        },
+        {
+          "title": "ZuZu Concerts — Cambridge Live Music Schedule & Tickets | Riff Boston",
+          "url": "https://riffboston.com/venues/zuzu"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Bebop",
+      "locality": "Fenway",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.thebebopboston.com/new-events/rza3xnx6dmh282n-8wbh5-scnz6-59gza-xd72r-89w87-en7lz-jy9jz-xapyy-lkyr7-4r7yr-e6prt-ngjwt-hw2am-kk83e"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "**TIME CHANGE FOR DECEMBER**Stump! Trivia at The Bebop — The Bebop",
+          "url": "https://www.thebebopboston.com/new-events/rza3xnx6dmh282n-8wbh5-scnz6-59gza-xd72r-89w87-en7lz-jy9jz-xapyy-lkyr7-4r7yr-e6prt-ngjwt-hw2am-kk83e"
+        },
+        {
+          "title": "LIVE MUSIC CALENDAR — The Bebop",
+          "url": "https://thebebop.squarespace.com/new-events"
+        },
+        {
+          "title": "The Bebop: Next Dec 9 · 2 Upcoming Events | Boston, MA | VenuNite",
+          "url": "https://venunite.com/ma/venues/the-bebop-boston-ma"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Kestra",
+      "locality": "Seaport",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.kestrarestaurant.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Kestra | Official Site",
+          "url": "https://www.kestrarestaurant.com/"
+        },
+        {
+          "title": "Kestra — Shows, Capacity, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/kestra"
+        },
+        {
+          "title": "Kestra Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/kestra"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Redbones",
+      "locality": "Davis Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://redbones.com/happenings/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Happenings – Redbones",
+          "url": "https://redbones.com/happenings/"
+        },
+        {
+          "title": "Redbones Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/redbones"
+        },
+        {
+          "title": "Redbones — Shows, Capacity, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/redbones"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Row Hotel",
+      "locality": "Assembly Row",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://assemblyrow.com/events/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Events - Assembly Row",
+          "url": "https://assemblyrow.com/events/"
+        },
+        {
+          "title": "Events from December 15 – December 22 – Assembly Row",
+          "url": "https://assemblyrow.com/events-calendar/"
+        },
+        {
+          "title": "Events from December 15 – December 22 – Assembly Row",
+          "url": "https://assemblyrow.com/event/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Tryst",
+      "locality": "Arlington",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.trystrestaurant.com/events"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events | Tryst",
+          "url": "https://www.trystrestaurant.com/events"
+        },
+        {
+          "title": "Tryst — Shows, Capacity & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/tryst"
+        },
+        {
+          "title": "Tryst Upcoming Shows · Arlington, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/tryst"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Rosa y Marigold",
+      "locality": "Fenway",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Rosa y Marigold Upcoming Shows · Fenway, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/rosa-y-marigold"
+        },
+        {
+          "title": "By 135872 at 12:29 pm, Jul 14, 2025",
+          "url": "https://www.boston.gov/sites/default/files/file/2025/07/Voting%20Agenda%207-17-25.docx.pdf#page=7"
+        },
+        {
+          "title": "Voting Minutes 7-17-25.docx",
+          "url": "https://www.boston.gov/sites/default/files/file/2025/07/Voting%20Minutes%207-17-25.docx.pdf#page=9"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Deep Cuts",
+      "locality": "Medford",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Deep Cuts — Medford, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/medford/deep-cuts?event=080d9b19-bf67-4438-819a-35310652a24c"
+        },
+        {
+          "title": "Deep Cuts — Medford, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/medford/deep-cuts?event=322df942-a095-41ab-86c8-57d6b690677c"
+        },
+        {
+          "title": "Deep Cuts — Medford, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/medford/deep-cuts?event=3e8ea9d5-bafe-4c79-a185-db2b86a34b70"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Lou's",
+      "locality": "Harvard Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Lou's Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/lous"
+        },
+        {
+          "title": "Lou's — Shows, Capacity, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/lous"
+        },
+        {
+          "title": "Lou’s, Cambridge — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=lous"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Off the Rails Boston",
+      "locality": "Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.offtherailsboston.com/events"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events · Off The Rails Boston",
+          "url": "https://www.offtherailsboston.com/events"
+        },
+        {
+          "title": "Off The Rails Boston | Live Music & BBQ",
+          "url": "https://www.offtherailsboston.com/"
+        },
+        {
+          "title": "Off The Rails — Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/off-the-rails"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Sonia",
+      "locality": "Central Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "blocked",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "blocked_attempt": {
+        "url": "https://www.mideastoffers.com/sonia/",
+        "reason": "Internal Error ()\n<Cite ref={\"turn945906277view0\"} /> [wordlim: 200] Source: open({\"ref_id\":\"turn265963536search1\",\"lineno\":null}); \nURL https://www.mideastoffers.com/sonia/ is not accessible via this tool."
+      },
+      "discovery_leads": [
+        {
+          "title": "Sonia Schedule 2026-27: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/sonia/"
+        },
+        {
+          "title": "Sonia | The Middle East Restaurant and Nightclub",
+          "url": "https://www.mideastoffers.com/sonia/"
+        },
+        {
+          "title": "Sonia Venue Calendar & Indie Shows | Indie DateBook",
+          "url": "https://indiedatebook.com/boston/venue/sonia"
+        }
+      ],
+      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation."
+    },
+    {
+      "venue": "Aeronaut Brewing",
+      "locality": "Union Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Aeronaut Brewing Company Concerts — Somerville Live Music Schedule & Tickets | Riff Boston",
+          "url": "https://riffboston.com/venues/aeronaut-brewing-company"
+        },
+        {
+          "title": "Aeronaut Brewing Company — Somerville, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/somerville/aeronaut-brewing-company?event=434e1f46-b0a9-488c-b287-32caa9cf71bb"
+        },
+        {
+          "title": "Aeronaut Brewing Company — Somerville, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/somerville/aeronaut-brewing-company?event=48c4d37a-0d5a-41f0-b1dc-58000f949109"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Lower Mills Tavern",
+      "locality": "Dorchester",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.lowermillstavern.com/livemusicschedule/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Live Music | Lower Mills Tavern in Boston, MA",
+          "url": "https://www.lowermillstavern.com/livemusicschedule/"
+        },
+        {
+          "title": "Lower Mills Tavern - Gastropub in Dorchester, MA",
+          "url": "https://www.lowermillstavern.com/"
+        },
+        {
+          "title": "Lower Mills Tavern — Shows, Capacity & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/lower-mills-tavern"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Lithuanian Club",
+      "locality": "South Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.sblca.org/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "HOME | SBLCA",
+          "url": "https://www.sblca.org/"
+        },
+        {
+          "title": "Lithuanian Club — Shows, Capacity & Bag Policy | foobos",
+          "url": "https://new.foobos.net/venue/lithuanian-club"
+        },
+        {
+          "title": "Lithuanian Club Upcoming Shows · Boston, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/lithuanian-club"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Jungle",
+      "locality": "Union Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Jungle Community Music Club Concerts — Somerville Live Music Schedule & Tickets | Riff Boston",
+          "url": "https://riffboston.com/venues/the-jungle-community-music-club"
+        },
+        {
+          "title": "The Jungle: Next Dec 16 · 13 Upcoming Events | VenuNite",
+          "url": "https://venunite.com/ma/venues/the-jungle-ma"
+        },
+        {
+          "title": "The Jungle Community Music Club, Upcoming Events in Somerville",
+          "url": "https://do617.com/venues/the-jungle-community-music-club"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Sinclair",
+      "locality": "Harvard Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Sinclair Schedule 2026-27: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/the-sinclair/"
+        },
+        {
+          "title": "The Sinclair Upcoming Shows · Harvard Square, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/the-sinclair"
+        },
+        {
+          "title": "The Sinclair, Cambridge — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=the-sinclair"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Beehive",
+      "locality": "South End",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.beehiveboston.com/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "The Beehive Boston | Live Music Restaurant & Bar | 541 Tremont Street, Boston, MA, USA",
+          "url": "https://www.beehiveboston.com/"
+        },
+        {
+          "title": "The Beehive Schedule 2026-27: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/the-beehive/"
+        },
+        {
+          "title": "The Beehive, Boston — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=the-beehive"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Phoenix Landing",
+      "locality": "Central Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.thephoenixlanding.com/events"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Phoenix Landing Events — The Phoenix Landing",
+          "url": "https://thephoenixlanding.squarespace.com/events"
+        },
+        {
+          "title": "The Phoenix Landing Events — The Phoenix Landing",
+          "url": "https://www.thephoenixlanding.com/events"
+        },
+        {
+          "title": "Phoenix Landing Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/phoenix-landing"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Midway Cafe",
+      "locality": "Jamaica Plain",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Midway Cafe Upcoming Shows · Jamaica Plain, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/midway-cafe"
+        },
+        {
+          "title": "The Midway Café, Jamaica Plain — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=the-midway-cafe"
+        },
+        {
+          "title": "Midway Café — Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/jamaica-plain/midway-caf?event=f8b702a9-17fd-4f60-bf02-c7cae401dce7"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Regattabar",
+      "locality": "Harvard Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "BIG NEWS - Regattabar on the Road-PR, Arrow St Arts - Harvard Square Business Association",
+          "url": "https://harvardsquare.com/news/big-news-regattabar-on-the-road-pr-arrow-st-arts/"
+        },
+        {
+          "title": "Regattabar Schedule 2026: Upcoming Events and Gigs, Boston",
+          "url": "https://roamboston.com/live-music/venues/regattabar/"
+        },
+        {
+          "title": "Regattabar is (temporarily) closing; what’s next? Plenty! – The Bay State Banner",
+          "url": "https://baystatebanner.com/2026/10/15/regattabar-is-temporarily-closing-whats-next-plenty/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Grace By Nia",
+      "locality": "Seaport",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.gracebynia.com/home"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Grace by Nia, Boston: past events and what's on | MATO",
+          "url": "https://ma.to/venue/gracebynia"
+        },
+        {
+          "title": "Grace By Nia | Supper Club · Boston Seaport Live Soul Music",
+          "url": "https://www.gracebynia.com/home"
+        },
+        {
+          "title": "Grace By Nia | Supper Club · Boston Seaport Live Soul Music",
+          "url": "https://www.gracebynia.com/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Hobgoblin",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.hobgoblinbar.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Hobgoblin Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/hobgoblin"
+        },
+        {
+          "title": "Hobgoblin — Shows, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/hobgoblin"
+        },
+        {
+          "title": "HobGoblin | Gastropub & Piano Bar in Boston, MA",
+          "url": "https://www.hobgoblinbar.com/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Mrs. Murphy's",
+      "locality": "Medford",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Live Music in Medford, MA",
+          "url": "https://bostonshows.org/cities/medford.html"
+        },
+        {
+          "title": "Medford Live Music, Massachusetts · OffGrid Music",
+          "url": "https://offgrid.music/ma/medford"
+        },
+        {
+          "title": "Samantha Rae Official Medford Tickets, Mrs. Murphy’s Pub Dec 12, 2026 | Bandsintown",
+          "url": "https://www.bandsintown.com/e/108286873-samantha-rae-official-at-mrs.-murphy%27s-pub?came_from=3350"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Portico Brewing",
+      "locality": "Ward Two",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://porticobrewing.com/upcoming-events"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Events — Portico Brewing",
+          "url": "https://porticobrewing.com/upcoming-events"
+        },
+        {
+          "title": "Portico Brewing — Somerville, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/somerville/portico-brewing?event=9e0fad80-e25e-4660-b7a7-70d433fbc106"
+        },
+        {
+          "title": "Portico Brewing events calendar: 12 upcoming dates, Somerville, MA · Suumer",
+          "url": "https://suumer.com/places/venue-7c605cca8e27479d860a"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Brighton Elks Lodge",
+      "locality": "Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Brighton Elk's Lodge - Brighton Main Streets",
+          "url": "https://brightonmainstreets.org/venue/brighton-elks-lodge/"
+        },
+        {
+          "title": "Brighton Elk’s Lodge events calendar: 1 upcoming date, Brighton, MA · Suumer",
+          "url": "https://suumer.com/places/venue-49a53d3819c6f871aa43"
+        },
+        {
+          "title": "Brighton Elks Lodge — Shows, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/brighton-elks-lodge"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "the Armory",
+      "locality": "Spring Hill",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://artsatthearmory.org/upcoming-events/"
+      ],
+      "primary_event_candidates": 6,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Events | The Center for the Arts at the Armory",
+          "url": "https://artsatthearmory.org/upcoming-events/"
+        },
+        {
+          "title": "Music – The Center for Arts at the Armory",
+          "url": "https://artsatthearmory.org/events/categories/music/"
+        },
+        {
+          "title": "Arts at the Armory - Historic Multi-Purpose Arts Venue in Somerville",
+          "url": "https://artsatthearmory.org/page/66/?mo=12&yr=2026"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Emmets Irish Pub",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Emmets Irish Pub — Shows, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/emmets-irish-pub"
+        },
+        {
+          "title": "Emmets Irish Pub — Shows, Bag Policy & T Access | foobos",
+          "url": "https://foobos.net/venue/emmets-irish-pub"
+        },
+        {
+          "title": "Emmets Irish Pub Upcoming Shows · Boston, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/emmets-irish-pub"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Brendan Behan Pub",
+      "locality": "Jamaica Plain",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.brendanbehanjp.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "HOME | Brendan Behan Pub",
+          "url": "https://www.brendanbehanjp.com/"
+        },
+        {
+          "title": "Brendan Behan Pub — Shows, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/brendan-behan-pub"
+        },
+        {
+          "title": "Brendan Behan Pub Guide: Bag Policy, Parking, Food & Nearby | foobos",
+          "url": "https://new.foobos.net/guides/brendan-behan-pub"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Porter Belly's",
+      "locality": "Brighton",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Porter Belly's Pub - Brighton Main Streets",
+          "url": "https://brightonmainstreets.org/venue/porter-bellys-pub/"
+        },
+        {
+          "title": "Porter Belly's — Shows, Bag Policy & T Access | foobos",
+          "url": "https://new.foobos.net/venue/porter-bellys"
+        },
+        {
+          "title": "Porter Belly's Pub - Brighton Main Streets",
+          "url": "https://brightonmainstreets.org/organizer/porter-bellys-pub/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Medford Brewing Company",
+      "locality": "Medford",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://medfordbrew.com/events/list/?tribe-bar-date=2026-12-07"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events from December 8 – December 20 – Medford Brewing Company",
+          "url": "https://medfordbrew.com/events/list/?tribe-bar-date=2026-12-07"
+        },
+        {
+          "title": "Events from December 19 – January 12, 2027 – Medford Brewing Company",
+          "url": "https://medfordbrew.com/events/list/?tribe-bar-date=2026-12-19"
+        },
+        {
+          "title": "Events from December 16 – January 8, 2027 – Medford Brewing Company",
+          "url": "https://medfordbrew.com/events/list/?tribe-bar-date=2026-12-16"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Crystal Ballroom",
+      "locality": "Davis Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.crystalballroomboston.com/events/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Live Concerts & Events in Boston Area | The Crystal Ballroom",
+          "url": "https://www.crystalballroomboston.com/events/"
+        },
+        {
+          "title": "Crystal Ballroom at Somerville Theatre Schedule and Events",
+          "url": "https://roamboston.com/live-music/venues/crystal-ballroom/"
+        },
+        {
+          "title": "Crystal Ballroom at Somerville Theatre - Somerville - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/128324/crystal-ballroom-at-somerville-theatre-somerville-tickets"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Hennessy’s Bar",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Downtown Boston Irish pub Hennessy's has closed",
+          "url": "https://www.boston.com/news/local-news/2026/07/29/hennessys-in-downtown-boston-has-closed-plans-to-transfer-liquor-license-to-new-seaport-restaurant/"
+        },
+        {
+          "title": "Hennessy’s Bar — Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/hennessy-s-bar?event=5ce3c0a4-18b4-4f87-9deb-1e3ef8074e42"
+        },
+        {
+          "title": "Hennessy’s Boston closing after 30 years – NBC Boston",
+          "url": "https://www.nbcboston.com/entertainment/food-drink-nightlife/hennessys-iconic-irish-bar-in-downtown-boston-is-closes-after-30-years/3988396/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Huntington Theatre",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.huntingtontheatre.org/plan-your-visit/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Plan Your Visit | Huntington Theatre Company",
+          "url": "https://www.huntingtontheatre.org/plan-your-visit/"
+        },
+        {
+          "title": "Huntington Theatre at Huntington Avenue Theatre Tickets",
+          "url": "https://www.goodseats.com/venues/huntington-theatre-at-huntington-avenue-theatre/"
+        },
+        {
+          "title": "Huntington Theatre - Boston, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/huntington-theatre-tickets-boston/venue/8217?tt_scene=anchor_view"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Multicultural Arts Center",
+      "locality": "East Cambridge",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://multiculturalartscenter.org/events/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events - Multicultural Arts Center",
+          "url": "https://multiculturalartscenter.org/events/"
+        },
+        {
+          "title": "Events - Multicultural Arts Center",
+          "url": "https://multiculturalartscenter.org/events/6/"
+        },
+        {
+          "title": "Visit - Multicultural Arts Center",
+          "url": "https://multiculturalartscenter.org/about/visit/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Hibernian Hall",
+      "locality": "Roxbury",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.madison-park.org/venue/hibernian-hall/?hide_subsequent_recurrences=1"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Hibernian Hall - Madison Park Development Corporation",
+          "url": "https://www.madison-park.org/venue/hibernian-hall/?hide_subsequent_recurrences=1"
+        },
+        {
+          "title": "Hibernian Hall - Madison Park Development Corporation",
+          "url": "https://www.madison-park.org/what-we-do/arts-culture/hibernian-hall/"
+        },
+        {
+          "title": "Hibernian Hall events calendar: 1 upcoming date, Roxbury, MA · Suumer",
+          "url": "https://suumer.com/places/venue-6f80f5b031c53dfe6f85"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Long Live Roxbury",
+      "locality": "Roxbury",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Long Live Roxbury events: 28 coming up, Boston | SideQuest",
+          "url": "https://dosidequests.com/us/ma/boston/places/long-live-roxbury"
+        },
+        {
+          "title": "Long Live Roxbury, Upcoming Events in Boston on Do617",
+          "url": "https://do617.com/venues/long-live-roxbury"
+        },
+        {
+          "title": "Long Live Roxbury, Boston — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=long-live-roxbury"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Fenway Center",
+      "locality": "Fenway",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Fenway Center, Boston — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=fenway-center"
+        },
+        {
+          "title": "Fenway Center events calendar: 9 upcoming dates, Boston, MA · Suumer",
+          "url": "https://suumer.com/places/venue-bde7120bc47a7271a875"
+        },
+        {
+          "title": "Goings On — Fenway Center — events & schedule",
+          "url": "https://www.goingson.co/greaterboston/boston/fenway-center"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Emerson Colonial Theatre",
+      "locality": "Downtown Boston",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://us.atgtickets.com/venues/emerson-colonial-theatre/whats-on/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Emerson Colonial Theatre - Boston - Broadway.org - Presented by The Broadway League",
+          "url": "https://www.broadway.org/theatres/emerson-colonial-theatre-boston"
+        },
+        {
+          "title": "Upcoming Events at Emerson Colonial Theatre | Official Box Office | ATG Tickets",
+          "url": "https://us.atgtickets.com/venues/emerson-colonial-theatre/whats-on/"
+        },
+        {
+          "title": "Emerson Colonial Theatre - Boston, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/Emerson-Colonial-Theatre-tickets-Boston/venue/8207?tt_scene=anchor_view"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Somerville Theatre",
+      "locality": "Davis Square",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.somervilletheatre.com/calendar/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Repertory Calendar - Somerville Theatre",
+          "url": "https://www.somervilletheatre.com/calendar/"
+        },
+        {
+          "title": "Somerville Theatre - Somerville, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/somerville-theatre-tickets-somerville/venue/8238?language=en-us&tt_scene=anchor_view"
+        },
+        {
+          "title": "Somerville Theatre - Somerville - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/126085/somerville-theatre-somerville-tickets"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "MGM Music Hall",
+      "locality": "Fenway",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ticketmaster.com/MGM-Music-Hall-at-Fenway-tickets-Boston/venue/9407?tt_scene=anchor_view"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "MGM Music Hall at Fenway - Boston, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/MGM-Music-Hall-at-Fenway-tickets-Boston/venue/9407?tt_scene=anchor_view"
+        },
+        {
+          "title": "MGM Music Hall at Fenway - Boston, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/mgm-music-hall-at-fenway-tickets-boston/venue/9407?tt_scene=anchor_view"
+        },
+        {
+          "title": "MGM Music Hall at Fenway - Boston, MA | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/mgm-music-hall-at-fenway-billets-boston/venue/9407?tt_scene=anchor_view"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Red Room",
+      "locality": "Back Bay",
+      "roster_source": "https://bostonshows.org/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Red Room at Cafe 939 Venue Calendar & Indie Shows | Indie DateBook",
+          "url": "https://indiedatebook.com/boston/venue/red-room-at-cafe-939-h9p4p4"
+        },
+        {
+          "title": "The Red Room at Cafe 939, Upcoming Events in Boston on Do617",
+          "url": "https://do617.com/venues/the-red-room-at-cafe-939"
+        },
+        {
+          "title": "Red Room Upcoming Shows · Back Bay, MA · OffGrid Music",
+          "url": "https://offgrid.music/ma/venue/red-room"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Alice & Monarch",
+      "locality": "Cambridge",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://aliceandmonarch.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Alice | Restaurants in Cambridge, MA",
+          "url": "https://aliceandmonarch.com/"
+        },
+        {
+          "title": "Alice & Monarch schedule: 4 upcoming shows, Cambridge",
+          "url": "https://dosidequests.com/us/ma/cambridge/places/alice-and-monarch"
+        },
+        {
+          "title": "Alice - Cambridge Office for Tourism",
+          "url": "https://cambridgeusa.org/listings/alice/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Lord Hobo Boston",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Lord Hobo Boston: Trivia Nights, Boston MA | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/lord-hobo-boston-boston"
+        },
+        {
+          "title": "Voting Minutes 8-28-25.docx",
+          "url": "https://www.boston.gov/sites/default/files/file/2025/08/Voting%20Minutes%208-28-25.docx.pdf#page=13"
+        },
+        {
+          "title": "The Boston Calendar - Boston events that don't suck",
+          "url": "https://www.thebostoncalendar.com/events?date=2027-01-01&day=30&month=12&year=2026"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Remnant Brewing",
+      "locality": "Somerville",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.remnantsomerville.com/weeklyevents"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Events — Remnant Brewing",
+          "url": "https://www.remnantsomerville.com/weeklyevents"
+        },
+        {
+          "title": "Calendar & Events & Music NEW — Remnant Brewing",
+          "url": "https://www.remnantsomerville.com/calendar-events-music"
+        },
+        {
+          "title": "Links | Explore our Offerings — Remnant Brewing",
+          "url": "https://www.remnantsomerville.com/quick-links"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Sunset Cantina",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://bostonsunsetcantina.com/contact-sunset-cantina-boston/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Contact Sunset Cantina Boston | Reservations, Catering & Events",
+          "url": "https://bostonsunsetcantina.com/contact-sunset-cantina-boston/"
+        },
+        {
+          "title": "Sunset Cantina: Next Dec 31 · 2 Upcoming Events | Boston, MA | VenuNite",
+          "url": "https://venunite.com/ma/venues/sunset-cantina-ma"
+        },
+        {
+          "title": "Sunset Cantina, Boston: past events and what's on | MATO",
+          "url": "https://ma.to/venue/sunsetcantinaboston"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Carrie Nation (Cocktail Club)",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Carrie Nation Cocktail Club — Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/carrie-nation-cocktail-club?event=79ba584b-135b-4904-a124-562dadf28806"
+        },
+        {
+          "title": "Carrie Nation Cocktail Club, Boston — upcoming events | Boston Insider",
+          "url": "https://bostoninsider.com/venue.php?v=carrie-nation-cocktail-club"
+        },
+        {
+          "title": "Carrie Nation Cocktail Club events calendar: 11 upcoming dates, Boston, MA · Suumer",
+          "url": "https://suumer.com/places/venue-05b0ae08ed3924b6c586"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Lamplighter Brewing Co. - CX Taproom",
+      "locality": "Cambridge",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Lamplighter Brewing Co.",
+          "url": "https://www.eventbrite.com/o/lamplighter-brewing-co-12408758507"
+        },
+        {
+          "title": "Jeopardy! Bar League at Lamplighter Brewing Co. - CX Taproom, every Monday · Suumer",
+          "url": "https://suumer.com/nights/venue-e0dc952b0865d74092fd/trivia-monday"
+        },
+        {
+          "title": "Lamplighter Brewing Co. - CX Taproom: Trivia Nights, Cambridge MA | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/lamplighter-brewing-co-cx-taproom-cambridge"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Local 149",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Local 149 — South Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/local-149?event=3dabe6b0-4eda-4f49-80ff-d70083f94466"
+        },
+        {
+          "title": "Local 149 — South Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/local-149"
+        },
+        {
+          "title": "Local 149 — South Boston, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/boston/local-149?event=384d0cf6-e1a9-451b-bb41-bdc4e43a5fd8"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Lulu's Allston",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.lulusallston.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Lulu's Allston",
+          "url": "https://www.lulusallston.com/"
+        },
+        {
+          "title": "Lulu's Allston · Allston: shows and what’s on, 5 coming up | SideQuest",
+          "url": "https://dosidequests.com/us/ma/allston/places/lulu-s-allston"
+        },
+        {
+          "title": "Lulu's Allston events calendar: 1 every week, Allston, MA · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-7fd869f986636632e7b0"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Puddingstone Tavern",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Puddingstone Tavern, Boston, MA: Mondays & Saturdays",
+          "url": "https://www.findtrivia.us/ma/boston/puddingstone-tavern"
+        },
+        {
+          "title": "Trivia Night at The Puddingstone Tavern [12/26/26]",
+          "url": "https://www.thebostoncalendar.com/events/trivia-night-at-the-puddingstone-tavern--254"
+        },
+        {
+          "title": "Trivia Night at The Puddingstone Tavern [12/19/26]",
+          "url": "https://www.thebostoncalendar.com/events/trivia-night-at-the-puddingstone-tavern--253"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Brown Jug",
+      "locality": "Chelsea",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Trivia Events at The Brown Jug | TriviaScout",
+          "url": "https://triviascout.com/bar/the-brown-jug"
+        },
+        {
+          "title": "The Brown Jug events calendar: 2 every week, Chelsea, MA · Suumer",
+          "url": "https://suumer.com/places/venue-763142c3d48a1bc21807"
+        },
+        {
+          "title": "The Brown Jug — Sandwich, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/sandwich/the-brown-jug?event=b33d6184-d37b-4fab-8d7f-3c03b8147eee"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Publick House",
+      "locality": "Brookline",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://publickhousebrookline.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Publick House",
+          "url": "https://publickhousebrookline.com/"
+        },
+        {
+          "title": "The Publick House: Trivia Nights, Brookline MA | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/the-publick-house-brookline"
+        },
+        {
+          "title": "The Publick House – Brookline, MA | Events & Info | Partybody",
+          "url": "https://partybody.com/venue/the-publick-house"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Top Mix Bar & Kitchen - Cambridge",
+      "locality": "Cambridge",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Top Mix Bar & Kitchen - Cambridge, Cambridge, MA: Mondays 7pm",
+          "url": "https://www.findtrivia.us/ma/cambridge/top-mix-bar-kitchen-cambridge"
+        },
+        {
+          "title": "Top Mix Bar & Kitchen - Cambridge: Trivia Nights, Cambridge MA | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/top-mix-bar-and-kitchen-cambridge-cambridge"
+        },
+        {
+          "title": "Top Mix Bar & Kitchen Cambridge - Cambridge Office for Tourism",
+          "url": "https://cambridgeusa.org/listings/top-mix-bar-kitchen-cambridge/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Trillium Brewing Company (Fort Point)",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Boston Calendar - Boston events that don't suck",
+          "url": "https://www.thebostoncalendar.com/events?date=2026-12-22&day=14&month=12&year=2026"
+        },
+        {
+          "title": "The Boston Calendar - Boston events that don't suck",
+          "url": "https://www.thebostoncalendar.com/events?date=2026-12-26&day=21&month=12&year=2026"
+        },
+        {
+          "title": "The Boston Calendar - Boston events that don't suck",
+          "url": "https://www.thebostoncalendar.com/events?date=2026-12-22&day=7&month=12&year=2026"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Hamilton Restaurant",
+      "locality": "Brookline",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://hamiltonbrookline.com/-events"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Hamilton Restaurant and Bar - Events",
+          "url": "https://hamiltonbrookline.com/-events"
+        },
+        {
+          "title": "Hamilton Restaurant & Bar — Brookline, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/brookline/hamilton-restaurant-and-bar?event=c3b0bb34-6f2f-488a-8c44-28eaf3ef24b2"
+        },
+        {
+          "title": "Hamilton Restaurant & Bar — Brookline, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/brookline/hamilton-restaurant-and-bar?event=0bf53de1-0bc7-48b3-965a-fc245fa12b1d"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Night Shift Brewing",
+      "locality": "Everett",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Night Shift Brewing, Upcoming Events in Everett on Do617",
+          "url": "https://do617.com/venues/night-shift-brewing"
+        },
+        {
+          "title": "Night Shift Brewing - Everett — Everett, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/everett/night-shift-brewing-everett?event=1a8d3fc4-b1ad-44f4-94a7-ba7825dc6423"
+        },
+        {
+          "title": "Night Shift Brewing - Everett — Everett, Massachusetts | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ma/everett/night-shift-brewing-everett?event=75024251-d1d1-4022-bbb4-846d1782d6d4"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Charlie's Kitchen",
+      "locality": "Cambridge",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "December 17 2024 Hearing Agenda.pdf",
+          "url": "https://www.cambridgema.gov/Departments/licensecommission/Calendar/2024/12/17/-/media/D7602A9C5B7F48B9AF8DBB9749657C71.ashx#page=10"
+        },
+        {
+          "title": "Annual Common Victualler, Alcohol and/or Entertainment License",
+          "url": "https://www.cambridgema.gov/-/media/files/licensecommission/agendas/2025/licensecommissionagenda121625.pdf#page=11"
+        },
+        {
+          "title": "The Boston Calendar - Boston events that don't suck",
+          "url": "https://www.thebostoncalendar.com/events?date=2026-12-26&day=8&month=12&year=2026"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Locke Bar & Restaurant",
+      "locality": "Cambridge",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thelockebar.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Best American in Cambridge | Locke Bar & Restaurant",
+          "url": "https://thelockebar.com/"
+        },
+        {
+          "title": "Locke Bar & Restaurant: Trivia Nights, Cambridge MA | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/locke-bar-and-restaurant-cambridge"
+        },
+        {
+          "title": "Trivia at Locke Bar & Restaurant, Cambridge, MA: Mondays 8pm",
+          "url": "https://www.findtrivia.us/ma/cambridge/locke-bar-restaurant"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "The Quiet Few",
+      "locality": "Greater Boston",
+      "roster_source": "https://karaokeandtrivia.com/ma/boston/trivia",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.thequietfew.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Quiet Few – 331 Sumner Street – East Boston, MA",
+          "url": "https://www.thequietfew.com/"
+        },
+        {
+          "title": "The Quiet Few events calendar: 1 upcoming date, Boston, MA · Suumer",
+          "url": "https://suumer.com/places/venue-df469525c2ac7d37529a"
+        },
+        {
+          "title": "The Quiet Few: Trivia Nights, Boston MA | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/the-quiet-few-boston"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    }
+  ]
+}
