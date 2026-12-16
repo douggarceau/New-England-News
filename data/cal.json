@@ -3891,18 +3891,21 @@
     },
     {
       "date": "2027-03-16",
-      "time": "7 PM",
+      "time": "8:00 PM",
       "artists": "Ashe: The Girl of Your Dreams Tour",
-      "venue": "House of Blues Boston",
+      "venue": "MGM Music Hall at Fenway",
       "hood": "Fenway",
       "genre": "live",
       "price": "",
       "ages": "",
-      "url": "https://www.ticketmaster.com/ashe-the-girl-of-your-dreams-boston-massachusetts-03-16-2027/event/01006554DBA3669A",
-      "src": "",
+      "url": "https://www.ticketmaster.com/ashe-the-girl-of-your-dreams-tour-boston-03-16-2027/event/0100655CB8F657C4",
+      "src": "Ticketmaster",
       "hours": "",
       "address": "",
-      "blurb": ""
+      "blurb": "",
+      "source_url": "https://www.ticketmaster.com/ashe-the-girl-of-your-dreams-tour-boston-03-16-2027/event/0100655CB8F657C4",
+      "verification_status": "primary_source_checked",
+      "last_verified_at": "2026-12-16"
     },
     {
       "date": "2027-03-17",
