@@ -20,3 +20,6 @@ Read the current canonical matrix `douggarceau/islandnewsmedia:research/local-so
 
 ## Boston radio research source — 2026-12-16
 Monitor WBZ NewsRadio 1030 (https://wbznewsradio.iheart.com/) and its official event calendar (https://wbznewsradio.iheart.com/calendar/) as recurring Boston-area news, event and public-personality discovery sources. Follow official public station announcements and local hosts' public professional pages for genuinely newsworthy developments within the 50-mile hub. Retain the 500-person independent local roster goal; the station is a research source, not a featured advertiser or counted individual. Use organizer confirmation and the standard daily workflow, no additional paid scraping.
+
+## Boston Phoenix archive — 2026-12-16
+Use The Boston Phoenix digital archive (https://phoenix.library.northeastern.edu/available-digitally/) as a supplementary historical source for Boston-area musicians, clubs, cultural history, past interviews and archival leads. The paper ceased publication in March 2013; never treat archival listings as current events. Follow leads to current official public professional sources and independently verify any new news or event. Keep the archive linked in What I Cover under music journalism.
