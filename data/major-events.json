@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "hub": "boston",
+  "timezone": "America/New_York",
+  "last_verified": "2026-12-16",
+  "events": [
+    {
+      "id": "noah27",
+      "event_name": "Noah Kahan",
+      "event_type": "Concert",
+      "venue": "Fenway Park",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-05-29",
+      "event_end": null,
+      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts",
+      "primary_ticket_url": null,
+      "ticket_status": "Announced — check current ticket availability",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.mlb.com/redsox/tickets/concerts"
+      ],
+      "verified_at": "2026-12-16",
+      "performance_dates": [
+        "2027-05-29",
+        "2027-05-30",
+        "2027-06-01",
+        "2027-06-02",
+        "2027-06-21",
+        "2027-06-22"
+      ],
+      "notes": "Six shows. Subject to final city licensing.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "morgan27",
+      "event_name": "Morgan Wallen",
+      "event_type": "Concert",
+      "venue": "Gillette Stadium",
+      "actual_city_state": "Foxborough, MA",
+      "event_start": "2027-06-25T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.gillettestadium.com/events/morgan-wallen-last-time-i-checked-tour/",
+      "primary_ticket_url": null,
+      "ticket_status": "Official ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.gillettestadium.com/events/morgan-wallen-last-time-i-checked-tour/"
+      ],
+      "verified_at": "2026-12-16",
+      "performance_dates": [
+        "2027-06-25",
+        "2027-06-26"
+      ],
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "lowell27",
+      "event_name": "Lowell Folk Festival",
+      "event_type": "Festival",
+      "venue": "Downtown Lowell",
+      "actual_city_state": "Lowell, MA",
+      "event_start": "2027-07-23",
+      "event_end": "2027-07-25",
+      "official_event_url": "https://lowellfolkfestival.org/",
+      "primary_ticket_url": null,
+      "ticket_status": "Dates announced; admission details to be confirmed",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://lowellfolkfestival.org/"
+      ],
+      "verified_at": "2026-12-16",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "foo27",
+      "event_name": "Foo Fighters",
+      "event_type": "Concert",
+      "venue": "Fenway Park",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-07-27",
+      "event_end": null,
+      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts/foo-fighters",
+      "primary_ticket_url": null,
+      "ticket_status": "Official ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.mlb.com/redsox/tickets/concerts/foo-fighters"
+      ],
+      "verified_at": "2026-12-16",
+      "notes": "Subject to final city licensing.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "fob27",
+      "event_name": "Fall Out Boy",
+      "event_type": "Concert",
+      "venue": "Fenway Park",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-07-30",
+      "event_end": null,
+      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts",
+      "primary_ticket_url": null,
+      "ticket_status": "Announced — check current ticket availability",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.mlb.com/redsox/tickets/concerts"
+      ],
+      "verified_at": "2026-12-16",
+      "notes": "Subject to final city licensing.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "slipknot27",
+      "event_name": "Slipknot",
+      "event_type": "Concert",
+      "venue": "Fenway Park",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-07-31",
+      "event_end": null,
+      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts",
+      "primary_ticket_url": null,
+      "ticket_status": "Announced — check current ticket availability",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.mlb.com/redsox/tickets/concerts"
+      ],
+      "verified_at": "2026-12-16",
+      "notes": "Subject to final city licensing.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "kenny27",
+      "event_name": "Kenny Chesney",
+      "event_type": "Concert",
+      "venue": "Gillette Stadium",
+      "actual_city_state": "Foxborough, MA",
+      "event_start": "2027-08-27T16:30:00",
+      "event_end": null,
+      "official_event_url": "https://www.gillettestadium.com/events/kenny-chesney-the-original-vibe-room-tour-425/",
+      "primary_ticket_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-foxborough-massachusetts-08-27-2027/event/0100652FCAAD3B81",
+      "ticket_status": "Sale date passed — check availability",
+      "general_on_sale_start": "2026-09-25T10:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.gillettestadium.com/events/kenny-chesney-the-original-vibe-room-tour-425/",
+        "https://www.gillettestadium.com/events/kenny-chesney-the-original-vibe-room-tour/",
+        "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-foxborough-massachusetts-08-27-2027/event/0100652FCAAD3B81"
+      ],
+      "verified_at": "2026-12-16",
+      "performance_dates": [
+        "2027-08-27",
+        "2027-08-28"
+      ],
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "tattoo27",
+      "event_name": "Boston Tattoo Convention",
+      "event_type": "Convention",
+      "venue": "Shriners Auditorium",
+      "actual_city_state": "Wilmington, MA",
+      "event_start": "2027-09-17",
+      "event_end": "2027-09-19",
+      "official_event_url": "https://bostontattooconvention.com/",
+      "primary_ticket_url": null,
+      "ticket_status": "On sale now",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://bostontattooconvention.com/"
+      ],
+      "verified_at": "2026-12-16",
+      "timezone": "America/New_York"
+    }
+  ]
+}
