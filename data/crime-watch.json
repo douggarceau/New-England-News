@@ -1,0 +1,166 @@
+{
+ "asof": "2026-12-17",
+ "dept": "BPD",
+ "stories": [
+  {
+   "id": "bos-1208-stoughton-st-gun",
+   "date": "2026-12-08",
+   "kind": "Firearm arrest",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Three motorcyclists arrested after shots fired near Stoughton Street; loaded .45 recovered",
+   "body": [
+    "Boston police responding to a report of shots fired near Stoughton Street in Dorchester around 5:16 p.m. on Dec. 5 recovered ballistic evidence and were told the suspect fled on a motorcycle. About 10 minutes later, officers stopped three motorcyclists near 233 Hancock Street.",
+    "Police said a loaded Ruger .45-caliber handgun fell from one man's lap as he got off his motorcycle, and officers also recovered two Bowie knives and brass knuckles. Erik Ditri, 46, of Cranston, R.I., was charged with unlicensed carrying of a loaded firearm and related counts. Jared Ambrosino, 39, of Uxbridge, and Patrick Johnson, 41, of Woonsocket, R.I., face dangerous-weapon charges. All three were expected in Dorchester District Court."
+   ],
+   "sources": [
+    [
+     "Patch",
+     "https://patch.com/massachusetts/boston/3-men-arrested-following-boston-gunfire-investigation"
+    ]
+   ]
+  },
+  {
+   "id": "bos-1207-talbot-ave",
+   "date": "2026-12-07",
+   "kind": "Homicide",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Boston man charged with murder in fatal Talbot Avenue stabbing",
+   "body": [
+    "Boston Police Homicide Unit detectives charged Dashawn Williams, 35, of Boston, with murder in the stabbing death of a 37-year-old man near 80 Talbot Avenue in Dorchester, the department said Dec. 7.",
+    "Officers from District B-3 responded to a radio call for a person stabbed at about 1:36 a.m. on Dec. 6 and found the man with multiple stab wounds. He was taken to a hospital, where he was pronounced dead."
+   ],
+   "sources": [
+    [
+     "Boston Police Department",
+     "https://police.boston.gov/2026/12/07/investigation-update-boston-man-charged-with-murder-in-talbot-avenue-stabbing/"
+    ],
+    [
+     "Boston Police Department (Dec. 6)",
+     "https://police.boston.gov/2026/12/06/death-investigation-in-the-area-of-80-talbot-avenue-in-dorchester/"
+    ]
+   ]
+  },
+  {
+   "id": "bos-1201-stockton-st",
+   "date": "2026-12-01",
+   "kind": "Homicide arrest",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Mattapan man arrested in June Stockton Street homicide",
+   "body": [
+    "The Boston Police Fugitive Unit, Massachusetts State Police and U.S. Marshals arrested Rasharn Lynch, 23, of Mattapan, near 530 American Legion Highway at about 3:10 p.m. on Nov. 30 on a Dorchester District Court warrant charging murder and unlicensed firearm offenses, police said.",
+    "The charges stem from the June 22 shooting of a 19-year-old Lakeville man near 69 Stockton Street in Dorchester. He was found at 6 Selden Street and pronounced dead at the scene. Lynch was expected to be arraigned in Dorchester District Court."
+   ],
+   "sources": [
+    [
+     "Boston Police Department",
+     "https://police.boston.gov/2026/12/01/investigation-update-suspect-arrested-in-selden-street-homicide/"
+    ]
+   ]
+  },
+  {
+   "id": "bos-1121-south-station",
+   "date": "2026-11-21",
+   "kind": "Homicide arrest",
+   "area": "Downtown",
+   "dept": "BPD",
+   "headline": "Texas teen arrested in August fatal stabbing at South Station",
+   "body": [
+    "Boston Police Fugitive Unit officers on Nov. 20 took custody of Marico Levy, 18, of Texas, at the Denton County Jail in Denton, Texas, where he was held as a fugitive on a Boston Municipal Court warrant charging murder and assault and battery by means of a dangerous weapon.",
+    "Transit Police responded to a report of a person stabbed at South Station, 675 Atlantic Avenue, at about 5:33 p.m. on Aug. 12 and found a man with a stab wound inside the station. He was taken to a hospital and pronounced dead."
+   ],
+   "sources": [
+    [
+     "Boston Police Department",
+     "https://police.boston.gov/2026/11/21/investigation-update-arrest-made-in-connection-with-fatal-stabbing-at-south-station/"
+    ]
+   ]
+  },
+  {
+   "id": "bos-1112-meridian-st",
+   "date": "2026-11-12",
+   "kind": "Homicide arrest",
+   "area": "East Boston",
+   "dept": "BPD",
+   "headline": "East Boston man arrested in Los Angeles in August Meridian Street homicide",
+   "body": [
+    "U.S. Marshals, assisted by the Boston Police Fugitive Unit, arrested Hamilton Mejia-Lainez, 24, of East Boston, in Los Angeles on Nov. 11. He is charged with murder and was expected to be arraigned in East Boston District Court.",
+    "District A-7 officers responded to a report of a person shot at 464 Meridian Street at about 1:24 a.m. on Aug. 2 and found a 21-year-old East Boston man with gunshot wounds. He was pronounced dead at a hospital."
+   ],
+   "sources": [
+    [
+     "Boston Police Department",
+     "https://police.boston.gov/2026/11/12/investigation-update-suspect-arrested-in-464-meridian-street-homicide/"
+    ]
+   ]
+  },
+  {
+   "id": "bos-1104-franklin-hill",
+   "date": "2026-11-04",
+   "kind": "Homicide arrest",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "16-year-old charged with two counts of murder in 2025 Franklin Hill Avenue double shooting",
+   "body": [
+    "The Boston Police Fugitive Unit, with the U.S. Marshals Service, Massachusetts State Police and Foxborough police, arrested a 16-year-old from Foxborough on Community Way in Foxborough at about 1:50 p.m. on Nov. 4 on a Suffolk Superior Court warrant charging two counts of murder and carrying a firearm without a license, second offense.",
+    "Officers responding to a ShotSpotter alert at 38 Franklin Hill Avenue in Dorchester at about 9:47 p.m. on May 24, 2025, found two people with gunshot wounds. Both died."
+   ],
+   "sources": [
+    [
+     "Boston Police Department",
+     "https://police.boston.gov/2026/11/04/investigation-update-16-year-old-arrested-for-two-counts-of-murder-in-relation-to-2025-homicide-in-dorchester/"
+    ]
+   ]
+  }
+ ],
+ "headlines": [],
+ "statements": [
+  {
+   "date": "2026-12-07",
+   "area": "Allston",
+   "headline": "Boston police identify man killed in July Rugg Road shooting",
+   "url": "https://police.boston.gov/2026/12/07/investigation-update-victim-identified-in-homicide-on-rugg-road-in-allston/",
+   "who": "Boston Police Department",
+   "source": "BPD News",
+   "summary": "The Homicide Unit is investigating the July 17 shooting near 20 Rugg Road. No arrest has been announced."
+  },
+  {
+   "date": "2026-12-07",
+   "area": "Dorchester",
+   "headline": "Murder charge in Talbot Avenue stabbing",
+   "url": "https://police.boston.gov/2026/12/07/investigation-update-boston-man-charged-with-murder-in-talbot-avenue-stabbing/",
+   "who": "Boston Police Department",
+   "source": "BPD News"
+  },
+  {
+   "date": "2026-12-06",
+   "area": "Dorchester",
+   "headline": "Death investigation in the area of 80 Talbot Avenue",
+   "url": "https://police.boston.gov/2026/12/06/death-investigation-in-the-area-of-80-talbot-avenue-in-dorchester/",
+   "who": "Boston Police Department",
+   "source": "BPD News"
+  },
+  {
+   "date": "2026-12-01",
+   "area": "Dorchester",
+   "headline": "Suspect arrested in Stockton Street homicide",
+   "url": "https://police.boston.gov/2026/12/01/investigation-update-suspect-arrested-in-selden-street-homicide/",
+   "who": "Boston Police Department",
+   "source": "BPD News"
+  }
+ ],
+ "radio": [
+  [
+   "Boston Police",
+   "https://www.broadcastify.com/listen/feed/33417",
+   "Broadcastify"
+  ],
+  [
+   "Boston Metro Area feeds",
+   "https://broadcastify.com/listen/mid/13",
+   "Broadcastify: police and fire across greater Boston"
+  ]
+ ]
+}
