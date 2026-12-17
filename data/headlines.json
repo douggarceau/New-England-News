@@ -1,6 +1,95 @@
 {
- "asof": "2026-12-16T13:38:02-05:00",
+ "asof": "2026-12-17T07:40:00-05:00",
  "items": [
+  {
+   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
+   "sum": "The festival places a 75-foot ferris wheel on the Greenway; the story lists its dates and location.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
+   "story": "boston-frostival-ferris-wheel-greenway-2026",
+   "lead": true,
+   "town": "Boston",
+   "date": "2026-12-17",
+   "rank": 2
+  },
+  {
+   "h": "Sutton Foster joins Boston Pops for Holiday Pops at Symphony Hall",
+   "sum": "Holiday Pops performances continue at Symphony Hall through Friday, Dec. 18, according to Axios Boston.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
+   "story": "boston-pops-holiday-pops-2026-symphony-hall",
+   "box": true,
+   "town": "Boston",
+   "date": "2026-12-17",
+   "rank": 2
+  },
+  {
+   "h": "Boston Today and Tonight: Lantern Parade, City Hall and the Gardner",
+   "sum": "Five events on Thursday, Dec. 17, from the Somerville parade to the Gardner.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=today-and-tonight-2026-12-17",
+   "story": "today-and-tonight-2026-12-17",
+   "town": "Boston",
+   "date": "2026-12-17",
+   "rank": 1
+  },
+  {
+   "h": "Somerville Lantern Parade begins Thursday on the Cedar Street path",
+   "sum": "The inaugural parade starts at 6 p.m. Dec. 17 and ends at Statue Park; the rain date is Dec. 18.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=somerville-lantern-parade-2026",
+   "story": "somerville-lantern-parade-2026",
+   "town": "Somerville",
+   "date": "2026-12-17",
+   "rank": 4
+  },
+  {
+   "h": "City Hall Galleries open winter exhibitions with artist reception",
+   "sum": "The reception runs 5 to 7 p.m. Thursday, Dec. 17; the exhibitions are on view through Feb. 26, 2027.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=city-hall-galleries-winter-exhibitions-2026",
+   "story": "city-hall-galleries-winter-exhibitions-2026",
+   "town": "Downtown",
+   "date": "2026-12-17",
+   "rank": 6
+  },
+  {
+   "h": "Harvard Square Holiday Fair opens Friday at JFK and Winthrop streets",
+   "sum": "The fair runs Dec. 18 to 20 with Friday hours from noon to 7 p.m.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=harvard-square-holiday-fair-2026",
+   "story": "harvard-square-holiday-fair-2026",
+   "town": "Cambridge",
+   "date": "2026-12-17",
+   "rank": 8
+  },
+  {
+   "h": "Thursday Night at the Gardner runs 5 to 9 p.m. with timed reservations",
+   "sum": "The museum's Thursday evening program is listed for Dec. 17 on its own page.",
+   "outlet": "Isabella Stewart Gardner Museum",
+   "url": "https://www.gardnermuseum.org/experience/thursday-nights",
+   "town": "Fenway",
+   "date": "2026-12-16",
+   "rank": 5
+  },
+  {
+   "h": "SoWa Christmas Market runs through Dec. 27 in the South End",
+   "sum": "Friday hours are 4 to 10 p.m. and Saturday 10 a.m. to 10 p.m.; admission is $10, with children 12 and under admitted without charge.",
+   "outlet": "SoWa Boston",
+   "url": "https://www.sowaboston.com/sowa-christmas-market/",
+   "town": "South End",
+   "date": "2026-12-16",
+   "rank": 9
+  },
+  {
+   "h": "Wintery Songs in Eleventy Part Harmony runs Dec. 16 and 17 at Passim",
+   "sum": "The holiday program is listed at $40, or $38 for members, plus a $3 processing fee and $2 preservation fee.",
+   "outlet": "Passim",
+   "url": "https://www.passim.org/live-music/events/wintery-songs-in-eleventy-part-harmony/",
+   "town": "Cambridge",
+   "date": "2026-12-16",
+   "rank": 10
+  },
   {
    "h": "Ronnie DeVoe to appear at Boston Arts Academy Foundation benefit",
    "sum": "The foundation lists a December 21 program with DeVoe at City Winery’s Haymarket Lounge; doors at 6 p.m., program at 7:30 p.m.",
@@ -38,28 +127,6 @@
    "town": "Back Bay",
    "date": "2026-12-12",
    "rank": 3
-  },
-  {
-   "h": "Sutton Foster Joins the Boston Pops for Holiday Pops",
-   "sum": "Keith Lockhart leads the Boston Pops at Symphony Hall through December 28.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
-   "story": "boston-pops-holiday-pops-2026-symphony-hall",
-   "town": "Back Bay",
-   "date": "2026-12-13",
-   "rank": 2,
-   "box": true
-  },
-  {
-   "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
-   "sum": "A 75-foot Ferris wheel on the Rose Kennedy Greenway offers $4 rides, with a drone show on Boston Common on Dec. 19 at 6:00 PM and 8:00 PM.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-frostival-ferris-wheel-greenway-2026",
-   "story": "boston-frostival-ferris-wheel-greenway-2026",
-   "town": "Downtown",
-   "date": "2026-12-16",
-   "rank": 2,
-   "lead": true
   },
   {
    "h": "Boston Ballet's Spring Experience 2027 Brings Three Balanchine Works",
@@ -170,16 +237,6 @@
    "town": "Seaport",
    "date": "2026-12-14",
    "rank": 11
-  },
-  {
-   "h": "Boston Today and Tonight: Holiday Pops and A Christmas Carol",
-   "sum": "Holiday Pops at 3 PM and a Commonwealth Shakespeare Company production at 7 PM lead tonight's listings.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=today-and-tonight-2026-12-16",
-   "story": "today-and-tonight-2026-12-16",
-   "town": "Boston",
-   "date": "2026-12-16",
-   "rank": 1
   }
  ]
 }

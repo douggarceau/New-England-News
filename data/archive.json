@@ -4803,5 +4803,30 @@
    "boston theater december 2026",
    "huntington avenue boston"
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-16",
+  "topic": "family",
+  "date": "2026-12-16",
+  "until": "2026-12-16",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Holiday Pops and A Christmas Carol",
+  "dek": "Wednesday, December 16, from 3 PM to 7:30 PM across Boston, with Symphony Hall, Club Passim, City Winery and the Emerson Cutler Majestic Theatre.",
+  "body": [
+   "Two holiday programs and a Somerville lantern workshop headline Wednesday's listings. Holiday Pops plays Symphony Hall at 3 PM, and Commonwealth Shakespeare Company stages A Christmas Carol at 7 PM.",
+   "## For kids and families",
+   "#T {\"title\": \"Wednesday, December 16\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"10:00 AM\", \"Boston Tea Party Ships & Museum, anniversary day\", \"Boston Tea Party Ships & Museum, Seaport\"], [\"3:00 PM\", \"Holiday Pops 2026, Keith Lockhart and the Boston Pops\", \"Symphony Hall, Back Bay\"], [\"5:30 PM\", \"Lantern-making workshop for the Somerville lantern parade\", \"Somerville Public Library, Central Branch\"]]}",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Wednesday, December 16\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"7:00 PM\", \"Commonwealth Shakespeare Company: A Christmas Carol\", \"Emerson Cutler Majestic Theatre\"], [\"7:00 PM\", \"Wintery Songs in Eleventy Part Harmony\", \"Club Passim, Harvard Square\"], [\"7:30 PM\", \"A PureSoul Christmas\", \"City Winery Boston\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Axios Boston",
+    "title": "Boston's best events this week",
+    "date": "2026-12-14",
+    "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026"
+   }
+  ]
  }
 ]
