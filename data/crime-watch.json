@@ -3,6 +3,58 @@
  "dept": "BPD",
  "stories": [
   {
+   "id": "bos-1216-dunbar-ave",
+   "date": "2026-12-16",
+   "kind": "Shooting",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Man shot several times inside Dorchester banquet hall; no arrest reported",
+   "body": [
+    "A man was shot several times inside a banquet hall on Dunbar Avenue in Dorchester at about 4:40 p.m. on Dec. 16, according to Boston police and local news reports. Officers found him with multiple gunshot wounds, and he was taken to a hospital with injuries that were not considered life-threatening, WCVB reported.",
+    "The shooting took place during a memorial gathering for the man killed in the Dec. 6 stabbing on Talbot Avenue, Universal Hub reported, citing The Dorchester Reporter. A Boston man has been charged with murder in that stabbing. Police were searching for a suspect in the Dunbar Avenue shooting, and no arrest had been reported by the evening of Dec. 16."
+   ],
+   "sources": [
+    [
+     "WCVB",
+     "https://www.wcvb.com/article/boston-dorchester-shooting-dunbar-avenue/74725498"
+    ],
+    [
+     "NBC Boston",
+     "https://www.nbcboston.com/news/local/person-shot-on-dunbar-avenue-in-dorchester/4065167/"
+    ],
+    [
+     "Universal Hub",
+     "https://www.universalhub.com/crime/2026/person-shot-memorial-roxbury-activist-who-was-stabbed-death"
+    ]
+   ],
+   "follows": [
+    "bos-1207-talbot-ave"
+   ]
+  },
+  {
+   "id": "bos-1210-officers-arraigned",
+   "date": "2026-12-10",
+   "kind": "Officers charged",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Two Boston police officers plead not guilty in shooting through Dorchester apartment door",
+   "body": [
+    "Two Boston police officers pleaded not guilty on Dec. 10 to charges that they fired through the closed door of a Dorchester apartment while answering a 911 call on Feb. 14, NBC Boston reported. A Suffolk County grand jury indicted the officers, Rudolph Lewis and Jairo Polanco, in November on charges of assault by means of a dangerous weapon. Prosecutors said Lewis allegedly fired seven rounds and Polanco six. No one was struck by the gunfire.",
+    "Prosecutors said the officers “hastily escalated the encounter and exaggerated their fear of harm.” The defense says the 25-year-old woman inside had a knife; prosecutors said neither she nor the knife crossed the threshold. She was not charged. Lewis's lawyer, Benjamin Megrian, said, “My client was responding to a call for a woman calling for help.” Both officers were released on personal recognizance, ordered to surrender their firearms and suspended without pay. They are due back in court on Jan. 21."
+   ],
+   "sources": [
+    [
+     "NBC Boston",
+     "https://www.nbcboston.com/news/local/new-details-in-case-of-2-boston-officers-indicted-over-dorchester-shooting/4062528/"
+    ],
+    [
+     "CBS Boston (Nov. 18)",
+     "https://www.cbsnews.com/boston/news/boston-police-officers-charged-shooting-dorchester-apartment-door/"
+    ]
+   ],
+   "top": "official"
+  },
+  {
    "id": "bos-1208-stoughton-st-gun",
    "date": "2026-12-08",
    "kind": "Firearm arrest",
@@ -115,8 +167,34 @@
    ]
   }
  ],
- "headlines": [],
+ "headlines": [
+  {
+   "date": "2026-12-15",
+   "headline": "Men stabbed at Chauncy Street entrance to Downtown Crossing station; attacker sought",
+   "url": "https://www.universalhub.com/crime/2026/men-stabbed-downtown-crossing-subway-entrance",
+   "area": "Downtown",
+   "source": "Universal Hub",
+   "kind": "stabbing"
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Nubian Square store sold stolen merchandise and drugs, police say; one man arrested",
+   "url": "https://www.universalhub.com/crime/2026/nubian-square-store-was-selling-stuff-stolen-other-stores-and",
+   "area": "Roxbury",
+   "source": "Universal Hub",
+   "kind": "arrest"
+  }
+ ],
  "statements": [
+  {
+   "date": "2026-12-10",
+   "area": "Dorchester",
+   "headline": "Prosecutors on the case against two Boston police officers",
+   "url": "https://www.nbcboston.com/news/local/new-details-in-case-of-2-boston-officers-indicted-over-dorchester-shooting/4062528/",
+   "who": "Suffolk County prosecutors",
+   "source": "NBC Boston",
+   "quote": "hastily escalated the encounter and exaggerated their fear of harm."
+  },
   {
    "date": "2026-12-07",
    "area": "Allston",
@@ -217,9 +295,11 @@
     "arraignment in Boston Municipal Court",
     "indictment"
    ],
-   "next": "",
+   "next": "Read NBC Boston and Boston Globe reports (Nov. 2026) on the indictment and bail before the next follow-up",
    "sources": [
-    "https://police.boston.gov/2026/11/21/investigation-update-arrest-made-in-connection-with-fatal-stabbing-at-south-station/"
+    "https://police.boston.gov/2026/11/21/investigation-update-arrest-made-in-connection-with-fatal-stabbing-at-south-station/",
+    "https://www.nbcboston.com/news/local/texas-teen-indicted-for-deadly-south-station-stabbing-motive-still-unknown/4042670/?amp=1",
+    "https://www.bostonglobe.com/2026/11/23/metro/south-station-stabbing-teenager-no-bail/"
    ]
   },
   {
@@ -275,6 +355,48 @@
    "next": "",
    "sources": [
     "https://police.boston.gov/2026/12/07/investigation-update-victim-identified-in-homicide-on-rugg-road-in-allston/"
+   ]
+  },
+  {
+   "id": "bos-officers-dorchester-door-shooting",
+   "title": "Two Boston officers charged in shooting through Dorchester apartment door (Feb. 14)",
+   "area": "Dorchester",
+   "opened": "2026-12-10",
+   "storyIds": [
+    "bos-1210-officers-arraigned"
+   ],
+   "status": "open: both officers pleaded not guilty; released on personal recognizance",
+   "watch": [
+    "court rulings",
+    "trial date",
+    "Boston Police and POST Commission discipline",
+    "DA statements"
+   ],
+   "next": "2027-01-21 court date",
+   "sources": [
+    "https://www.nbcboston.com/news/local/new-details-in-case-of-2-boston-officers-indicted-over-dorchester-shooting/4062528/",
+    "https://www.cbsnews.com/boston/news/boston-police-officers-charged-shooting-dorchester-apartment-door/"
+   ]
+  },
+  {
+   "id": "bos-dunbar-ave-shooting",
+   "title": "Dunbar Avenue banquet hall shooting (Dec. 16)",
+   "area": "Dorchester",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "bos-1216-dunbar-ave"
+   ],
+   "status": "open: no arrest reported",
+   "watch": [
+    "arrest",
+    "charges",
+    "BPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.wcvb.com/article/boston-dorchester-shooting-dunbar-avenue/74725498",
+    "https://www.nbcboston.com/news/local/person-shot-on-dunbar-avenue-in-dorchester/4065167/",
+    "https://www.universalhub.com/crime/2026/person-shot-memorial-roxbury-activist-who-was-stabbed-death"
    ]
   }
  ]
