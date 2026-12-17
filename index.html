@@ -1931,7 +1931,7 @@ function vSearch(q){
 
 const STATE={blist:'top_100_bands',bq:'',bsel:null,vnc:'all',vnmore:12,vcat:'all',vreg:'all',vq:'',vsel:null,view:'front',bk:'all',topic:'all',genre:'all',kind:'all',hood:'all',cq:'',prev:'front',story:null};
 let INBOX={ideas:[],photos:[]},DB=null,ASSETS=null,OWNER=false;
-// ===== Comments: the argument =====
+// ===== Comments =====
 const CM={slug:null,list:[],unsub:null,sort:'top',me:null,reply:null,ready:false};
 let USER=null;
 const hk=()=>{try{return localStorage.getItem('ss.handle')||''}catch(e){return ''}};
@@ -1954,7 +1954,7 @@ function cmtsHTML(slug){
         ${(mine||OWNER)?`<button class="del" data-del="${c.id}">Delete</button>`:''}</div>
     </div>${!isReply&&CM.reply===c.id?replyBox(c.id):''}`};
   const canPost=!!(DB&&CM.me);
-  return `<div class="ch2"><b>Comments</b>
+  return `<div class="ch2"><b>Comments${CM.slug===slug&&CM.ready?' ('+L.length+')':''}</b>
       <div class="sortc" role="group" aria-label="Sort comments">${[['top','Top'],['hot','Hottest'],['new','Newest'],['old','Oldest']].map(([k,l])=>`<button data-csort="${k}" aria-pressed="${CM.sort===k}">${l}</button>`).join('')}</div></div>
     ${canPost?`<form class="compose" id="cmF" novalidate>
         <div class="row"><label class="sr" for="cmH">Your handle</label><input type="text" id="cmH" maxlength="40" placeholder="Your handle" value="${esc(hk())}" autocomplete="off"></div>
@@ -1977,6 +1977,7 @@ async function postCmt(text,parent){
   const h=(document.getElementById('cmH')||{}).value?.trim()||hk();
   if(!h){return 'Pick a handle first.'}
   if(text.length<2)return 'Say something first.';
+  if(window.BAD27&&BAD27.test(text+' '+h))return BAD27.message;
   setHk(h);
   await DB.collection('stories/'+CM.slug+'/comments').add({text,handle:h,uid:CM.me,editor:!!OWNER,parent:parent||null,t:Date.now(),votes:{}});
   return '';
@@ -3085,7 +3086,8 @@ go();addEventListener('DOMContentLoaded',go);setTimeout(go,1500)})();</script>
 <script>document.addEventListener("DOMContentLoaded",function(){requestAnimationFrame(function(){var c=document.getElementById("t27cloak");c&&c.remove()})})</script>
 
 <script src="xmas.js?v=20261216-parity1" defer></script><script src="/accounts/account.js?v=10" defer></script>
-<script src="/cmt27.js?v=1217" defer></script>
+<script src="/cmt27.js?v=1217b" defer></script>
+<script src="/reader27.js?v=1217" defer></script>
 <script src="/imx.js?v=6036095c" defer></script><style id="tiles-uniform">/* Side link boxes are one size on every site: short rectangles that fit the logos (owner's rule, Dec 14, 2026) */
 @layer tilefit{
 a.news-promo,a.np-revenue,a.np-book{box-sizing:border-box!important;aspect-ratio:auto!important;height:120px!important;min-height:0!important;max-height:120px!important;overflow:hidden!important}
