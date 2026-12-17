@@ -29,7 +29,13 @@
    ],
    "follows": [
     "bos-1207-talbot-ave"
-   ]
+   ],
+   "video": {
+    "id": "TvK_O3T0Gl0",
+    "outlet": "NBC10 Boston",
+    "title": "Dorchester shooting leaves man injured, Boston police say",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": "bos-1210-officers-arraigned",
@@ -52,7 +58,13 @@
      "https://www.cbsnews.com/boston/news/boston-police-officers-charged-shooting-dorchester-apartment-door/"
     ]
    ],
-   "top": "official"
+   "top": "official",
+   "video": {
+    "id": "dPJ9w0j8LiE",
+    "outlet": "NBC10 Boston",
+    "title": "2 Boston police officers plead not guilty to charges in February Dorchester shooting",
+    "date": "2026-12-10"
+   }
   },
   {
    "id": "bos-1208-stoughton-st-gun",
@@ -110,7 +122,13 @@
      "Boston Police Department",
      "https://police.boston.gov/2026/12/01/investigation-update-suspect-arrested-in-selden-street-homicide/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "bfKHPNRgDzo",
+    "outlet": "WCVB Channel 5 Boston",
+    "title": "Person killed in Dorchester shooting",
+    "date": "2026-06-22"
+   }
   },
   {
    "id": "bos-1121-south-station",
@@ -128,7 +146,13 @@
      "Boston Police Department",
      "https://police.boston.gov/2026/11/21/investigation-update-arrest-made-in-connection-with-fatal-stabbing-at-south-station/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "sgFc973v7sE",
+    "outlet": "NBC10 Boston",
+    "title": "Person killed in South Station stabbing during afternoon commute",
+    "date": "2026-08-12"
+   }
   },
   {
    "id": "bos-1112-meridian-st",
@@ -146,7 +170,13 @@
      "Boston Police Department",
      "https://police.boston.gov/2026/11/12/investigation-update-suspect-arrested-in-464-meridian-street-homicide/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "dQLncCs5Ito",
+    "outlet": "NBC10 Boston",
+    "title": "One person killed in East Boston shooting",
+    "date": "2026-08-02"
+   }
   },
   {
    "id": "bos-1104-franklin-hill",
