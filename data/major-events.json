@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-16",
+  "last_verified": "2026-12-18",
   "events": [
     {
       "id": "noah27",
@@ -175,16 +175,17 @@
       "actual_city_state": "Wilmington, MA",
       "event_start": "2027-09-17",
       "event_end": "2027-09-19",
-      "official_event_url": "https://bostontattooconvention.com/",
+      "official_event_url": "https://bostontattooconvention.com/about/",
       "primary_ticket_url": null,
-      "ticket_status": "On sale now",
+      "ticket_status": "Dates confirmed; check organizer for current ticket availability",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://bostontattooconvention.com/"
+        "https://bostontattooconvention.com/",
+        "https://bostontattooconvention.com/about/"
       ],
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-18",
       "timezone": "America/New_York"
     }
   ]
