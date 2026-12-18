@@ -4828,5 +4828,40 @@
     "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026"
    }
   ]
+ },
+ {
+  "slug": "today-and-tonight-2026-12-17",
+  "topic": "family",
+  "date": "2026-12-17",
+  "until": "2026-12-17",
+  "minutes": 1,
+  "title": "Boston Today and Tonight: Lantern Parade, City Hall and the Gardner",
+  "dek": "Five events on Thursday, Dec. 17, from the Somerville parade to Thursday evening at the Gardner.",
+  "body": [
+   "Five events in Boston and nearby start on Thursday, Dec. 17, from the Somerville lantern parade to the evening hours at the Gardner.",
+   "## Tonight, for grown-ups",
+   "#T {\"title\": \"Thursday, Dec. 17\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"5:00 PM\", \"Winter Exhibitions opening reception and artist meeting, City Hall Galleries\", \"Boston City Hall, Downtown\"], [\"5:00 to 9:00 PM\", \"Thursday Night at the Gardner, timed reservations\", \"Isabella Stewart Gardner Museum, Fenway\"], [\"6:00 PM\", \"Somerville Lantern Parade, Community Path at Cedar Street\", \"Somerville\"], [\"6:00 to 8:00 PM\", \"Jolabokaflod: Icelandic Book Flood reading party\", \"Porter Square Books, Boston Edition, Seaport\"], [\"7:30 PM\", \"Baroque Christmas, Handel and Haydn Society\", \"NEC Jordan Hall, Boston\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "City of Boston",
+    "title": "Winter Exhibitions Opening Reception",
+    "date": "2026-12-16",
+    "url": "https://www.boston.gov/calendar/winter-exhibitions-opening-reception"
+   },
+   {
+    "outlet": "Somerville Arts Council",
+    "title": "Somerville Lantern Parade",
+    "date": "2026-12-16",
+    "url": "https://somervilleartscouncil.org/events/lantern-parade/"
+   },
+   {
+    "outlet": "Isabella Stewart Gardner Museum",
+    "title": "Thursday Night at the Gardner",
+    "date": "2026-12-16",
+    "url": "https://www.gardnermuseum.org/experience/thursday-nights"
+   }
+  ]
  }
 ]

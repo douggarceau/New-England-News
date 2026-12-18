@@ -1,435 +1,9 @@
 {
- "asof": "2026-12-17T13:40:00-05:00",
+ "asof": "2026-12-18T07:45:00-05:00",
  "events": [
   {
-   "date": "2026-12-17",
-   "time": "3 PM",
-   "artists": "Holiday Pops 2026",
-   "venue": "Symphony Hall",
-   "hood": "Back Bay",
-   "genre": "classical",
-   "price": "",
-   "ages": "",
-   "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-17-15:00",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "source_url": "https://www.bso.org/pops",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "5:00 PM",
-   "artists": "Opening Reception: Emergence in Times of Emergency",
-   "venue": "41 Second Street, Cambridge",
-   "hood": "East Cambridge",
-   "genre": "arts",
-   "price": "",
-   "ages": "",
-   "url": "https://multiculturalartscenter.org/reception-emergence-in-times-of-emergency/",
-   "src": "Official exhibition listing",
-   "hours": "5:00 PM to 7:00 PM",
-   "address": "41 Second Street, Cambridge, MA",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://multiculturalartscenter.org/reception-emergence-in-times-of-emergency/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "5 PM",
-   "artists": "Thursday Night at the Gardner",
-   "venue": "Isabella Stewart Gardner Museum",
-   "hood": "Fenway",
-   "genre": "community",
-   "price": "No charge admission; timed-entry reservations",
-   "ages": "",
-   "url": "https://www.gardnermuseum.org/experience/thursday-nights",
-   "src": "Axios Boston",
-   "hours": "5 PM to 9 PM",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-17",
-   "time": "5 PM",
-   "artists": "Winter Exhibitions Opening Reception",
-   "venue": "Boston City Hall",
-   "hood": "Government Center",
-   "genre": "community",
-   "price": "No charge",
-   "ages": "",
-   "url": "https://www.boston.gov/calendar/winter-exhibitions-opening-reception",
-   "src": "Axios Boston",
-   "hours": "5 PM to 7 PM",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-17",
-   "time": "5:00 PM",
-   "artists": "Winter Exhibitions Opening Reception",
-   "venue": "City Hall Galleries",
-   "hood": "Downtown",
-   "genre": "community",
-   "price": "",
-   "ages": "",
-   "url": "https://www.boston.gov/calendar/winter-exhibitions-opening-reception",
-   "src": "City of Boston",
-   "hours": "",
-   "address": "1 City Hall Square, Boston, MA 02201",
-   "blurb": "Reception with the artists and an Emerging Artists award ceremony; exhibitions on view through Feb. 26, 2027. RSVP link on the city page."
-  },
-  {
-   "date": "2026-12-17",
-   "time": "6 PM",
-   "artists": "Jolabokaflod: Icelandic Book Flood",
-   "venue": "Porter Square Books: Boston Edition",
-   "hood": "Seaport",
-   "genre": "community",
-   "price": "Reading party at no charge",
-   "ages": "",
-   "url": "https://portersquarebooks.com/event/2026-12-17/psb-boston-edition-jolabokaflod-icelandic-book-flood-2026",
-   "src": "Axios Boston",
-   "hours": "6 PM to 8 PM",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-17",
-   "time": "6:00 PM",
-   "artists": "Live Music at The Row Hotel",
-   "venue": "The Row Hotel",
-   "hood": "Assembly Row",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://assemblyrow.com/events/",
-   "src": "The Row Hotel",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://assemblyrow.com/events/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "6:00 PM",
-   "artists": "Merry Martini Class",
-   "venue": "The Row Hotel",
-   "hood": "Assembly Row",
-   "genre": "community",
-   "price": "",
-   "ages": "",
-   "url": "https://assemblyrow.com/events/",
-   "src": "The Row Hotel",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://assemblyrow.com/events/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "6 PM",
-   "artists": "Somerville Lantern Parade",
-   "venue": "Community Path at Cedar Street",
-   "hood": "Somerville",
-   "genre": "community",
-   "price": "No charge",
-   "ages": "",
-   "url": "https://somervilleartscouncil.org/events/lantern-parade/",
-   "src": "Axios Boston",
-   "hours": "6 PM to 7:30 PM",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:00 PM",
-   "artists": "Commonwealth Shakespeare Company: A Christmas Carol",
-   "venue": "Emerson Cutler Majestic Theatre",
-   "hood": "Downtown",
-   "genre": "theater",
-   "price": "",
-   "ages": "",
-   "url": "https://commshakes.org/carol26",
-   "src": "Commonwealth Shakespeare Company",
-   "hours": "",
-   "address": "",
-   "blurb": "Dickens' A Christmas Carol, adapted by Steve Wargo.",
-   "source_url": "https://commshakes.org/production/scrooge26/",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:00 PM",
-   "artists": "Thursday Night Acoustics",
-   "venue": "Off the Rails",
-   "hood": "Worcester",
-   "genre": "live",
-   "price": "Free",
-   "ages": "",
-   "url": "https://www.offtherailsboston.com/events",
-   "src": "Off the Rails Boston",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.offtherailsboston.com/events"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:00 PM",
-   "artists": "Tommy Wu Sextet",
-   "venue": "The Mad Monkfish",
-   "hood": "Central Square",
-   "genre": "jazz",
-   "price": "",
-   "ages": "",
-   "url": "https://www.themadmonkfish.com/jazz-schedule/",
-   "src": "The Mad Monkfish",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.themadmonkfish.com/jazz-schedule/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7 PM",
-   "artists": "Wintery Songs in Eleventy Part Harmony",
-   "venue": "Club Passim",
-   "hood": "Cambridge",
-   "genre": "live",
-   "price": "$40 / Members $38",
-   "ages": "",
-   "url": "https://www.passim.org/live-music/events/wintery-songs-in-eleventy-part-harmony/",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "source_url": "https://www.passim.org/",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:30 PM",
-   "artists": "Atomic Comedy Indie Improv Night",
-   "venue": "the Armory",
-   "hood": "Spring Hill",
-   "genre": "comedy",
-   "price": "",
-   "ages": "",
-   "url": "https://artsatthearmory.org/upcoming-events/",
-   "src": "the Armory",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://artsatthearmory.org/upcoming-events/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:30 PM",
-   "artists": "Baroque Christmas: Handel and Haydn Society",
-   "venue": "Jordan Hall",
-   "hood": "Fenway",
-   "genre": "classical",
-   "price": "",
-   "ages": "",
-   "url": "https://handelandhaydn.org/concerts/26-27/baroque-christmas/",
-   "src": "Handel and Haydn Society",
-   "hours": "",
-   "address": "",
-   "blurb": "Schütz's Die Weihnachtshistorie with Jonathan Cohen conducting."
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:30 PM",
-   "artists": "Holiday Pops 2026",
-   "venue": "Symphony Hall",
-   "hood": "Back Bay",
-   "genre": "classical",
-   "price": "",
-   "ages": "",
-   "url": "https://www.bso.org/pops",
-   "src": "Symphony Hall",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.bso.org/pops"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "7:30 PM",
-   "artists": "Shakedown Citi",
-   "venue": "City Winery Haymarket Lounge",
-   "hood": "West End",
-   "genre": "rock",
-   "price": "",
-   "ages": "",
-   "url": "https://tickets.citywinery.com/event/shakedown-citi-ugk7kx",
-   "src": "ConcertFix",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-17",
-   "time": "8 PM",
-   "artists": "Christmas with the Celts",
-   "venue": "Wilbur Theatre",
-   "hood": "Downtown",
-   "genre": "theater",
-   "price": "",
-   "ages": "",
-   "url": "https://www.ticketmaster.com/christmas-with-the-celts-boston-massachusetts-12-17-2026/event/01006535A783C273",
-   "src": "ConcertFix",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "source_url": "https://thewilbur.com/",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "8 PM",
-   "artists": "Patrice Roberts - I Am Woman",
-   "venue": "Big Night Live",
-   "hood": "West End",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://www.ticketmaster.com/patrice-roberts-i-am-woman-boston-massachusetts-12-17-2026/event/0100643491B6674D",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-17",
-   "time": "8:00 PM",
-   "artists": "The Slutcracker",
-   "venue": "Somerville Theatre",
-   "hood": "Davis Square",
-   "genre": "dance",
-   "price": "",
-   "ages": "",
-   "url": "https://www.somervilletheatre.com/calendar/",
-   "src": "Somerville Theatre",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.somervilletheatre.com/calendar/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "8:30 PM",
-   "artists": "Amtrac",
-   "venue": "The Sinclair",
-   "hood": "Cambridge",
-   "genre": "electronic",
-   "price": "",
-   "ages": "18+",
-   "url": "https://www.ticketmaster.com/the-sinclair-tickets-cambridge/venue/9126?tt_scene=anchor_view",
-   "src": "Ticketmaster",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.ticketmaster.com/the-sinclair-tickets-cambridge/venue/9126?tt_scene=anchor_view"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "8:30 PM",
-   "artists": "Dave and The Shades",
-   "venue": "Mr. Dooley's",
-   "hood": "Downtown Boston",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://www.mrdooleys.com/",
-   "src": "Mr. Dooley's",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.mrdooleys.com/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "9:00 PM",
-   "artists": "Spittin Vinnies",
-   "venue": "The Green Dragon Tavern",
-   "hood": "Downtown Boston",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://www.greendragonboston.com/venue/the-green-dragon-tavern/",
-   "src": "The Green Dragon Tavern",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.greendragonboston.com/venue/the-green-dragon-tavern/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "",
-   "artists": "Bruce Ferrara Trio",
-   "venue": "The Beehive",
-   "hood": "South End",
-   "genre": "jazz",
-   "price": "",
-   "ages": "",
-   "url": "https://www.beehiveboston.com/",
-   "src": "The Beehive",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.beehiveboston.com/"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "",
-   "artists": "Dwayne Haggins",
-   "venue": "The Beehive",
-   "hood": "South End",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://www.beehiveboston.com/",
-   "src": "The Beehive",
-   "hours": "",
-   "address": "",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.beehiveboston.com/"
-  },
-  {
    "date": "2026-12-18",
-   "time": "12 PM",
+   "time": "12:00 PM",
    "artists": "Harvard Square Holiday Fair",
    "venue": "Corner of JFK and Winthrop streets",
    "hood": "Cambridge",
@@ -459,7 +33,7 @@
   },
   {
    "date": "2026-12-18",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Holiday Pops 2026",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -477,7 +51,7 @@
   },
   {
    "date": "2026-12-18",
-   "time": "4 PM",
+   "time": "4:00 PM",
    "artists": "SoWa Christmas Market",
    "venue": "SoWa Power Station",
    "hood": "South End",
@@ -661,7 +235,7 @@
   },
   {
    "date": "2026-12-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Manic Focus (18+)",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -676,7 +250,7 @@
   },
   {
    "date": "2026-12-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Pink Martini All-Stars: A Season of Stars",
    "venue": "Berklee Performance Center",
    "hood": "Back Bay",
@@ -728,7 +302,7 @@
   },
   {
    "date": "2026-12-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Trace Mountains",
    "venue": "Warehouse XI",
    "hood": "Somerville",
@@ -870,7 +444,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "9 AM doors",
+   "time": "9:00 AM",
    "artists": "Causeway Card Show",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -903,7 +477,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "11 AM",
+   "time": "11:00 AM",
    "artists": "2026 Holiday Pops Kids' Matinee",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -969,7 +543,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "12 PM",
+   "time": "12:00 PM",
    "artists": "MUSIC BINGO 80s, 90s, 2000's and today!",
    "venue": "City Winery Haymarket Lounge",
    "hood": "West End",
@@ -1017,7 +591,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Holiday Pops 2026",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1047,7 +621,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Lori McKenna Band",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1083,7 +657,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "The Del Fuegos: Home For The Holidays 2026",
    "venue": "City Winery Boston",
    "hood": "West End",
@@ -1113,7 +687,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "A SOULFUL CHRISTMAS - MOTOWN AND MORE",
    "venue": "Scullers Jazz Club",
    "hood": "Allston",
@@ -1164,7 +738,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Godfrey",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -1267,7 +841,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "9 PM doors",
+   "time": "9:00 PM",
    "artists": "Said The Sky ( 18+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -1318,7 +892,7 @@
   },
   {
    "date": "2026-12-20",
-   "time": "11 AM",
+   "time": "11:00 AM",
    "artists": "2026 Holiday Pops Kids' Matinee",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1396,7 +970,7 @@
   },
   {
    "date": "2026-12-20",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Holiday Pops 2026",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1429,7 +1003,7 @@
   },
   {
    "date": "2026-12-20",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Lori McKenna Band",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1632,7 +1206,7 @@
   },
   {
    "date": "2026-12-21",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Sweet Petunia",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1650,7 +1224,7 @@
   },
   {
    "date": "2026-12-22",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Holiday Pops 2026",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1665,7 +1239,7 @@
   },
   {
    "date": "2026-12-22",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Alisa Amador",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1683,7 +1257,7 @@
   },
   {
    "date": "2026-12-23",
-   "time": "11 AM",
+   "time": "11:00 AM",
    "artists": "2026 Holiday Pops Kids' Matinee",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1713,7 +1287,7 @@
   },
   {
    "date": "2026-12-23",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Holiday Pops 2026",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1728,7 +1302,7 @@
   },
   {
    "date": "2026-12-23",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Áine Minogue",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1743,7 +1317,7 @@
   },
   {
    "date": "2026-12-24",
-   "time": "11 AM",
+   "time": "11:00 AM",
    "artists": "2026 Holiday Pops Kids' Matinee",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1758,7 +1332,7 @@
   },
   {
    "date": "2026-12-24",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Holiday Pops 2026",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1788,7 +1362,7 @@
   },
   {
    "date": "2026-12-26",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Chris Smither",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1818,7 +1392,7 @@
   },
   {
    "date": "2026-12-26",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "J.F. Harris",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -1848,7 +1422,7 @@
   },
   {
    "date": "2026-12-26",
-   "time": "10 PM doors",
+   "time": "10:00 PM",
    "artists": "Steve Aoki ( 21+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -1878,7 +1452,7 @@
   },
   {
    "date": "2026-12-27",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "Disney's The Muppet Christmas Carol in Concert",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1893,7 +1467,7 @@
   },
   {
    "date": "2026-12-27",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Chris Smither",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1923,7 +1497,7 @@
   },
   {
    "date": "2026-12-27",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "JOE GATTO AND DREW LYNCH: WRAP IT UP TOUR",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -1953,7 +1527,7 @@
   },
   {
    "date": "2026-12-28",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "Disney's The Muppet Christmas Carol in Concert",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -1968,7 +1542,7 @@
   },
   {
    "date": "2026-12-28",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Ellis Paul & Friends",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1983,7 +1557,7 @@
   },
   {
    "date": "2026-12-29",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Ellis Paul & Friends",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -1998,7 +1572,7 @@
   },
   {
    "date": "2026-12-29",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "The Sloppy Boys",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -2013,7 +1587,7 @@
   },
   {
    "date": "2026-12-30",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Ellis Paul & Friends",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2043,7 +1617,7 @@
   },
   {
    "date": "2026-12-31",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Ellis Paul & Friends",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2058,7 +1632,7 @@
   },
   {
    "date": "2026-12-31",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Pigeons Playing Ping Pong - NYE 2026 (21+)",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -2088,7 +1662,7 @@
   },
   {
    "date": "2026-12-31",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Gov't Mule (18+)",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -2121,7 +1695,7 @@
   },
   {
    "date": "2026-12-31",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "New Year’s Eve with Samara Joy and the Boston Pops",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -2202,7 +1776,7 @@
   },
   {
    "date": "2027-01-01",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Girlyman",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2217,7 +1791,7 @@
   },
   {
    "date": "2027-01-02",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Girlyman",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2232,7 +1806,7 @@
   },
   {
    "date": "2027-01-03",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "‘SLC Punk’ Watch Party + Unplugged Performances",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -2247,7 +1821,7 @@
   },
   {
    "date": "2027-01-03",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Girlyman",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2262,7 +1836,7 @@
   },
   {
    "date": "2027-01-04",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Girlyman",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2292,7 +1866,7 @@
   },
   {
    "date": "2027-01-07",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Niall Connolly and Band",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2367,7 +1941,7 @@
   },
   {
    "date": "2027-01-08",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Dwight + Nicole",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2400,7 +1974,7 @@
   },
   {
    "date": "2027-01-08",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "TesseracT",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -2415,7 +1989,7 @@
   },
   {
    "date": "2027-01-09",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Craig Conant",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -2430,7 +2004,7 @@
   },
   {
    "date": "2027-01-09",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Jeffrey Foucault",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2445,7 +2019,7 @@
   },
   {
    "date": "2027-01-09",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Tchaikovsky Symphonies Nos. 1 and 6",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -2490,7 +2064,7 @@
   },
   {
    "date": "2027-01-14",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Boston Celtic Music Festival",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2535,7 +2109,7 @@
   },
   {
    "date": "2027-01-15",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Boston Celtic Music Festival",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2550,7 +2124,7 @@
   },
   {
    "date": "2027-01-15",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "Anthony Jeselnik: Wrath of Man",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -2565,7 +2139,7 @@
   },
   {
    "date": "2027-01-16",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Anthony Jeselnik: Wrath of Man",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -2580,7 +2154,7 @@
   },
   {
    "date": "2027-01-16",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Robin Lane",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2613,7 +2187,7 @@
   },
   {
    "date": "2027-01-16",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Tchaikovsky Symphonies Nos. 3 and 4",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -2628,7 +2202,7 @@
   },
   {
    "date": "2027-01-17",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "@",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -2661,7 +2235,7 @@
   },
   {
    "date": "2027-01-17",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Stella Lefty: Long Way Home Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -2676,7 +2250,7 @@
   },
   {
    "date": "2027-01-18",
-   "time": "4 PM",
+   "time": "4:00 PM",
    "artists": "24th Annual Dr. Martin Luther King, Jr. Tribute Concert: Beyond the Mountaintop",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -2706,7 +2280,7 @@
   },
   {
    "date": "2027-01-19",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Puuluup",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -2751,7 +2325,7 @@
   },
   {
    "date": "2027-01-21",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Puzzle",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -2781,7 +2355,7 @@
   },
   {
    "date": "2027-01-22",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Know Good",
    "venue": "Royale",
    "hood": "Downtown",
@@ -2826,7 +2400,7 @@
   },
   {
    "date": "2027-01-22",
-   "time": "9 PM doors",
+   "time": "9:00 PM",
    "artists": "Shrek Rave ( 18+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -2841,7 +2415,7 @@
   },
   {
    "date": "2027-01-22",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "SABAI x HOANG (21+)",
    "venue": "Royale",
    "hood": "Downtown",
@@ -2856,7 +2430,7 @@
   },
   {
    "date": "2027-01-23",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Big Jay Oakerson: The Greatest Yapper Alive Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -2871,7 +2445,7 @@
   },
   {
    "date": "2027-01-23",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Tchaikovsky Symphonies Nos. 2 and 5",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -2886,7 +2460,7 @@
   },
   {
    "date": "2027-01-23",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "AYYBO",
    "venue": "Royale",
    "hood": "Downtown",
@@ -2901,7 +2475,7 @@
   },
   {
    "date": "2027-01-23",
-   "time": "10 PM doors",
+   "time": "10:00 PM",
    "artists": "KREAM ( 21+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -2916,7 +2490,7 @@
   },
   {
    "date": "2027-01-24",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "The Womack Sisters",
    "venue": "Royale",
    "hood": "Downtown",
@@ -2946,7 +2520,7 @@
   },
   {
    "date": "2027-01-24",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Richard Thompson & Band",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -2961,7 +2535,7 @@
   },
   {
    "date": "2027-01-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Boston Speakers Series–Andrew Ross Sorkin",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -2976,7 +2550,7 @@
   },
   {
    "date": "2027-01-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Seb Lowe US 2027 - As Part of the Fenway Recordings Sessions",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -2991,7 +2565,7 @@
   },
   {
    "date": "2027-01-27",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Boston Speakers Series–Andrew Ross Sorkin",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3006,7 +2580,7 @@
   },
   {
    "date": "2027-01-27",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Star Moles",
    "venue": "Warehouse XI",
    "hood": "Somerville",
@@ -3024,7 +2598,7 @@
   },
   {
    "date": "2027-01-27",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "TMOTV: The Music Of Tom Verlaine (18+)",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3114,7 +2688,7 @@
   },
   {
    "date": "2027-01-30",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Des Bishop: Grey Area Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -3129,7 +2703,7 @@
   },
   {
    "date": "2027-01-30",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Hans Williams",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -3144,7 +2718,7 @@
   },
   {
    "date": "2027-01-30",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Michel Camilo Trio",
    "venue": "Berklee Performance Center",
    "hood": "Back Bay",
@@ -3174,7 +2748,7 @@
   },
   {
    "date": "2027-01-31",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "Tchaikovsky The Queen of Spades",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3189,7 +2763,7 @@
   },
   {
    "date": "2027-01-31",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "The Queen of Spades (Boston Lyric Opera with the Boston Symphony Orchestra)",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3234,7 +2808,7 @@
   },
   {
    "date": "2027-02-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "La Roux: The Old Flames Tour (18+)",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -3249,7 +2823,7 @@
   },
   {
    "date": "2027-02-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "feeble little horse",
    "venue": "Royale",
    "hood": "Downtown",
@@ -3279,7 +2853,7 @@
   },
   {
    "date": "2027-02-04",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Braxton Keith",
    "venue": "Royale",
    "hood": "Downtown",
@@ -3294,7 +2868,7 @@
   },
   {
    "date": "2027-02-04",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Charles McBee: “You Had To Be There”",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -3324,7 +2898,7 @@
   },
   {
    "date": "2027-02-04",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Bronwyn",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3369,7 +2943,7 @@
   },
   {
    "date": "2027-02-05",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Bella Poarch Presents Picnic at the Cemetery Tour",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3384,7 +2958,7 @@
   },
   {
    "date": "2027-02-05",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Boyz II Men",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -3429,7 +3003,7 @@
   },
   {
    "date": "2027-02-06",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Bob Marley's B-Day / Reggae Winter Splash '27 ft Mighty Mystic (18+)",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3444,7 +3018,7 @@
   },
   {
    "date": "2027-02-06",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Dylan Scott",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -3459,7 +3033,7 @@
   },
   {
    "date": "2027-02-06",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Ibeyi",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -3474,7 +3048,7 @@
   },
   {
    "date": "2027-02-06",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Paavo Järvi and Alisa Weilerstein: Prokofiev and Sibelius",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3489,7 +3063,7 @@
   },
   {
    "date": "2027-02-06",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "Omar+",
    "venue": "Royale",
    "hood": "Downtown",
@@ -3504,7 +3078,7 @@
   },
   {
    "date": "2027-02-07",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "Lunar New Year",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3519,7 +3093,7 @@
   },
   {
    "date": "2027-02-07",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Girl Ultra: el Tour de RRRomeo",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -3534,7 +3108,7 @@
   },
   {
    "date": "2027-02-07",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "All You Need Is John: A Celebration of the Music of John Lennon",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -3549,7 +3123,7 @@
   },
   {
    "date": "2027-02-08",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Bad Suns - A 10 Year Celebration of Disappear Here",
    "venue": "Royale",
    "hood": "Downtown",
@@ -3564,7 +3138,7 @@
   },
   {
    "date": "2027-02-09",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Boston Speakers Series–Charles F. Bolden Jr.",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3579,7 +3153,7 @@
   },
   {
    "date": "2027-02-10",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Alan Walker: Legend of Atlantis Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -3594,7 +3168,7 @@
   },
   {
    "date": "2027-02-10",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Boston Speakers Series–Charles F. Bolden Jr.",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3669,7 +3243,7 @@
   },
   {
    "date": "2027-02-12",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Bo Staloch: The Too Big, Too Big Tour",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3684,7 +3258,7 @@
   },
   {
    "date": "2027-02-12",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "D.O.D",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -3699,7 +3273,7 @@
   },
   {
    "date": "2027-02-12",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Emmet Cohen Trio with Georgia Heers",
    "venue": "Berklee Performance Center",
    "hood": "Back Bay",
@@ -3714,7 +3288,7 @@
   },
   {
    "date": "2027-02-12",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "FLO - Therapy At The Club Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -3729,7 +3303,7 @@
   },
   {
    "date": "2027-02-13",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Anthony Rodia: Insanely Funny Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -3759,7 +3333,7 @@
   },
   {
    "date": "2027-02-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Celebrating Philip Glass at 90",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3774,7 +3348,7 @@
   },
   {
    "date": "2027-02-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Chelsea Cutler",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -3789,7 +3363,7 @@
   },
   {
    "date": "2027-02-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Jon Spencer (18+)",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3804,7 +3378,7 @@
   },
   {
    "date": "2027-02-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "State Radio",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -3819,7 +3393,7 @@
   },
   {
    "date": "2027-02-14",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Boston Philharmonic: Beethoven",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -3834,7 +3408,7 @@
   },
   {
    "date": "2027-02-15",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "2hollis: The Pirouette Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -3864,7 +3438,7 @@
   },
   {
    "date": "2027-02-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Claud and the Live Music",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -3912,7 +3486,7 @@
   },
   {
    "date": "2027-02-19",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "BABYFXCE E",
    "venue": "Royale",
    "hood": "Downtown",
@@ -3945,7 +3519,7 @@
   },
   {
    "date": "2027-02-19",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "TWINSICK",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -3960,7 +3534,7 @@
   },
   {
    "date": "2027-02-20",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Greensky Bluegrass",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -3975,7 +3549,7 @@
   },
   {
    "date": "2027-02-20",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "ZOLTAN KASZAS: ROAD WARRIOR TOUR",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -3990,7 +3564,7 @@
   },
   {
    "date": "2027-02-20",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Stravinsky Ballets: The Rite of Spring",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -4005,7 +3579,7 @@
   },
   {
    "date": "2027-02-21",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Watch What Crappens: In The Mix Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -4020,7 +3594,7 @@
   },
   {
    "date": "2027-02-21",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Styx",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4095,7 +3669,7 @@
   },
   {
    "date": "2027-02-25",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Thao \"Show Me\" (18+)",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4125,7 +3699,7 @@
   },
   {
    "date": "2027-02-26",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Ryan Conner",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -4155,7 +3729,7 @@
   },
   {
    "date": "2027-02-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Bitch",
    "venue": "Club Passim",
    "hood": "Cambridge",
@@ -4170,7 +3744,7 @@
   },
   {
    "date": "2027-02-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Boston Philharmonic Youth Orchestra: Ravel / Rachmaninoff / Shostakovich",
    "venue": "Symphony Hall",
    "hood": "Back Bay",
@@ -4185,7 +3759,7 @@
   },
   {
    "date": "2027-02-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Ruby Waters: Suppre$$ions North America Tour",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4215,7 +3789,7 @@
   },
   {
    "date": "2027-02-27",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Romare (18+)",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -4230,7 +3804,7 @@
   },
   {
    "date": "2027-02-27",
-   "time": "9 PM doors",
+   "time": "9:00 PM",
    "artists": "Swimming Paul - North America Tour 2027 ( 18+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -4245,7 +3819,7 @@
   },
   {
    "date": "2027-02-27",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "Interplanetary Criminal",
    "venue": "Royale",
    "hood": "Downtown",
@@ -4260,7 +3834,7 @@
   },
   {
    "date": "2027-02-28",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Northlane: The Anemoia Tour (18+)",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4275,7 +3849,7 @@
   },
   {
    "date": "2027-02-28",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Vacations",
    "venue": "Royale",
    "hood": "Downtown",
@@ -4290,7 +3864,7 @@
   },
   {
    "date": "2027-03-02",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Earth to Eve",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -4305,7 +3879,7 @@
   },
   {
    "date": "2027-03-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Katherine Li: I love you, or whatever Tour",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -4320,7 +3894,7 @@
   },
   {
    "date": "2027-03-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Remi Wolf: The Mud Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4335,7 +3909,7 @@
   },
   {
    "date": "2027-03-03",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Death From Above 1979: Private Lives Tour",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -4350,7 +3924,7 @@
   },
   {
    "date": "2027-03-03",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Gaelic Storm",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -4365,7 +3939,7 @@
   },
   {
    "date": "2027-03-03",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Remi Wolf: The Mud Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4380,7 +3954,7 @@
   },
   {
    "date": "2027-03-04",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Liz Miele",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -4410,7 +3984,7 @@
   },
   {
    "date": "2027-03-04",
-   "time": "9 PM doors",
+   "time": "9:00 PM",
    "artists": "LEVEL UP - The Ritual Tour 2027 - Boston ( 18+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -4425,7 +3999,7 @@
   },
   {
    "date": "2027-03-05",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "NEEDTOBREATHE: The Long Surrender Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4470,7 +4044,7 @@
   },
   {
    "date": "2027-03-06",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4485,7 +4059,7 @@
   },
   {
    "date": "2027-03-06",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -4500,7 +4074,7 @@
   },
   {
    "date": "2027-03-06",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Nurse Blake: But Did You Die? Comedy Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -4515,7 +4089,7 @@
   },
   {
    "date": "2027-03-06",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "The Mary Wallopers",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -4530,7 +4104,7 @@
   },
   {
    "date": "2027-03-06",
-   "time": "9 PM doors",
+   "time": "9:00 PM",
    "artists": "Layton Giordani ( 18+ )",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -4575,7 +4149,7 @@
   },
   {
    "date": "2027-03-07",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Twin Temple",
    "venue": "Royale",
    "hood": "Downtown",
@@ -4590,7 +4164,7 @@
   },
   {
    "date": "2027-03-08",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Gus Dapperton: 4 Dear Life Tour",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4605,7 +4179,7 @@
   },
   {
    "date": "2027-03-11",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "The Wood Brothers",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -4620,7 +4194,7 @@
   },
   {
    "date": "2027-03-12",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Dropkick Murphys",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4635,7 +4209,7 @@
   },
   {
    "date": "2027-03-12",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "A Star Called Sun (Zvezda po imeni Solnce) Symphony Orchestra Tribute",
    "venue": "Berklee Performance Center",
    "hood": "Back Bay",
@@ -4650,7 +4224,7 @@
   },
   {
    "date": "2027-03-12",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Games We Play: \"I Wish I Never Quit\" US Tour",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4665,7 +4239,7 @@
   },
   {
    "date": "2027-03-13",
-   "time": "2 PM",
+   "time": "2:00 PM",
    "artists": "Mini Concert with Dropkick Murphys",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4680,7 +4254,7 @@
   },
   {
    "date": "2027-03-13",
-   "time": "4 PM",
+   "time": "4:00 PM",
    "artists": "Des Bishop: Grey Area Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -4695,7 +4269,7 @@
   },
   {
    "date": "2027-03-13",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Dinosaur Jr. - Spring Tour 2027",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -4710,7 +4284,7 @@
   },
   {
    "date": "2027-03-13",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Dropkick Murphys",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4725,7 +4299,7 @@
   },
   {
    "date": "2027-03-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED...the tour",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4740,7 +4314,7 @@
   },
   {
    "date": "2027-03-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "ZINGARA",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -4755,7 +4329,7 @@
   },
   {
    "date": "2027-03-14",
-   "time": "4 PM",
+   "time": "4:00 PM",
    "artists": "Dropkick Murphys",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -4770,7 +4344,7 @@
   },
   {
    "date": "2027-03-14",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "THROWN: UNWANTED NORTH AMERICA TOUR 2027",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4803,7 +4377,7 @@
   },
   {
    "date": "2027-03-17",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Dropkick Murphys",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -4833,7 +4407,7 @@
   },
   {
    "date": "2027-03-18",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Blondshell - Scaring Strangers Tour",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -4848,7 +4422,7 @@
   },
   {
    "date": "2027-03-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Emily Ann Roberts",
    "venue": "Royale",
    "hood": "Downtown",
@@ -4863,7 +4437,7 @@
   },
   {
    "date": "2027-03-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Tommy Lefroy",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -4878,7 +4452,7 @@
   },
   {
    "date": "2027-03-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Valley: DYNTBE? The Tour",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4893,7 +4467,7 @@
   },
   {
    "date": "2027-03-19",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Lucky Daye - The ALOUD! Tour",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -4923,7 +4497,7 @@
   },
   {
    "date": "2027-03-19",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Jack & Jack",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -4938,7 +4512,7 @@
   },
   {
    "date": "2027-03-19",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Wasia Project: Nocturne Live 2027",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4953,7 +4527,7 @@
   },
   {
    "date": "2027-03-20",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Corey Kent Heartland Rock and Roll Tour",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -4968,7 +4542,7 @@
   },
   {
    "date": "2027-03-20",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Jarlath Regan - Craic Pot",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -4983,7 +4557,7 @@
   },
   {
    "date": "2027-03-20",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Spin Doctors: Pocket Full Of Kryptonite 35th Anniversary Show (18+)",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -4998,7 +4572,7 @@
   },
   {
    "date": "2027-03-24",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "brakence: the marroW tour",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5013,7 +4587,7 @@
   },
   {
    "date": "2027-03-24",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Alex Sampson",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5028,7 +4602,7 @@
   },
   {
    "date": "2027-03-25",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Ayra Starr: Starrgirl World Tour",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -5043,7 +4617,7 @@
   },
   {
    "date": "2027-03-25",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Elderbrook",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5058,7 +4632,7 @@
   },
   {
    "date": "2027-03-25",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "This Is The Kit",
    "venue": "Warehouse XI",
    "hood": "Somerville",
@@ -5091,7 +4665,7 @@
   },
   {
    "date": "2027-03-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Lambrini Girls",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5106,7 +4680,7 @@
   },
   {
    "date": "2027-03-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Red NOT Chili Peppers",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -5121,7 +4695,7 @@
   },
   {
    "date": "2027-03-27",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "SAINT LEVANT - AFANDI WORLD TOUR",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5136,7 +4710,7 @@
   },
   {
    "date": "2027-03-27",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Jay Wheeler - LVF Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5151,7 +4725,7 @@
   },
   {
    "date": "2027-03-28",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Calema - Origin Tour",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5166,7 +4740,7 @@
   },
   {
    "date": "2027-03-29",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Destroy Boys",
    "venue": "Royale",
    "hood": "Downtown",
@@ -5196,7 +4770,7 @@
   },
   {
    "date": "2027-03-31",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Arthur Hill",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5211,7 +4785,7 @@
   },
   {
    "date": "2027-04-01",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Altbloom / DOUBLECAMP",
    "venue": "The Rockwell",
    "hood": "Somerville",
@@ -5241,7 +4815,7 @@
   },
   {
    "date": "2027-04-02",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Lukas Graham",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5271,7 +4845,7 @@
   },
   {
    "date": "2027-04-03",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Gary Gulman's 7th Hour: An All-New Standup Show",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -5286,7 +4860,7 @@
   },
   {
    "date": "2027-04-03",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "The Plot In You",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5301,7 +4875,7 @@
   },
   {
    "date": "2027-04-03",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "Cyclops",
    "venue": "Royale",
    "hood": "Downtown",
@@ -5316,7 +4890,7 @@
   },
   {
    "date": "2027-04-04",
-   "time": "5 PM",
+   "time": "5:00 PM",
    "artists": "Haywire",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5346,7 +4920,7 @@
   },
   {
    "date": "2027-04-05",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Beirut",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5379,7 +4953,7 @@
   },
   {
    "date": "2027-04-07",
-   "time": "6 PM",
+   "time": "6:00 PM",
    "artists": "The Interrupters",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5394,7 +4968,7 @@
   },
   {
    "date": "2027-04-07",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Death Cab for Cutie - I Built You A Tower Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5409,7 +4983,7 @@
   },
   {
    "date": "2027-04-07",
-   "time": "9 PM",
+   "time": "9:00 PM",
    "artists": "An Evening With VNV Nation (18+)",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -5424,7 +4998,7 @@
   },
   {
    "date": "2027-04-08",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Death Cab for Cutie - I Built You A Tower Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5439,7 +5013,7 @@
   },
   {
    "date": "2027-04-08",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Temper City: Self Aware Tour",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5469,7 +5043,7 @@
   },
   {
    "date": "2027-04-10",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Usama Siddiquee",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -5484,7 +5058,7 @@
   },
   {
    "date": "2027-04-10",
-   "time": "10 PM",
+   "time": "10:00 PM",
    "artists": "Soca Therapy",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5499,7 +5073,7 @@
   },
   {
    "date": "2027-04-11",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "HELLTOWN with Casey Sherman",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -5514,7 +5088,7 @@
   },
   {
    "date": "2027-04-13",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Lola Young - Everything Begins",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5529,7 +5103,7 @@
   },
   {
    "date": "2027-04-15",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "49 Winchester",
    "venue": "Royale",
    "hood": "Downtown",
@@ -5577,7 +5151,7 @@
   },
   {
    "date": "2027-04-16",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "We Three",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5592,7 +5166,7 @@
   },
   {
    "date": "2027-04-17",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Joe List",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -5607,7 +5181,7 @@
   },
   {
    "date": "2027-04-18",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "deca joins (18+)",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5622,7 +5196,7 @@
   },
   {
    "date": "2027-04-19",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Nothing But Thieves: The Stray Dogs World Tour",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5637,7 +5211,7 @@
   },
   {
    "date": "2027-04-20",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "The Growlers",
    "venue": "Royale",
    "hood": "Downtown",
@@ -5652,7 +5226,7 @@
   },
   {
    "date": "2027-04-22",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Fontaines D.C.",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5667,7 +5241,7 @@
   },
   {
    "date": "2027-04-23",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Chasing Abbey (18+)",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -5682,7 +5256,7 @@
   },
   {
    "date": "2027-04-23",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Fontaines D.C.",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5697,7 +5271,7 @@
   },
   {
    "date": "2027-04-24",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Haiden Henderson: The Dumblond Tour",
    "venue": "Big Night Live",
    "hood": "West End",
@@ -5727,7 +5301,7 @@
   },
   {
    "date": "2027-04-26",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Palaye Royale",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -5742,7 +5316,7 @@
   },
   {
    "date": "2027-04-27",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "A Perfect Circle with Special Guest The Cult",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5757,7 +5331,7 @@
   },
   {
    "date": "2027-04-28",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "THE WOMBATS - A Guide to Love Loss And Desperation 20th Anniversary",
    "venue": "House of Blues Boston",
    "hood": "Fenway",
@@ -5772,7 +5346,7 @@
   },
   {
    "date": "2027-04-28",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Tinashe",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -5787,7 +5361,7 @@
   },
   {
    "date": "2027-04-29",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Broken by the Scream",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5817,7 +5391,7 @@
   },
   {
    "date": "2027-05-01",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Foy Vance World Tour | 2026 & 2027: Celebrating \"The Wake\" and \"If\"",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -5832,7 +5406,7 @@
   },
   {
    "date": "2027-05-01",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Keo - As Part of The Fenway Recordings Sessions",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5847,7 +5421,7 @@
   },
   {
    "date": "2027-05-02",
-   "time": "3 PM",
+   "time": "3:00 PM",
    "artists": "Ndlovu Youth Choir",
    "venue": "Berklee Performance Center",
    "hood": "Back Bay",
@@ -5862,7 +5436,7 @@
   },
   {
    "date": "2027-05-02",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "STRANGERS, FRIENDS, AND LOVERS: A NIGHT OUT WITH ESTHER PEREL",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5877,7 +5451,7 @@
   },
   {
    "date": "2027-05-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Hazlett",
    "venue": "Paradise Rock Club",
    "hood": "Allston",
@@ -5892,7 +5466,7 @@
   },
   {
    "date": "2027-05-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "The Amy Winehouse Band",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -5907,7 +5481,7 @@
   },
   {
    "date": "2027-05-02",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "YENDRY: Como agua Tour 2027",
    "venue": "Brighton Music Hall",
    "hood": "Allston",
@@ -5922,7 +5496,7 @@
   },
   {
    "date": "2027-05-03",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Angine de Poitrine",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -5937,7 +5511,7 @@
   },
   {
    "date": "2027-05-03",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Shygirl",
    "venue": "Royale",
    "hood": "Downtown",
@@ -5967,7 +5541,7 @@
   },
   {
    "date": "2027-05-08",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Are You Garbage?: Army of Garbage Tour",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -6012,7 +5586,7 @@
   },
   {
    "date": "2027-05-14",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Mass Of The Fermenting Dregs",
    "venue": "Royale",
    "hood": "Downtown",
@@ -6027,7 +5601,7 @@
   },
   {
    "date": "2027-05-14",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "BUNT. - The Levi Did It Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -6042,7 +5616,7 @@
   },
   {
    "date": "2027-05-15",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "The Basement Yard Live",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -6072,7 +5646,7 @@
   },
   {
    "date": "2027-05-23",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Hum",
    "venue": "Roadrunner",
    "hood": "Brighton",
@@ -6087,7 +5661,7 @@
   },
   {
    "date": "2027-05-23",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "The Warning - Everything's Falling World Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -6102,7 +5676,7 @@
   },
   {
    "date": "2027-06-01",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "FKJ - TYBER TOUR",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -6117,7 +5691,7 @@
   },
   {
    "date": "2027-06-01",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "She Past Away",
    "venue": "Royale",
    "hood": "Downtown",
@@ -6132,7 +5706,7 @@
   },
   {
    "date": "2027-06-18",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Dad Rock Night - 2000s Rock Tribute - Presented by Council Hill",
    "venue": "Royale",
    "hood": "Downtown",
@@ -6147,7 +5721,7 @@
   },
   {
    "date": "2027-06-25",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Improv With My Friends From Work - with Cast and Writers from SNL",
    "venue": "Wilbur Theatre",
    "hood": "Downtown",
@@ -6162,7 +5736,7 @@
   },
   {
    "date": "2027-07-24",
-   "time": "8 PM",
+   "time": "8:00 PM",
    "artists": "Leon Bridges Presents: The Happiness Anytime Tour",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
@@ -6177,7 +5751,7 @@
   },
   {
    "date": "2027-08-15",
-   "time": "7 PM",
+   "time": "7:00 PM",
    "artists": "Sienna Spiro: My House Tour (Extended)",
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
