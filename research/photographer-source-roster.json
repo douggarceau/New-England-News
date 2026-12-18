@@ -1,12 +1,12 @@
 {
   "hub": "boston",
   "category_id": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-18",
   "description": "Initial source registry. Public professional evidence only; do not infer private information or handles. Existing imported links have not been independently reverified in this batch. New records have public source evidence of local professional activity. Unconfirmed social links remain pending. This is a research roster, not a published public directory or a claim of a newsworthy event.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 11,
-    "total": 11
+    "new_evidence_reviewed": 13,
+    "total": 13
   },
   "records": [
     {
@@ -19,7 +19,7 @@
         "https://www.nathansmithphotos.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert and emerging local artist photography"
       ],
@@ -28,7 +28,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-nathan-smith",
+      "verified_specialties": [
+        "concert and emerging local artist photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Cam Cavagnaro",
@@ -40,7 +46,7 @@
         "https://www.camcavagnarophoto.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "live events, film and street photography"
       ],
@@ -49,7 +55,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-cam-cavagnaro",
+      "verified_specialties": [
+        "live events, film and street photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Riff Boston",
@@ -61,7 +73,7 @@
         "https://riffboston.com/photography"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert photography and music journalism"
       ],
@@ -70,7 +82,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-riff-boston",
+      "verified_specialties": [
+        "concert photography and music journalism"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Adam Tanner",
@@ -82,7 +100,7 @@
         "https://adamtanner.squarespace.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert and event photography"
       ],
@@ -91,7 +109,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-adam-tanner",
+      "verified_specialties": [
+        "concert and event photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Brent Goldman",
@@ -103,7 +127,7 @@
         "https://www.brentgoldmanevents.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "musicians, concerts and events"
       ],
@@ -112,7 +136,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-brent-goldman",
+      "verified_specialties": [
+        "musicians, concerts and events"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Mikayla Ranson",
@@ -124,7 +154,7 @@
         "https://mikaylaransonphoto.mypixieset.com/about/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert photography and portraits"
       ],
@@ -133,7 +163,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-mikayla-ranson",
+      "verified_specialties": [
+        "concert photography and portraits"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Michael Rotiroti",
@@ -145,7 +181,7 @@
         "https://michaelrotiroti.com/event-photographer-boston.html"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concerts and cultural events"
       ],
@@ -154,7 +190,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-michael-rotiroti",
+      "verified_specialties": [
+        "concerts and cultural events"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Alyssa May",
@@ -166,7 +208,7 @@
         "https://alyssamayphoto.com/about-me"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "local music and dance events"
       ],
@@ -175,7 +217,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-alyssa-may",
+      "verified_specialties": [
+        "local music and dance events"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Ben Stas",
@@ -187,7 +235,7 @@
         "https://photos.yardhawk.net/about.html"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "live music and photojournalism"
       ],
@@ -196,7 +244,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-ben-stas",
+      "verified_specialties": [
+        "live music and photojournalism"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Bryan Lasky",
@@ -208,7 +262,7 @@
         "https://www.boneydiego.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "music, festivals and portraits"
       ],
@@ -217,7 +271,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-bryan-lasky",
+      "verified_specialties": [
+        "music, festivals and portraits"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Pham Photography",
@@ -229,7 +289,7 @@
         "https://www.pham.photo/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert photography"
       ],
@@ -238,7 +298,67 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "boston-photographer-pham-photography",
+      "verified_specialties": [
+        "concert photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
+    },
+    {
+      "canonical_id": "boston-photographer-lisa-czech",
+      "public_professional_name": "Lisa Czech",
+      "entity_type": "photographer",
+      "hub": "boston",
+      "actual_city_state": "Boston, MA",
+      "category_ids": [
+        1
+      ],
+      "specialties": [
+        "music, concert, touring and commercial photography"
+      ],
+      "verified_specialties": [
+        "music, concert, touring and commercial photography"
+      ],
+      "official_urls": [
+        "https://lisaczech.com/about/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://lisaczech.com/about/"
+      ],
+      "verification_date": "2026-12-18",
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "status": "verified_official_public_portfolio_social_urls_pending_verification",
+      "last_news_date": null
+    },
+    {
+      "canonical_id": "boston-photography-brand-red-eyed-photography",
+      "public_professional_name": "Red Eyed Photography",
+      "entity_type": "public_photography_brand",
+      "hub": "boston",
+      "actual_city_state": "Boston, MA",
+      "category_ids": [
+        1
+      ],
+      "specialties": [
+        "Boston live music and concert photography"
+      ],
+      "verified_specialties": [
+        "Boston live music and concert photography"
+      ],
+      "official_urls": [
+        "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/"
+      ],
+      "verification_date": "2026-12-18",
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "status": "verified_official_public_portfolio_social_urls_pending_verification",
+      "last_news_date": null
     }
   ]
 }
