@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "dept": "BPD",
  "stories": [
   {
@@ -38,6 +38,30 @@
    }
   },
   {
+   "id": "bos-1215-haverhill-officer-stabbed",
+   "date": "2026-12-15",
+   "kind": "Officer stabbed",
+   "area": "Haverhill",
+   "dept": "POLICE",
+   "headline": "Man held without bail, accused of stabbing Haverhill police officer during call",
+   "body": [
+    "A 26-year-old man accused of stabbing a Haverhill police officer on Dustin Avenue was ordered held without bail at his arraignment in Haverhill District Court on Dec. 15, Boston 25 News reported. A plea of not guilty was entered on behalf of Neil Escobar Solval, who will remain held until a dangerousness hearing. The officer is expected to recover, according to the report.",
+    "Police said officers responded on the afternoon of Dec. 14 to a 911 hang-up call and found a man jumping on the roofs of parked cars. Police said he forced his way into a home by breaking a door frame and allegedly stabbed the officer, then fled on foot with the knife, tried to get into other homes and refused orders to drop it before he was arrested. “The defendant was described as using a large knife to assault the officer in a vital area of his body,” prosecutor Paolo Cosmo told the court."
+   ],
+   "sources": [
+    [
+     "Boston 25 News",
+     "https://www.boston25news.com/news/local/man-held-without-bail-allegedly-stabbing-haverhill-police-officer/V2T2O6JPNJH37MK5HGVLK5JQQE/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
+  {
    "id": "bos-1210-officers-arraigned",
    "date": "2026-12-10",
    "kind": "Officers charged",
@@ -64,6 +88,37 @@
     "outlet": "NBC10 Boston",
     "title": "2 Boston police officers plead not guilty to charges in February Dorchester shooting",
     "date": "2026-12-10"
+   }
+  },
+  {
+   "id": "bos-1208-talbot-ave-held",
+   "date": "2026-12-08",
+   "kind": "Follow-up",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Man charged in Talbot Avenue stabbing ordered held without bail",
+   "follows": [
+    "bos-1207-talbot-ave"
+   ],
+   "body": [
+    "Dashawn Williams, 35, of Roxbury, who is charged with murder in the Dec. 6 stabbing death of a 37-year-old man on Talbot Avenue in Dorchester, was arraigned on Dec. 8 from a bed at Brigham and Women's Hospital and ordered held without bail, Boston 25 News reported. His next court date is Jan. 5.",
+    "Witnesses told police they saw a man walking away from the scene and dropping an object in a trash can, according to the report, and officers recovered an open folding knife. Witnesses said the two men had argued before the stabbing. “Every homicide is a tragedy for the victim's family and friends, and for the entire community,” Suffolk District Attorney Kevin Hayden said."
+   ],
+   "sources": [
+    [
+     "Boston 25 News",
+     "https://www.boston25news.com/news/local/man-arraigned-hospital-bed-stabbing-death-boston-artist/6TWKYOGTIFCDZK4JSG2P7Q5EAI/"
+    ],
+    [
+     "The Boston Globe",
+     "https://www.bostonglobe.com/2026/12/17/metro/dorchester-shooting/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
    }
   },
   {
@@ -278,18 +333,21 @@
    "area": "Dorchester",
    "opened": "2026-12-07",
    "storyIds": [
-    "bos-1207-talbot-ave"
+    "bos-1207-talbot-ave",
+    "bos-1208-talbot-ave-held"
    ],
-   "status": "open: suspect charged with murder",
+   "status": "open: charged with murder; held without bail",
    "watch": [
     "arraignment",
     "indictment",
     "Suffolk DA statements",
     "court dates"
    ],
-   "next": "",
+   "next": "2027-01-05 court date",
    "sources": [
-    "https://police.boston.gov/2026/12/07/investigation-update-boston-man-charged-with-murder-in-talbot-avenue-stabbing/"
+    "https://police.boston.gov/2026/12/07/investigation-update-boston-man-charged-with-murder-in-talbot-avenue-stabbing/",
+    "https://www.boston25news.com/news/local/man-arraigned-hospital-bed-stabbing-death-boston-artist/6TWKYOGTIFCDZK4JSG2P7Q5EAI/",
+    "https://www.bostonglobe.com/2026/12/17/metro/dorchester-shooting/"
    ]
   },
   {
@@ -416,7 +474,7 @@
    "storyIds": [
     "bos-1216-dunbar-ave"
    ],
-   "status": "open: no arrest reported",
+   "status": "open: no arrest reported as of Dec. 17",
    "watch": [
     "arrest",
     "charges",
@@ -426,7 +484,27 @@
    "sources": [
     "https://www.wcvb.com/article/boston-dorchester-shooting-dunbar-avenue/74725498",
     "https://www.nbcboston.com/news/local/person-shot-on-dunbar-avenue-in-dorchester/4065167/",
-    "https://www.universalhub.com/crime/2026/person-shot-memorial-roxbury-activist-who-was-stabbed-death"
+    "https://www.universalhub.com/crime/2026/person-shot-memorial-roxbury-activist-who-was-stabbed-death",
+    "https://www.bostonglobe.com/2026/12/17/metro/dorchester-shooting/"
+   ]
+  },
+  {
+   "id": "bos-haverhill-officer-stabbing",
+   "title": "Haverhill police officer stabbed on Dustin Avenue (Dec. 14)",
+   "area": "Haverhill",
+   "opened": "2026-12-15",
+   "storyIds": [
+    "bos-1215-haverhill-officer-stabbed"
+   ],
+   "status": "open: charged; held without bail pending dangerousness hearing",
+   "watch": [
+    "dangerousness hearing",
+    "charges",
+    "Essex District Attorney statements"
+   ],
+   "next": "Dangerousness hearing",
+   "sources": [
+    "https://www.boston25news.com/news/local/man-held-without-bail-allegedly-stabbing-haverhill-police-officer/V2T2O6JPNJH37MK5HGVLK5JQQE/"
    ]
   }
  ]
