@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-18",
+  "last_verified": "2026-12-19",
   "events": [
     {
       "id": "noah27",
@@ -186,6 +186,28 @@
         "https://bostontattooconvention.com/about/"
       ],
       "verified_at": "2026-12-18",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "judas-priest27",
+      "event_name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "Concert",
+      "venue": "MGM Music Hall at Fenway",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-04-29T19:30:00",
+      "event_end": null,
+      "official_event_url": "https://events.crossroadspresents.com/pages/citizens-bank-live-presales",
+      "primary_ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+      "ticket_status": "On sale now",
+      "general_on_sale_start": "2026-12-18T10:00:00",
+      "presale_start": "2026-12-16T10:00:00",
+      "presale_end": "2026-12-17T22:00:00",
+      "source_urls": [
+        "https://events.crossroadspresents.com/pages/citizens-bank-live-presales",
+        "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242"
+      ],
+      "verified_at": "2026-12-19",
+      "notes": "Doors 6:30 PM; show 7:30 PM; all ages; In This Moment supports.",
       "timezone": "America/New_York"
     }
   ]
