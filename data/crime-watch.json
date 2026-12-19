@@ -1,7 +1,55 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-19",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1218-worcester-cold-case",
+   "date": "2026-12-18",
+   "kind": "Homicide",
+   "area": "Worcester",
+   "dept": "POLICE",
+   "headline": "Man indicted for murder in 2014 disappearance of Worcester woman, held without bail",
+   "body": [
+    "A 39-year-old man pleaded not guilty Dec. 18 in Worcester Superior Court to a murder charge in the death of a 24-year-old Worcester woman who disappeared in December 2014, Boston.com reported. A grand jury indicted Kevin Crozier on Dec. 17, and he was arrested at his workplace in West Bridgewater without incident, according to the Worcester County District Attorney's Office. He was ordered held without bail.",
+    "The indictment alleges that Crozier, who was the woman's boyfriend at the time, beat her to death. She was last seen in Worcester on Dec. 21, 2014. “This outcome sends a clear message: we will continue to pursue justice, no matter how long it takes,” Worcester Police Chief Paul Saucier said in a statement. Crozier is due back in court Jan. 14."
+   ],
+   "sources": [
+    [
+     "Boston.com, Dec. 18, 2026",
+     "https://www.boston.com/news/local-news/2026/12/18/boyfriend-of-worcester-woman-who-disappeared-in-2014-arrested-charged-with-her-murder/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
+  {
+   "id": "bos-1218-judge-threat",
+   "date": "2026-12-18",
+   "kind": "Threat against a judge",
+   "area": "Downtown",
+   "dept": "POLICE",
+   "headline": "Man held without bail, accused of online threat against judge in Turtleboy case",
+   "body": [
+    "A 32-year-old Lowell native who lives in South Carolina was ordered held without bail Dec. 18 in Boston Municipal Court, accused of posting an online threat against the judge who revoked the bail of blogger Aidan Kearney, known as Turtleboy, Boston.com reported. Sean Chace is charged with threatening to commit a crime and intimidating a court official or witness. He pleaded not guilty.",
+    "According to the Boston Herald, as cited by Boston.com, the comment was posted on Facebook beneath a WCVB report on Kearney's return to jail on Dec. 16 and allegedly referred to shooting the judge. Judge Mark Summerville ordered Chace held at the Suffolk County Jail pending a dangerousness hearing scheduled for Dec. 21. Kearney has a separate court date Dec. 23."
+   ],
+   "sources": [
+    [
+     "Boston.com, Dec. 18, 2026",
+     "https://www.boston.com/news/crime/2026/12/18/turtleboy-man-charged-with-threatening-judge/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1216-dunbar-ave",
    "date": "2026-12-16",
@@ -272,6 +320,15 @@
  ],
  "statements": [
   {
+   "date": "2026-12-18",
+   "area": "Worcester",
+   "headline": "Worcester police chief on murder indictment in 2014 case",
+   "url": "https://www.boston.com/news/local-news/2026/12/18/boyfriend-of-worcester-woman-who-disappeared-in-2014-arrested-charged-with-her-murder/",
+   "who": "Worcester Police Chief Paul Saucier",
+   "source": "Boston.com",
+   "quote": "This outcome sends a clear message: we will continue to pursue justice, no matter how long it takes."
+  },
+  {
    "date": "2026-12-10",
    "area": "Dorchester",
    "headline": "Prosecutors on the case against two Boston police officers",
@@ -505,6 +562,43 @@
    "next": "Dangerousness hearing",
    "sources": [
     "https://www.boston25news.com/news/local/man-held-without-bail-allegedly-stabbing-haverhill-police-officer/V2T2O6JPNJH37MK5HGVLK5JQQE/"
+   ]
+  },
+  {
+   "id": "bos-worcester-2014-cold-case",
+   "title": "2014 disappearance and killing of a Worcester woman",
+   "area": "Worcester",
+   "opened": "2026-12-19",
+   "storyIds": [
+    "bos-1218-worcester-cold-case"
+   ],
+   "status": "open: indicted for murder; pleaded not guilty; held without bail",
+   "watch": [
+    "court dates",
+    "Worcester DA statements",
+    "trial"
+   ],
+   "next": "2027-01-14 court date",
+   "sources": [
+    "https://www.boston.com/news/local-news/2026/12/18/boyfriend-of-worcester-woman-who-disappeared-in-2014-arrested-charged-with-her-murder/"
+   ]
+  },
+  {
+   "id": "bos-judge-threat",
+   "title": "Online threat against judge in Turtleboy case",
+   "area": "Downtown",
+   "opened": "2026-12-19",
+   "storyIds": [
+    "bos-1218-judge-threat"
+   ],
+   "status": "open: charged; held without bail pending dangerousness hearing",
+   "watch": [
+    "dangerousness hearing",
+    "Suffolk DA statements"
+   ],
+   "next": "2026-12-21 dangerousness hearing",
+   "sources": [
+    "https://www.boston.com/news/crime/2026/12/18/turtleboy-man-charged-with-threatening-judge/"
    ]
   }
  ]
