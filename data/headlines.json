@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19T07:45:00-05:00",
+ "asof": "2026-12-19T13:31:00-05:00",
  "items": [
   {
    "h": "Boston Frostival Puts a 75-Foot Ferris Wheel on the Greenway",
@@ -109,33 +109,6 @@
    "rank": 3
   },
   {
-   "h": "Raffles Boston Runs a Holiday Afternoon Tea Through Jan. 3",
-   "sum": "The Long Bar & Terrace at 40 Trinity Place in Back Bay serves its holiday afternoon tea, with seatings from noon to 2 p.m., through January 3, 2027.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/11/best-restaurant-openings-december-11-2026/",
-   "town": "Back Bay",
-   "date": "2026-12-11",
-   "rank": 8
-  },
-  {
-   "h": "Matsunori Opens a Lynnfield Location at MarketStreet",
-   "sum": "Matsunori has opened at 678 Market St. in MarketStreet Lynnfield, listed as open in December.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/food/restaurants/2026/12/11/best-restaurant-openings-december-11-2026/",
-   "town": "Lynnfield",
-   "date": "2026-12-11",
-   "rank": 9
-  },
-  {
-   "h": "Strong Low Brings Heavy Rain and Gusty Winds Monday Night",
-   "sum": "NWS Boston says a strong low brings heavy rain and strong southerly gusts into Monday night, with the storm peak expected overnight into Tuesday.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/weather/local-news/2026/12/11/boston-ma-weather-rain-forecast-december-2026/",
-   "town": "Statewide",
-   "date": "2026-12-11",
-   "rank": 4
-  },
-  {
    "h": "Muppet Christmas Carol in Concert with the Boston Pops, Dec. 27 and 28",
    "sum": "The 1992 film screens at Symphony Hall with the Boston Pops playing the score live at 2:00 PM on both dates.",
    "outlet": "The Boston Rambler",
@@ -228,13 +201,24 @@
    "rank": 7
   },
   {
-   "h": "BSO and Boston Lyric Opera plan semi-staged Queen of Spades at Symphony Hall in January",
-   "sum": "Tchaikovsky's opera is set for Jan. 29 and 31, 2027, according to WBUR's arts critics.",
-   "outlet": "WBUR",
-   "url": "https://www.wbur.org/news/2026/12/17/wbur-arts-critics-look-ahead-to-2027-newsletter",
+   "h": "Queen of Spades comes to Symphony Hall in a semi-staged production",
+   "sum": "Tchaikovsky's opera runs January 29 and 31, 2027, presented by the BSO with Boston Lyric Opera.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=queen-of-spades-blo-bso-symphony-hall-2027",
+   "story": "queen-of-spades-blo-bso-symphony-hall-2027",
    "town": "Boston",
-   "date": "2026-12-17",
-   "rank": 8
+   "date": "2026-12-19",
+   "rank": 5
+  },
+  {
+   "h": "Emma Rice's North by Northwest opens at the Huntington in January",
+   "sum": "The stage adaptation of the Hitchcock film runs January 21 to February 7, 2027.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=north-by-northwest-huntington-emma-rice-2027",
+   "story": "north-by-northwest-huntington-emma-rice-2027",
+   "town": "Boston",
+   "date": "2026-12-19",
+   "rank": 5
   }
  ]
 }
