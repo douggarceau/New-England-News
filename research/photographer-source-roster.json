@@ -1,12 +1,12 @@
 {
   "hub": "boston",
   "category_id": 1,
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "description": "Public professional research roster. On 2026-12-19 all 13 official website URLs were attempted: 7 returned authoritative public pages, 6 remained retrieval-pending. One official-site Instagram link was identified but the platform page was access-blocked. No handles, affiliations, or activity were inferred.",
   "counts": {
     "existing_imported": 0,
     "new_evidence_reviewed": 13,
-    "total": 13
+    "total": 15
   },
   "records": [
     {
@@ -33,8 +33,9 @@
       "verified_specialties": [
         "concert and emerging local artist photography"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Cam Cavagnaro",
@@ -62,8 +63,9 @@
       "verified_specialties": [
         "live events, film and street photography"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Riff Boston",
@@ -89,8 +91,9 @@
       "verified_specialties": [
         "concert photography and music journalism"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Adam Tanner",
@@ -116,8 +119,9 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Brent Goldman",
@@ -143,8 +147,9 @@
       "verified_specialties": [
         "musicians, concerts and events"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Mikayla Ranson",
@@ -170,8 +175,9 @@
       "verified_specialties": [
         "concert photography and portraits"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Michael Rotiroti",
@@ -197,8 +203,9 @@
       "verified_specialties": [
         "concerts and cultural events"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Alyssa May",
@@ -224,8 +231,9 @@
       "verified_specialties": [
         "local music and dance events"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Ben Stas",
@@ -251,8 +259,9 @@
       "verified_specialties": [
         "live music and photojournalism"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Bryan Lasky",
@@ -278,8 +287,9 @@
       "verified_specialties": [
         "music, festivals and portraits"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "public_professional_name": "Pham Photography",
@@ -305,8 +315,9 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
-      "last_news_date": null
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "canonical_id": "boston-photographer-lisa-czech",
@@ -331,9 +342,10 @@
         "https://lisaczech.com/about/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
-      "last_news_date": null
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
     },
     {
       "canonical_id": "boston-photography-brand-red-eyed-photography",
@@ -358,8 +370,65 @@
         "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-19T13:20:00-05:00",
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable"
+    },
+    {
+      "public_professional_name": "Matthew Shelter",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://www.stagelightphotography.com/"
+      ],
+      "source_evidence_urls": [
+        "https://www.stagelightphotography.com/"
+      ],
+      "public_social_urls": [],
+      "status": "verified_official_public_website",
+      "specialties": [
+        "live band, music and concert photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-20",
+      "canonical_id": "boston-photographer-matthew-shelter",
+      "verified_specialties": [
+        "live band, music and concert photography"
+      ],
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_check_state": "verified_primary_official_website",
+      "last_news_date": null
+    },
+    {
+      "public_professional_name": "Emily Gardner",
+      "actual_city_state": "Boston, MA and Providence, RI",
+      "official_urls": [
+        "https://egardnerart.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://egardnerart.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "verified_official_public_website",
+      "specialties": [
+        "live music, event and portrait photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-20",
+      "canonical_id": "boston-photographer-emily-gardner",
+      "verified_specialties": [
+        "live music, event and portrait photography"
+      ],
+      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_check_state": "verified_primary_official_website",
       "last_news_date": null
     }
   ]
