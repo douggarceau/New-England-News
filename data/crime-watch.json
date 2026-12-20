@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1219-roxbury-ghost-gun",
+   "date": "2026-12-19",
+   "kind": "Gun arrest",
+   "area": "Roxbury",
+   "dept": "POLICE",
+   "headline": "Dorchester man charged after Roxbury officers recover loaded ghost gun in traffic stop",
+   "body": [
+    "Boston police arrested a 38-year-old Dorchester man early Dec. 19 after officers recovered a loaded, unserialized “ghost gun” from a car stopped at Normandy and Washington streets in Roxbury, the department said. District B-2 officers had been watching a large event let out at 24 Washington Street at about 2:05 a.m. and stopped the car as it headed toward Supple Road. Police said the gun had one round in the chamber and 14 in the magazine, and that officers also found a pill bottle holding 57 pills believed to be ecstasy.",
+    "Quintin Cundiff Jr., 38, of Dorchester, is charged with carrying a firearm without a license, carrying a loaded firearm without a license, possession of a large capacity firearm, possession of ammunition without an FID card, possession of a firearm in the commission of a felony, possession of a Class B substance with intent to distribute (subsequent offense) and violating an abuse prevention order, according to the department. He was expected to be arraigned in Dorchester District Court. The driver was cited for a lights violation and released at the scene, police said."
+   ],
+   "sources": [
+    [
+     "Boston Police Department, Dec. 19, 2026",
+     "https://police.boston.gov/2026/12/19/acute-observations-by-roxbury-officers-leads-to-recovery-a-large-capacity-firearm/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1218-worcester-cold-case",
    "date": "2026-12-18",
@@ -599,6 +623,25 @@
    "next": "2026-12-21 dangerousness hearing",
    "sources": [
     "https://www.boston.com/news/crime/2026/12/18/turtleboy-man-charged-with-threatening-judge/"
+   ]
+  },
+  {
+   "id": "bos-roxbury-ghost-gun",
+   "title": "Ghost gun recovered in Roxbury traffic stop (Dec. 19)",
+   "area": "Roxbury",
+   "opened": "2026-12-20",
+   "storyIds": [
+    "bos-1219-roxbury-ghost-gun"
+   ],
+   "status": "open: charged; arraignment expected in Dorchester District Court",
+   "watch": [
+    "arraignment",
+    "bail",
+    "Suffolk DA statements"
+   ],
+   "next": "Arraignment, Dorchester District Court",
+   "sources": [
+    "https://police.boston.gov/2026/12/19/acute-observations-by-roxbury-officers-leads-to-recovery-a-large-capacity-firearm/"
    ]
   }
  ]
