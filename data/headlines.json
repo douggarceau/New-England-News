@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-20T13:35:00-05:00",
+ "asof": "2026-12-21T07:40:00-05:00",
  "items": [
   {
-   "h": "Sutton Foster joins Boston Pops for Holiday Pops at Symphony Hall",
-   "sum": "Holiday Pops performances continue at Symphony Hall through Friday, Dec. 18, according to Axios Boston.",
+   "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
+   "sum": "Keith Lockhart leads the Pops at Symphony Hall through December 28, with Kids' Matinees on December 23 and 24.",
    "outlet": "The Boston Rambler",
    "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
    "story": "boston-pops-holiday-pops-2026-symphony-hall",
    "town": "Boston",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "rank": 2,
    "lead": true
   },
@@ -21,16 +21,6 @@
    "town": "Downtown",
    "date": "2026-12-17",
    "rank": 6
-  },
-  {
-   "h": "Harvard Square Holiday Fair opens Friday at JFK and Winthrop streets",
-   "sum": "The fair runs Dec. 18 to 20 with Friday hours from noon to 7 p.m.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=harvard-square-holiday-fair-2026",
-   "story": "harvard-square-holiday-fair-2026",
-   "town": "Cambridge",
-   "date": "2026-12-17",
-   "rank": 8
   },
   {
    "h": "Thursday Night at the Gardner runs 5 to 9 p.m. with timed reservations",
@@ -209,15 +199,32 @@
    "rank": 7
   },
   {
-   "h": "Handel and Haydn's Baroque Christmas at Jordan Hall, Dec. 17 and 20",
-   "sum": "Handel and Haydn Society performs its Baroque Christmas program at Jordan Hall, Dec. 17 and 20.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=handel-haydn-baroque-christmas-jordan-hall-2026",
-   "story": "handel-haydn-baroque-christmas-jordan-hall-2026",
-   "box": true,
-   "town": "Boston",
-   "date": "2026-12-20",
-   "rank": 2
+   "h": "Holiday Pops 2026 at Symphony Hall, tonight at 7:30 PM",
+   "sum": "The Boston Symphony Orchestra lists the Holiday Pops performance on December 21 at 7:30 PM.",
+   "outlet": "Boston Symphony Orchestra",
+   "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-21-19",
+   "town": "Back Bay",
+   "date": "2026-12-21",
+   "rank": 2,
+   "box": true
+  },
+  {
+   "h": "Christmas Eve storm brings rain and wind to Boston",
+   "sum": "Boston.com forecasts the worst of a storm arriving Thursday, Dec. 24, with soaking rain and gusty wind.",
+   "outlet": "Boston.com",
+   "url": "https://www.boston.com/weather/local-news/2026/12/18/boston-ma-weather-christmas-eve-forecast-2026",
+   "town": "Statewide",
+   "date": "2026-12-18",
+   "rank": 3
+  },
+  {
+   "h": "Phil Wilson 90th Birthday Bash set for Jan. 29 at Scullers",
+   "sum": "The jazz celebration is scheduled at Scullers Jazz Club with special guests, according to WBUR's 2027 arts preview.",
+   "outlet": "WBUR",
+   "url": "https://www.wbur.org/news/2026/12/17/wbur-arts-critics-look-ahead-to-2027-newsletter",
+   "town": "Allston",
+   "date": "2026-12-17",
+   "rank": 6
   }
  ]
 }
