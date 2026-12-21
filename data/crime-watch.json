@@ -1,7 +1,63 @@
 {
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1220-traveler-st",
+   "date": "2026-12-20",
+   "kind": "Homicide",
+   "area": "South End",
+   "dept": "POLICE",
+   "headline": "Man, 42, fatally stabbed in South End parking lot under Interstate 93",
+   "body": [
+    "A 42-year-old man died after he was stabbed Sunday afternoon in a parking lot beneath Interstate 93 in the South End, according to the Suffolk County District Attorney's Office. Emergency crews were called to the lot at Traveler Street and North Frontage Road at about 3:25 p.m. on Dec. 20 and found him with stab wounds, MassLive reported.",
+    "He was taken to Boston Medical Center, where he was pronounced dead. The district attorney's office announced the death shortly before 9 p.m., according to MassLive. State police detectives assigned to the office are investigating. No arrest had been publicly announced as of Monday morning, and officials had not described a suspect or a motive. Investigators asked anyone with information to call 617-727-8817."
+   ],
+   "sources": [
+    [
+     "MassLive via Yahoo News, Dec. 21, 2026",
+     "https://www.yahoo.com/news/articles/man-dies-stabbing-boston-parking-113945398.html"
+    ],
+    [
+     "Boston 25 News, Dec. 20, 2026",
+     "https://www.boston25news.com/news/local/da-one-person-dead-after-stabbing-south-end/45YNNCITHFE63JY4VEYLLGQGH4/"
+    ],
+    [
+     "Universal Hub, Dec. 20, 2026",
+     "https://www.universalhub.com/crime/2026/man-fatally-stabbed-traveler-street-under-i-93"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
+  {
+   "id": "bos-1220-dudley-st-gun",
+   "date": "2026-12-20",
+   "kind": "Gun arrest",
+   "area": "Roxbury",
+   "dept": "POLICE",
+   "headline": "Dorchester resident charged after shots fired on Dudley Street in Roxbury",
+   "body": [
+    "Boston police have arrested a 33-year-old Dorchester resident in connection with gunfire on Dudley Street in Roxbury, the department said Dec. 20. Officers were sent to the area of 730 Dudley Street at about 4:26 a.m. on Dec. 13 after a ShotSpotter gunfire-detection alert and found several spent shell casings, police said. The department's account does not mention any injuries.",
+    "District B-2 detectives identified Alex Geddes, 33, as the sole occupant of a vehicle that was in the immediate area when the shots were reported, according to police. Officers stopped a vehicle at Warren and Walnut streets on Dec. 15 and made the arrest. Geddes is charged with carrying a firearm without a license, carrying a loaded firearm without a license, possession of ammunition without an FID card and discharging a firearm within 500 feet of a dwelling, and was expected to be arraigned in Roxbury District Court."
+   ],
+   "sources": [
+    [
+     "Boston Police Department, Dec. 20, 2026",
+     "https://police.boston.gov/2026/12/20/arrest-made-following-dudley-street-shotspotter-activation/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1219-roxbury-ghost-gun",
    "date": "2026-12-19",
@@ -344,6 +400,15 @@
  ],
  "statements": [
   {
+   "date": "2026-12-20",
+   "area": "Roxbury",
+   "headline": "Boston police announce arrest after Dudley Street gunfire",
+   "url": "https://police.boston.gov/2026/12/20/arrest-made-following-dudley-street-shotspotter-activation/",
+   "who": "Boston Police Department",
+   "source": "Boston Police Department",
+   "summary": "District B-2 detectives arrested a 33-year-old Dorchester resident on Dec. 15 after a Dec. 13 ShotSpotter alert near 730 Dudley Street."
+  },
+  {
    "date": "2026-12-18",
    "area": "Worcester",
    "headline": "Worcester police chief on murder indictment in 2014 case",
@@ -642,6 +707,46 @@
    "next": "Arraignment, Dorchester District Court",
    "sources": [
     "https://police.boston.gov/2026/12/19/acute-observations-by-roxbury-officers-leads-to-recovery-a-large-capacity-firearm/"
+   ]
+  },
+  {
+   "id": "bos-traveler-st-homicide",
+   "title": "Traveler Street fatal stabbing (Dec. 20)",
+   "area": "South End",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "bos-1220-traveler-st"
+   ],
+   "status": "open: no arrest announced as of Dec. 21",
+   "watch": [
+    "arrest",
+    "charges",
+    "Suffolk DA and State Police statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.yahoo.com/news/articles/man-dies-stabbing-boston-parking-113945398.html",
+    "https://www.boston25news.com/news/local/da-one-person-dead-after-stabbing-south-end/45YNNCITHFE63JY4VEYLLGQGH4/",
+    "https://www.universalhub.com/crime/2026/man-fatally-stabbed-traveler-street-under-i-93"
+   ]
+  },
+  {
+   "id": "bos-dudley-st-gunfire",
+   "title": "Dudley Street gunfire (Dec. 13)",
+   "area": "Roxbury",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "bos-1220-dudley-st-gun"
+   ],
+   "status": "open: charged; arraignment expected in Roxbury District Court",
+   "watch": [
+    "arraignment",
+    "bail",
+    "court dates"
+   ],
+   "next": "Arraignment, Roxbury District Court",
+   "sources": [
+    "https://police.boston.gov/2026/12/20/arrest-made-following-dudley-street-shotspotter-activation/"
    ]
   }
  ]
