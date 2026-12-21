@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21T07:40:00-05:00",
+ "asof": "2026-12-21T13:32:00-05:00",
  "items": [
   {
    "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
@@ -225,6 +225,16 @@
    "town": "Allston",
    "date": "2026-12-17",
    "rank": 6
+  },
+  {
+   "h": "First Night Boston 2027 lineup: organ, jazz and brass on Dec. 31",
+   "sum": "Performances at Copley Square, the Boston Public Library, Old South Church and other sites, all listed as no charge.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=first-night-boston-2027-lineup-dec-31",
+   "story": "first-night-boston-2027-lineup-dec-31",
+   "town": "Boston",
+   "date": "2026-12-21",
+   "rank": 5
   }
  ]
 }
