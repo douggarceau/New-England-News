@@ -1,7 +1,66 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1221-beauford-lane",
+   "date": "2026-12-21",
+   "kind": "Homicide",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Holbrook man charged with murder in October shooting death on Beauford Lane in Dorchester",
+   "body": [
+    "Boston police on Monday arrested Luis Perez-Pena, 33, of Holbrook, and charged him with murder in the Oct. 23 shooting death of a 53-year-old Boston man in Dorchester, Boston 25 News and Mass Daily News reported. Officers answering a call at about 10:26 p.m. that Friday found the man with a gunshot wound inside a vehicle near 12 Beauford Lane, and he was pronounced dead at the scene.",
+    "Perez-Pena was taken into custody at about 6 a.m. Dec. 21 near Rockwood Street by Boston police working with state and federal authorities, according to Mass Daily News, and he was expected to be arraigned in Roxbury District Court. Police have not said what led investigators to him or whether the two men knew each other. The Boston Police Homicide Unit is continuing the investigation and asks anyone with information to call 617-343-4470. Perez-Pena is presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston 25 News, Dec. 21, 2026",
+     "https://www.boston25news.com/news/local/man-arrested-connection-with-fatal-shooting-dorchester/IFLGG4XCMRGD7KVZKEFQB5IX4Q/"
+    ],
+    [
+     "Mass Daily News, Dec. 21, 2026",
+     "https://www.massdailynews.com/2026/12/21/luis-perez-pena-holbrook-murder-charge-dorchester-shooting"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
+  {
+   "id": "bos-1221-stoughton-st-arrest",
+   "date": "2026-12-21",
+   "kind": "Firearm arrest",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Fourth man arrested in Stoughton Street gunfire case; Blackstone man accused of firing the shots",
+   "body": [
+    "Boston police on Monday arrested Bryan Guy, 42, of Blackstone, in the Dec. 5 gunfire on Stoughton Street in Dorchester, the department said. District B-2 detectives, members of the FBI Metro Task Force and Blackstone police served an arrest warrant at about 6 a.m. Dec. 21, and officers recovered a firearm while carrying out a search warrant, according to the Boston Police Department.",
+    "Guy is expected to be arraigned in Dorchester District Court on charges of carrying a firearm without a license, carrying a loaded firearm without a license, possession of ammunition without a firearms identification card, discharging a firearm within 500 feet of a dwelling, malicious destruction of property over $1,200 and assault with a dangerous weapon, police said. The Dorchester Reporter said he is the first of the four men arrested in the case to face charges tied to the gunfire itself; three motorcyclists stopped near 233 Hancock Street on the night of Dec. 5 were charged with weapons offenses. Guy is presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston Police Department, Dec. 21, 2026",
+     "https://police.boston.gov/2026/12/21/additional-arrest-made-in-dorchester-shots-fired-investigation/"
+    ],
+    [
+     "Dorchester Reporter, Dec. 21, 2026",
+     "https://www.dotnews.com/2026/12/21/fourth-arrest-made-in-uphams-corner-gunfire-investigation/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   },
+   "follows": [
+    "bos-1208-stoughton-st-gun"
+   ]
+  },
   {
    "id": "bos-1220-traveler-st",
    "date": "2026-12-20",
@@ -400,6 +459,15 @@
  ],
  "statements": [
   {
+   "date": "2026-12-21",
+   "area": "Dorchester",
+   "headline": "Boston police announce additional arrest in Dorchester shots-fired investigation",
+   "url": "https://police.boston.gov/2026/12/21/additional-arrest-made-in-dorchester-shots-fired-investigation/",
+   "who": "Boston Police Department",
+   "source": "Boston Police Department",
+   "summary": "The department said detectives, the FBI Metro Task Force and Blackstone police arrested a 42-year-old Blackstone man on a warrant and recovered a firearm in the Dec. 5 Stoughton Street gunfire case."
+  },
+  {
    "date": "2026-12-20",
    "area": "Roxbury",
    "headline": "Boston police announce arrest after Dudley Street gunfire",
@@ -748,6 +816,50 @@
    "sources": [
     "https://police.boston.gov/2026/12/20/arrest-made-following-dudley-street-shotspotter-activation/"
    ]
+  },
+  {
+   "id": "bos-beauford-lane-homicide",
+   "title": "Beauford Lane fatal shooting in Dorchester (Oct. 23)",
+   "area": "Dorchester",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "bos-1221-beauford-lane"
+   ],
+   "status": "open: charged with murder Dec. 21; arraignment expected in Roxbury District Court",
+   "watch": [
+    "arraignment",
+    "bail",
+    "indictment",
+    "Boston police and Suffolk DA statements"
+   ],
+   "next": "Arraignment, Roxbury District Court",
+   "sources": [
+    "https://www.boston25news.com/news/local/man-arrested-connection-with-fatal-shooting-dorchester/IFLGG4XCMRGD7KVZKEFQB5IX4Q/",
+    "https://www.massdailynews.com/2026/12/21/luis-perez-pena-holbrook-murder-charge-dorchester-shooting"
+   ],
+   "match": "beauford"
+  },
+  {
+   "id": "bos-stoughton-st-gunfire",
+   "title": "Stoughton Street gunfire in Dorchester (Dec. 5)",
+   "area": "Dorchester",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "bos-1208-stoughton-st-gun",
+    "bos-1221-stoughton-st-arrest"
+   ],
+   "status": "open: four men arrested; alleged shooter arrested Dec. 21",
+   "watch": [
+    "arraignment",
+    "bail",
+    "court dates"
+   ],
+   "next": "Arraignment, Dorchester District Court",
+   "sources": [
+    "https://police.boston.gov/2026/12/21/additional-arrest-made-in-dorchester-shots-fired-investigation/",
+    "https://www.dotnews.com/2026/12/21/fourth-arrest-made-in-uphams-corner-gunfire-investigation/"
+   ],
+   "match": "stoughton"
   }
  ]
 }
