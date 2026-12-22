@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21T13:32:00-05:00",
+ "asof": "2026-12-22T07:35:00-05:00",
  "items": [
   {
    "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
@@ -8,7 +8,7 @@
    "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
    "story": "boston-pops-holiday-pops-2026-symphony-hall",
    "town": "Boston",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "rank": 2,
    "lead": true
   },
@@ -98,60 +98,6 @@
    "rank": 5
   },
   {
-   "h": "Thursday Night at the Gardner Museum Runs 5 to 9 PM on Dec. 17",
-   "sum": "The Isabella Stewart Gardner Museum's Thursday evening program includes art-making, with timed-entry reservations.",
-   "outlet": "Axios Boston",
-   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
-   "town": "Boston",
-   "date": "2026-12-14",
-   "rank": 6
-  },
-  {
-   "h": "SoWa Christmas Market Opens Friday With More Than 100 Makers",
-   "sum": "The market runs 4 to 10 PM at SoWa Power Station, with $10 admission and children 12 and under at no charge.",
-   "outlet": "Axios Boston",
-   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
-   "town": "Boston",
-   "date": "2026-12-14",
-   "rank": 7
-  },
-  {
-   "h": "Harvard Square Holiday Fair Enters Its Final Weekend",
-   "sum": "Handmade crafts and gifts run from noon to 7 PM Friday at the corner of JFK and Winthrop streets.",
-   "outlet": "Axios Boston",
-   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
-   "town": "Cambridge",
-   "date": "2026-12-14",
-   "rank": 8
-  },
-  {
-   "h": "Somerville Lantern Parade Steps Off Thursday Evening",
-   "sum": "Residents carry handmade lanterns from 6 to 7:30 PM, starting at the Community Path at Cedar Street.",
-   "outlet": "Axios Boston",
-   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
-   "town": "Somerville",
-   "date": "2026-12-14",
-   "rank": 9
-  },
-  {
-   "h": "Boston City Hall Opens Winter Exhibitions With a Reception Dec. 17",
-   "sum": "The 5 to 7 PM reception introduces new exhibitions by local artists, at no charge.",
-   "outlet": "Axios Boston",
-   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
-   "town": "Boston",
-   "date": "2026-12-14",
-   "rank": 10
-  },
-  {
-   "h": "Porter Square Books Hosts a Jolabokaflod Reading Party Dec. 17",
-   "sum": "The Boston Edition event runs 6 to 8 PM with an Icelandic-style book exchange and silent reading.",
-   "outlet": "Axios Boston",
-   "url": "https://axios.com/local/boston/2026/12/14/boston-events-guide-december-14-18-2026",
-   "town": "Seaport",
-   "date": "2026-12-14",
-   "rank": 11
-  },
-  {
    "h": "Physical Intelligence releases a new robot model as OpenAI's Skydive fuels robotics debate",
    "sum": "The company says the model takes plain-English instructions and recovers from errors.",
    "outlet": "Fortune",
@@ -199,12 +145,12 @@
    "rank": 7
   },
   {
-   "h": "Holiday Pops 2026 at Symphony Hall, tonight at 7:30 PM",
-   "sum": "The Boston Symphony Orchestra lists the Holiday Pops performance on December 21 at 7:30 PM.",
+   "h": "Holiday Pops 2026 at Symphony Hall, today at 3:00 PM",
+   "sum": "The Boston Pops holiday program continues at Symphony Hall through December 28.",
    "outlet": "Boston Symphony Orchestra",
-   "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-21-19",
-   "town": "Back Bay",
-   "date": "2026-12-21",
+   "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-22-15:00",
+   "town": "Boston",
+   "date": "2026-12-22",
    "rank": 2,
    "box": true
   },
