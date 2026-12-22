@@ -1,12 +1,12 @@
 {
   "hub": "boston",
   "category_id": 1,
-  "as_of": "2026-12-20",
-  "description": "Public professional research roster. On 2026-12-19 all 13 official website URLs were attempted: 7 returned authoritative public pages, 6 remained retrieval-pending. One official-site Instagram link was identified but the platform page was access-blocked. No handles, affiliations, or activity were inferred.",
+  "as_of": "2026-12-22",
+  "description": "Public professional research roster. On 2026-12-22 all 15 previously listed official public websites were rechecked and reachable. One new Boston professional was added from a primary portfolio. One official-site social link remained platform-blocked; no handle or activity was inferred.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 13,
-    "total": 15
+    "new_evidence_reviewed": 16,
+    "total": 16
   },
   "records": [
     {
@@ -33,7 +33,7 @@
       "verified_specialties": [
         "concert and emerging local artist photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -63,7 +63,7 @@
       "verified_specialties": [
         "live events, film and street photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -91,7 +91,7 @@
       "verified_specialties": [
         "concert photography and music journalism"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -119,7 +119,7 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -147,7 +147,7 @@
       "verified_specialties": [
         "musicians, concerts and events"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -175,7 +175,7 @@
       "verified_specialties": [
         "concert photography and portraits"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -203,7 +203,7 @@
       "verified_specialties": [
         "concerts and cultural events"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -231,7 +231,7 @@
       "verified_specialties": [
         "local music and dance events"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -259,7 +259,7 @@
       "verified_specialties": [
         "live music and photojournalism"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -287,7 +287,7 @@
       "verified_specialties": [
         "music, festivals and portraits"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -315,7 +315,7 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -342,7 +342,7 @@
         "https://lisaczech.com/about/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
@@ -370,7 +370,7 @@
         "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
@@ -399,8 +399,8 @@
       "verified_specialties": [
         "live band, music and concert photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
-      "last_check_state": "verified_primary_official_website",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
+      "last_check_state": "official_public_website_reachable",
       "last_news_date": null
     },
     {
@@ -427,7 +427,35 @@
       "verified_specialties": [
         "live music, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
+      "last_check_state": "official_public_website_reachable",
+      "last_news_date": null
+    },
+    {
+      "public_professional_name": "Andrew MacRobert",
+      "actual_city_state": "Boston, MA",
+      "official_urls": [
+        "https://andrewmacrobert.com/"
+      ],
+      "source_evidence_urls": [
+        "https://andrewmacrobert.com/"
+      ],
+      "public_social_urls": [],
+      "status": "verified_official_public_website",
+      "specialties": [
+        "concert and nightlife photography"
+      ],
+      "hub": "boston",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-22",
+      "canonical_id": "boston-photographer-andrew-macrobert",
+      "verified_specialties": [
+        "concert and nightlife photography"
+      ],
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_check_state": "verified_primary_official_website",
       "last_news_date": null
     }
