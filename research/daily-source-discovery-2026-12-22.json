@@ -1,0 +1,60 @@
+{
+  "run_date": "2026-12-22",
+  "run_time_et": "08:46",
+  "hub": "boston",
+  "radius_miles": 50,
+  "canonical_rules": {
+    "version": "2026-12-16.7",
+    "categories_loaded": 68,
+    "starting_search_phrases_loaded": 572,
+    "canonical_and_local_blob_match": true
+  },
+  "rotation": {
+    "targeted_public_search_combinations": 17,
+    "focus_category_ids": [
+      1,
+      9,
+      16,
+      18,
+      23,
+      39,
+      67
+    ],
+    "focus_localities": [
+      "Boston",
+      "Cambridge",
+      "Woburn",
+      "North End"
+    ],
+    "source_types": [
+      "official professional portfolios",
+      "official organizer calendars",
+      "municipal calendars",
+      "official venue and museum pages",
+      "reliable discovery calendars"
+    ]
+  },
+  "photographer_roster": {
+    "previous_members_checked": 15,
+    "official_urls_reachable": 15,
+    "official_urls_blocked": 0,
+    "official_social_pages_blocked": 1,
+    "new_verified_members": 1,
+    "total_members_after_run": 16
+  },
+  "publishing": {
+    "events_added": 2,
+    "events_updated": 0,
+    "events_cancelled": 0,
+    "calendar_total_after_run": 306,
+    "fresh_articles_added": 0,
+    "ticket_watch_entries_added": 0,
+    "category_links_added": 1,
+    "deduplicated_removed": 0
+  },
+  "notes": [
+    "No Apify or paid scraping used.",
+    "No public story was manufactured; today’s verified discoveries qualified as calendar/source-index updates.",
+    "Existing template, masthead, navigation, shared assets and valid local coverage were preserved."
+  ]
+}
