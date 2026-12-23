@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "dept": "BPD",
  "stories": [
   {
@@ -437,6 +437,54 @@
      "https://police.boston.gov/2026/11/04/investigation-update-16-year-old-arrested-for-two-counts-of-murder-in-relation-to-2025-homicide-in-dorchester/"
     ]
    ]
+  },
+  {
+   "id": "bos-1220-chelmsford-stabbing",
+   "date": "2026-12-20",
+   "kind": "Assault",
+   "area": "Chelmsford",
+   "dept": "POLICE",
+   "headline": "Man charged with armed assault to murder after woman is stabbed in her car in Chelmsford",
+   "body": [
+    "A Lowell District Court judge on Monday, Dec. 21, ordered Michael Williams, 40, held pending a Jan. 8 dangerousness hearing on charges of armed assault to murder, assault and battery with a dangerous weapon, and assault and battery on a household or family member, Boston.com reported, citing the Middlesex District Attorney's Office. The judge also ordered a mental health evaluation. Williams is accused of striking and stabbing his girlfriend several times inside her vehicle on Sunday morning, Dec. 20.",
+    "Police were called shortly after 7 a.m. Sunday when a resident of Byam Road reported seeing a person lying on a front lawn, according to authorities. “Upon arrival police located the victim with obvious injuries,” officials said. Authorities said the woman had managed to get out of the vehicle and that the man drove away in it. Police found him in the same vehicle in Lowell at about 11:30 a.m. and arrested him. The woman was in critical condition as of Monday. Williams is presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston.com, Dec. 22, 2026",
+     "https://www.boston.com/news/crime/2026/12/22/man-allegedly-stabs-girlfriend-multiple-times-in-chelmsford/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
+  {
+   "id": "bos-1220-everett-shooting-charges",
+   "date": "2026-12-20",
+   "kind": "Shooting",
+   "area": "Everett",
+   "dept": "POLICE",
+   "headline": "Two 18-year-olds charged with armed assault with intent to murder in Broadway shooting in Everett",
+   "body": [
+    "Two 18-year-olds, Sophiane Elbabor and James Zageralla, have been charged with armed assault with intent to murder and several firearms offenses in the Dec. 11 shooting of a 20-year-old man who was sitting in his car near 711 Broadway in Everett, Boston.com reported, citing the Middlesex District Attorney's Office and Everett police. Both men pleaded not guilty in Malden District Court and were held without bail pending a dangerousness hearing scheduled for Dec. 23, according to the report.",
+    "According to prosecutors, the encounter at about 8:15 p.m. began as a verbal argument and escalated after a group that included the man crossed the street toward the defendants' group, when the shooting started. The two were arrested after police executed search warrants at addresses on Hutchinson Street and Thornton Street in Revere. The other charges include possession of a loaded firearm, discharging a firearm within 500 feet of a building, assault and battery by discharging a firearm and assault by means of a dangerous weapon. Both are presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston.com, Dec. 20, 2026",
+     "https://boston.com/news/crime/2026/12/20/2-18-year-olds-charged-in-everett-shooting"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
   }
  ],
  "headlines": [
@@ -526,6 +574,15 @@
    "url": "https://police.boston.gov/2026/12/01/investigation-update-suspect-arrested-in-selden-street-homicide/",
    "who": "Boston Police Department",
    "source": "BPD News"
+  },
+  {
+   "date": "2026-12-21",
+   "area": "South End",
+   "headline": "Suffolk DA on the Traveler Street fatal stabbing",
+   "url": "https://whdh.com/news/da-identifies-security-guard-killed-in-south-end-stabbing/",
+   "who": "Suffolk County District Attorney Kevin Hayden",
+   "source": "7News WHDH",
+   "quote": "As with all homicide investigations, information from the public is vital"
   }
  ],
  "radio": [
@@ -785,7 +842,7 @@
    "storyIds": [
     "bos-1220-traveler-st"
    ],
-   "status": "open: no arrest announced as of Dec. 21",
+   "status": "open: no arrest as of Dec. 21; the district attorney said the man worked as a security guard at the lot",
    "watch": [
     "arrest",
     "charges",
@@ -795,7 +852,8 @@
    "sources": [
     "https://www.yahoo.com/news/articles/man-dies-stabbing-boston-parking-113945398.html",
     "https://www.boston25news.com/news/local/da-one-person-dead-after-stabbing-south-end/45YNNCITHFE63JY4VEYLLGQGH4/",
-    "https://www.universalhub.com/crime/2026/man-fatally-stabbed-traveler-street-under-i-93"
+    "https://www.universalhub.com/crime/2026/man-fatally-stabbed-traveler-street-under-i-93",
+    "https://whdh.com/news/da-identifies-security-guard-killed-in-south-end-stabbing/"
    ]
   },
   {
@@ -860,6 +918,46 @@
     "https://www.dotnews.com/2026/12/21/fourth-arrest-made-in-uphams-corner-gunfire-investigation/"
    ],
    "match": "stoughton"
+  },
+  {
+   "id": "bos-chelmsford-stabbing",
+   "title": "Stabbing of a woman in her car in Chelmsford (Dec. 20)",
+   "area": "Chelmsford",
+   "opened": "2026-12-23",
+   "storyIds": [
+    "bos-1220-chelmsford-stabbing"
+   ],
+   "status": "open: charged with armed assault to murder; held pending dangerousness hearing",
+   "watch": [
+    "dangerousness hearing",
+    "indictment",
+    "Middlesex DA statements"
+   ],
+   "next": "2027-01-08 dangerousness hearing, Lowell District Court",
+   "sources": [
+    "https://www.boston.com/news/crime/2026/12/22/man-allegedly-stabs-girlfriend-multiple-times-in-chelmsford/"
+   ],
+   "match": "chelmsford"
+  },
+  {
+   "id": "bos-everett-broadway-shooting",
+   "title": "Broadway shooting in Everett (Dec. 11)",
+   "area": "Everett",
+   "opened": "2026-12-23",
+   "storyIds": [
+    "bos-1220-everett-shooting-charges"
+   ],
+   "status": "open: two charged; pleaded not guilty; held without bail pending dangerousness hearing",
+   "watch": [
+    "dangerousness hearing ruling",
+    "indictment",
+    "Middlesex DA statements"
+   ],
+   "next": "2026-12-23 dangerousness hearing, Malden District Court",
+   "sources": [
+    "https://boston.com/news/crime/2026/12/20/2-18-year-olds-charged-in-everett-shooting"
+   ],
+   "match": "elbabor|zageralla"
   }
  ]
 }
