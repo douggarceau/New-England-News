@@ -1,0 +1,109 @@
+{
+  "run_date": "2026-12-23",
+  "run_time_et": "08:55",
+  "hub": "boston",
+  "radius_miles": 50,
+  "canonical_rules": {
+    "version": "2026-12-16.7",
+    "categories_loaded": 68,
+    "starting_search_phrases_loaded": 572,
+    "canonical_and_local_blob_match": true,
+    "canonical_blob_sha": "144b88f978e3ddf746fc9c7099e7ea6336e1fa7d"
+  },
+  "rotation": {
+    "targeted_public_search_combinations": 8,
+    "focus_category_ids": [
+      1,
+      12,
+      17,
+      50,
+      57
+    ],
+    "focus_localities": [
+      "Boston",
+      "Cambridge",
+      "Jamaica Plain",
+      "Hingham"
+    ],
+    "source_types": [
+      "official professional portfolios",
+      "official business and studio pages",
+      "official residency pages",
+      "official venue and primary ticket pages"
+    ],
+    "note": "All 68 categories and 572 seed phrases were loaded; this run rotated into five undercovered category IDs rather than re-querying every phrase."
+  },
+  "photographer_roster": {
+    "previous_members_checked": 16,
+    "official_primary_urls_attempted": 16,
+    "official_primary_urls_reachable": 16,
+    "official_primary_urls_blocked": 0,
+    "official_social_pages_attempted": 1,
+    "official_social_pages_blocked": 1,
+    "new_verified_members": 1,
+    "total_members_after_run": 17
+  },
+  "publishing": {
+    "fresh_articles_added": 0,
+    "events_added": 0,
+    "events_updated": 0,
+    "events_cancelled": 0,
+    "calendar_total_after_run": 304,
+    "ticket_watch_entries_added": 0,
+    "category_links_added": 2,
+    "deduplicated_removed": 0
+  },
+  "verified_new_sources": [
+    {
+      "name": "Molly Foster",
+      "entity_type": "individual photographer",
+      "category_ids": [
+        1
+      ],
+      "public_url": "https://www.galleryspacemedia.com/about",
+      "actual_city_state": "Boston, MA"
+    },
+    {
+      "name": "Mad Oak Studios",
+      "entity_type": "recording studio",
+      "category_ids": [
+        12
+      ],
+      "public_url": "https://www.madoakstudios.com/",
+      "actual_city_state": "Boston, MA"
+    },
+    {
+      "name": "Diversity Consignment",
+      "entity_type": "vintage clothing and styling business",
+      "category_ids": [
+        17
+      ],
+      "public_url": "https://diversityconsignment.com/",
+      "actual_city_state": "Boston, MA"
+    }
+  ],
+  "ticket_watch": {
+    "official_pages_checked": [
+      "https://www.tdgarden.com/events/detail/feid-2027",
+      "https://www.tdgarden.com/events/detail/hans-zimmer",
+      "https://www.tdgarden.com/events/detail/ella-langley",
+      "https://www.fenwaypark.com/"
+    ],
+    "new_entries": 0,
+    "reason": "No newly announced qualifying primary-source item was found that was both absent and genuinely new; older on-sale pages were not republished as fresh news."
+  },
+  "template_audit": {
+    "network_type_css_blob": "d1b69feea1406d754b9f5b6630146e1ba85091e8",
+    "fpns_js_blob": "255584c91d1fb522fda1f0e19efd4489d5e15e29",
+    "matches_nyc_reference": true,
+    "destructive_replacement": false
+  },
+  "blockers": [
+    "The one stored Instagram page was inaccessible to the public research tool; no activity was inferred."
+  ],
+  "notes": [
+    "No Apify or paid scraping used.",
+    "Boston calendar and headline data had already been refreshed at 07:50 ET; no duplicate story or event was created.",
+    "Existing template, masthead, navigation, shared assets and valid local coverage were preserved."
+  ]
+}
