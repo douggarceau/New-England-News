@@ -105,5 +105,20 @@
     "No Apify or paid scraping used.",
     "Boston calendar and headline data had already been refreshed at 07:50 ET; no duplicate story or event was created.",
     "Existing template, masthead, navigation, shared assets and valid local coverage were preserved."
+  ],
+  "deployment": {
+    "github_write_verified": true,
+    "public_homepage_checked": true,
+    "public_what_i_cover_checked": true,
+    "desktop_render_width_px": 1363,
+    "category_count_rendered": 68,
+    "navigation_search_calendar_directory_links_present": true,
+    "new_source_links_live": true,
+    "fresh_headline_live": false,
+    "mobile_render": "not independently emulated in the available browser; responsive source and shared asset parity preserved"
+  },
+  "discrepancies": [
+    "The stored Instagram page remained blocked; all official primary portfolios were reachable.",
+    "No new Boston article/event qualified after the 07:50 ET refresh; duplicate publication was intentionally avoided."
   ]
 }
