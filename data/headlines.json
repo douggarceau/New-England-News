@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T07:50:00-05:00",
+ "asof": "2026-12-23T13:40:00-05:00",
  "items": [
   {
    "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
@@ -162,6 +162,26 @@
    "story": "first-night-boston-2027-lineup-dec-31",
    "town": "Boston",
    "date": "2026-12-21",
+   "rank": 5
+  },
+  {
+   "h": "Renoir and Love Opens at the MFA on February 28, 2027",
+   "sum": "Forty paintings by Pierre-Auguste Renoir go on view in the Ann and Graham Gund Gallery at the Museum of Fine Arts, Boston, through June 13, 2027.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=renoir-and-love-mfa-2027",
+   "story": "renoir-and-love-mfa-2027",
+   "town": "Boston",
+   "date": "2026-12-23",
+   "rank": 5
+  },
+  {
+   "h": "Boston Ballet's Winter Experience 2027 Runs February 18 to 28",
+   "sum": "A triple bill of works by Crystal Pite, Jorma Elo and William Forsythe is scheduled from February 18 through 28, 2027, with performances at 7:30 p.m. and 1:30 p.m.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-ballet-winter-experience-2027",
+   "story": "boston-ballet-winter-experience-2027",
+   "town": "Boston",
+   "date": "2026-12-23",
    "rank": 5
   }
  ]
