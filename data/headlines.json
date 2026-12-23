@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22T07:35:00-05:00",
+ "asof": "2026-12-23T07:50:00-05:00",
  "items": [
   {
    "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
@@ -95,7 +95,8 @@
    "story": "muppet-christmas-carol-boston-pops-symphony-hall-2026",
    "town": "Back Bay",
    "date": "2026-12-15",
-   "rank": 5
+   "rank": 2,
+   "box": true
   },
   {
    "h": "Physical Intelligence releases a new robot model as OpenAI's Skydive fuels robotics debate",
@@ -143,25 +144,6 @@
    "town": "Boston",
    "date": "2026-12-20",
    "rank": 7
-  },
-  {
-   "h": "Holiday Pops 2026 at Symphony Hall, today at 3:00 PM",
-   "sum": "The Boston Pops holiday program continues at Symphony Hall through December 28.",
-   "outlet": "Boston Symphony Orchestra",
-   "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-22-15:00",
-   "town": "Boston",
-   "date": "2026-12-22",
-   "rank": 2,
-   "box": true
-  },
-  {
-   "h": "Christmas Eve storm brings rain and wind to Boston",
-   "sum": "Boston.com forecasts the worst of a storm arriving Thursday, Dec. 24, with soaking rain and gusty wind.",
-   "outlet": "Boston.com",
-   "url": "https://www.boston.com/weather/local-news/2026/12/18/boston-ma-weather-christmas-eve-forecast-2026",
-   "town": "Statewide",
-   "date": "2026-12-18",
-   "rank": 3
   },
   {
    "h": "Phil Wilson 90th Birthday Bash set for Jan. 29 at Scullers",
