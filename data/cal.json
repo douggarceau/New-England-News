@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24T07:40:00-05:00",
+ "asof": "2026-12-24T08:42:07-05:00",
  "events": [
   {
    "date": "2026-12-24",
@@ -4518,6 +4518,26 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-08-26",
+   "time": "",
+   "artists": "2027 James and Audrey Foster Prize Exhibition opens",
+   "venue": "Institute of Contemporary Art/Boston",
+   "hood": "Seaport",
+   "genre": "exhibition",
+   "price": "See museum admission",
+   "ages": "",
+   "url": "https://www.icaboston.org/articles/ica-boston-announces-recipients-of-the-2027-james-and-audrey-foster-prize/",
+   "src": "ICA/Boston",
+   "hours": "On view August 26, 2027–January 23, 2028",
+   "address": "25 Harbor Shore Drive, Boston, MA 02210",
+   "blurb": "Works by Nelly Kate, Siyā Paz, Skooby Laposky and Vivian Tran.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-24",
+   "source_url": "https://www.icaboston.org/articles/ica-boston-announces-recipients-of-the-2027-james-and-audrey-foster-prize/",
+   "timezone": "America/New_York",
+   "end": "2028-01-23"
   },
   {
    "date": "2027-09-17",
