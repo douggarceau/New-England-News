@@ -1,7 +1,38 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1223-traveler-st-arrest",
+   "date": "2026-12-23",
+   "kind": "Homicide",
+   "area": "South End",
+   "dept": "POLICE",
+   "headline": "Boston man charged with murder in fatal stabbing of security guard in South End parking lot",
+   "body": [
+    "A 45-year-old Boston man has been charged with murder in the Dec. 20 stabbing death of a 42-year-old Boston man who worked as a security guard at a parking lot beneath Interstate 93 in the South End, the Suffolk County District Attorney's Office announced Wednesday, Dec. 23, WCVB and 7News reported. Ricardo Mercado Falero is accused of fatally stabbing the man in the lot at Traveler Street and North Frontage Road shortly before or after 3 p.m. that Sunday; the two reports differ slightly on the time.",
+    "Massachusetts State Police detectives assigned to the district attorney's office made the arrest, according to WCVB. Mercado Falero was expected to be arraigned Thursday, Dec. 24, in the Central Division of Boston Municipal Court, 7News reported. Neither report said when or where he was taken into custody, and officials did not describe a motive. The case remains under investigation by District Attorney Kevin Hayden's office. Mercado Falero is presumed innocent."
+   ],
+   "sources": [
+    [
+     "WCVB, Dec. 23, 2026",
+     "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest/74784847"
+    ],
+    [
+     "7News WHDH, Dec. 23, 2026",
+     "https://whdh.com/news/man-arrested-in-connection-with-deadly-security-guard-stabbing-in-bostons-south-end/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   },
+   "follows": [
+    "bos-1220-traveler-st"
+   ]
+  },
   {
    "id": "bos-1221-beauford-lane",
    "date": "2026-12-21",
@@ -840,20 +871,24 @@
    "area": "South End",
    "opened": "2026-12-21",
    "storyIds": [
-    "bos-1220-traveler-st"
+    "bos-1220-traveler-st",
+    "bos-1223-traveler-st-arrest"
    ],
-   "status": "open: no arrest as of Dec. 21; the district attorney said the man worked as a security guard at the lot",
+   "status": "open: Boston man, 45, charged with murder Dec. 23",
    "watch": [
-    "arrest",
-    "charges",
-    "Suffolk DA and State Police statements"
+    "arraignment",
+    "bail",
+    "indictment",
+    "Suffolk DA statements"
    ],
-   "next": "",
+   "next": "2026-12-24 arraignment, Boston Municipal Court, Central Division",
    "sources": [
     "https://www.yahoo.com/news/articles/man-dies-stabbing-boston-parking-113945398.html",
     "https://www.boston25news.com/news/local/da-one-person-dead-after-stabbing-south-end/45YNNCITHFE63JY4VEYLLGQGH4/",
     "https://www.universalhub.com/crime/2026/man-fatally-stabbed-traveler-street-under-i-93",
-    "https://whdh.com/news/da-identifies-security-guard-killed-in-south-end-stabbing/"
+    "https://whdh.com/news/da-identifies-security-guard-killed-in-south-end-stabbing/",
+    "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest/74784847",
+    "https://whdh.com/news/man-arrested-in-connection-with-deadly-security-guard-stabbing-in-bostons-south-end/"
    ]
   },
   {
