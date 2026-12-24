@@ -1,0 +1,1201 @@
+{
+  "run_date": "2026-12-24",
+  "hub": "boston",
+  "radius_miles": 50,
+  "canonical_rules": {
+    "version": "2026-12-16.7",
+    "blob_sha": "144b88f978e3ddf746fc9c7099e7ea6336e1fa7d",
+    "local_copy_matches": true,
+    "shared_discovery_and_template_sections_match": true,
+    "categories_loaded": 68,
+    "keyword_bank_size": 572
+  },
+  "category_rotation": {
+    "categories_queried": 68,
+    "canonical_phrases_executed": 68,
+    "queries": [
+      {
+        "id": 1,
+        "kw": "performance photographer",
+        "loc": "Newton"
+      },
+      {
+        "id": 2,
+        "kw": "pinup model",
+        "loc": "Lowell"
+      },
+      {
+        "id": 3,
+        "kw": "independent musician",
+        "loc": "Lynn"
+      },
+      {
+        "id": 4,
+        "kw": "independent filmmaker",
+        "loc": "Pawtucket"
+      },
+      {
+        "id": 5,
+        "kw": "local interview podcast",
+        "loc": "Malden"
+      },
+      {
+        "id": 6,
+        "kw": "independent music magazine",
+        "loc": "Dedham"
+      },
+      {
+        "id": 7,
+        "kw": "radio interview host",
+        "loc": "Salem MA"
+      },
+      {
+        "id": 8,
+        "kw": "concert venue proprietor",
+        "loc": "Taunton"
+      },
+      {
+        "id": 9,
+        "kw": "concert promoter",
+        "loc": "Somerville"
+      },
+      {
+        "id": 10,
+        "kw": "record sleeve artist",
+        "loc": "Revere"
+      },
+      {
+        "id": 11,
+        "kw": "album producer",
+        "loc": "Natick"
+      },
+      {
+        "id": 12,
+        "kw": "mixing engineer",
+        "loc": "Peabody"
+      },
+      {
+        "id": 13,
+        "kw": "punk label",
+        "loc": "Providence"
+      },
+      {
+        "id": 14,
+        "kw": "talent management",
+        "loc": "Medford"
+      },
+      {
+        "id": 15,
+        "kw": "production technician",
+        "loc": "Watertown"
+      },
+      {
+        "id": 16,
+        "kw": "independent music retailer",
+        "loc": "Haverhill"
+      },
+      {
+        "id": 17,
+        "kw": "vintage fashion designer",
+        "loc": "Brockton"
+      },
+      {
+        "id": 18,
+        "kw": "cabaret performer",
+        "loc": "Cambridge"
+      },
+      {
+        "id": 19,
+        "kw": "music history archive",
+        "loc": "Chelsea"
+      },
+      {
+        "id": 20,
+        "kw": "band fan community",
+        "loc": "Framingham"
+      },
+      {
+        "id": 21,
+        "kw": "car show organizer",
+        "loc": "Gloucester"
+      },
+      {
+        "id": 22,
+        "kw": "motorcycle paint artist",
+        "loc": "Nashua"
+      },
+      {
+        "id": 23,
+        "kw": "flash tattoo event",
+        "loc": "Quincy"
+      },
+      {
+        "id": 24,
+        "kw": "vintage beauty specialist",
+        "loc": "Waltham"
+      },
+      {
+        "id": 25,
+        "kw": "burlesque costume designer",
+        "loc": "Lawrence"
+      },
+      {
+        "id": 26,
+        "kw": "rockabilly dance teacher",
+        "loc": "Plymouth"
+      },
+      {
+        "id": 27,
+        "kw": "cabaret host",
+        "loc": "Boston"
+      },
+      {
+        "id": 28,
+        "kw": "cocktail event bartender",
+        "loc": "Everett"
+      },
+      {
+        "id": 29,
+        "kw": "band poster printer",
+        "loc": "Norwood"
+      },
+      {
+        "id": 30,
+        "kw": "show flyer distributor",
+        "loc": "Beverly"
+      },
+      {
+        "id": 31,
+        "kw": "acoustic house concert",
+        "loc": "Worcester"
+      },
+      {
+        "id": 32,
+        "kw": "teen music showcase",
+        "loc": "Brookline"
+      },
+      {
+        "id": 33,
+        "kw": "independent zine publisher",
+        "loc": "Newton"
+      },
+      {
+        "id": 34,
+        "kw": "show flyer designer",
+        "loc": "Lowell"
+      },
+      {
+        "id": 35,
+        "kw": "bootleg archive authorized",
+        "loc": "Lynn"
+      },
+      {
+        "id": 36,
+        "kw": "bass repair technician",
+        "loc": "Pawtucket"
+      },
+      {
+        "id": 37,
+        "kw": "band lockout studio",
+        "loc": "Malden"
+      },
+      {
+        "id": 38,
+        "kw": "roller skate club",
+        "loc": "Dedham"
+      },
+      {
+        "id": 39,
+        "kw": "circus festival",
+        "loc": "Salem MA"
+      },
+      {
+        "id": 40,
+        "kw": "local artist promotion service",
+        "loc": "Taunton"
+      },
+      {
+        "id": 41,
+        "kw": "touring band hospitality network",
+        "loc": "Somerville"
+      },
+      {
+        "id": 42,
+        "kw": "house concert network",
+        "loc": "Revere"
+      },
+      {
+        "id": 43,
+        "kw": "residency venue accommodation",
+        "loc": "Natick"
+      },
+      {
+        "id": 44,
+        "kw": "artist friendly rental listing",
+        "loc": "Peabody"
+      },
+      {
+        "id": 45,
+        "kw": "music tour hostel",
+        "loc": "Providence"
+      },
+      {
+        "id": 46,
+        "kw": "affordable artist loft",
+        "loc": "Medford"
+      },
+      {
+        "id": 47,
+        "kw": "artist shared work live program",
+        "loc": "Watertown"
+      },
+      {
+        "id": 48,
+        "kw": "income qualified artist apartment",
+        "loc": "Haverhill"
+      },
+      {
+        "id": 49,
+        "kw": "musician touring sublet public listing",
+        "loc": "Brockton"
+      },
+      {
+        "id": 50,
+        "kw": "live in artist residency",
+        "loc": "Cambridge"
+      },
+      {
+        "id": 51,
+        "kw": "crew van rental",
+        "loc": "Chelsea"
+      },
+      {
+        "id": 52,
+        "kw": "band equipment rideshare",
+        "loc": "Framingham"
+      },
+      {
+        "id": 53,
+        "kw": "tour bus driver service",
+        "loc": "Gloucester"
+      },
+      {
+        "id": 54,
+        "kw": "tour logistics equipment",
+        "loc": "Nashua"
+      },
+      {
+        "id": 55,
+        "kw": "overnight parking facility",
+        "loc": "Quincy"
+      },
+      {
+        "id": 56,
+        "kw": "touring route travel advisory",
+        "loc": "Waltham"
+      },
+      {
+        "id": 57,
+        "kw": "backline rental",
+        "loc": "Lawrence"
+      },
+      {
+        "id": 58,
+        "kw": "DIY show exchange",
+        "loc": "Plymouth"
+      },
+      {
+        "id": 59,
+        "kw": "load-in coordinator",
+        "loc": "Boston"
+      },
+      {
+        "id": 60,
+        "kw": "music business workshop",
+        "loc": "Everett"
+      },
+      {
+        "id": 61,
+        "kw": "independent musician production mentor",
+        "loc": "Norwood"
+      },
+      {
+        "id": 62,
+        "kw": "band recording credits",
+        "loc": "Beverly"
+      },
+      {
+        "id": 63,
+        "kw": "band member mix engineer",
+        "loc": "Worcester"
+      },
+      {
+        "id": 64,
+        "kw": "independent recording group",
+        "loc": "Brookline"
+      },
+      {
+        "id": 65,
+        "kw": "four track recording",
+        "loc": "Newton"
+      },
+      {
+        "id": 66,
+        "kw": "mobile phone photographer",
+        "loc": "Lowell"
+      },
+      {
+        "id": 67,
+        "kw": "dive bar live bands",
+        "loc": "Lynn"
+      },
+      {
+        "id": 68,
+        "kw": "weekly gig musician",
+        "loc": "Pawtucket"
+      }
+    ],
+    "note": "First pass ran one canonical phrase per category and locality, with additional venue, current-event, roster and future ticket searches. The other canonical phrases remain in rotation."
+  },
+  "roster": {
+    "new_individuals": 1,
+    "photographer_records_after_run": 18,
+    "existing_primary_and_secondary_website_endpoints_checked": 17,
+    "website_endpoints_retrieved": 17,
+    "stored_social_endpoints_checked": 1,
+    "unresolved": [
+      {
+        "u": "https://www.instagram.com/camcavagnaro/",
+        "name": "Cam Cavagnaro",
+        "type": "photo",
+        "state": "unresolved"
+      }
+    ],
+    "note": "A retrieved portfolio does not establish new activity. Unlisted social accounts and separate calendars were not comprehensively located or checked."
+  },
+  "venue_roster": {
+    "candidates_read": 100,
+    "candidate_specific_searches": 100,
+    "stored_urls_unique": 22,
+    "stored_urls_with_page_retrieved": 17,
+    "stored_candidate_sources": [
+      {
+        "venue": "Symphony Hall",
+        "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-16-15:00",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "unresolved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Club Passim",
+        "url": "https://www.passim.org/live-music/events/wintery-songs-in-eleventy-part-harmony/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Emerson Cutler Majestic Theatre",
+        "url": "https://commshakes.org/carol26",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "unresolved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "City Winery Boston",
+        "url": "https://tickets.citywinery.com/event/a-puresoul-christmas-mld5ur",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "City Winery Haymarket Lounge",
+        "url": "https://tickets.citywinery.com/event/shakedown-citi-ugk7kx",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Jordan Hall",
+        "url": "https://handelandhaydn.org/concerts/26-27/baroque-christmas/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Big Night Live",
+        "url": "https://www.ticketmaster.com/patrice-roberts-i-am-woman-boston-massachusetts-12-17-2026/event/0100643491B6674D",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "unresolved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Wilbur Theatre",
+        "url": "https://www.ticketmaster.com/christmas-with-the-celts-boston-massachusetts-12-17-2026/event/01006535A783C273",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "SoWa Power Station",
+        "url": "https://www.sowaboston.com/sowa-christmas-market/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sanders Theatre, Harvard University",
+        "url": "https://revels.org/event/midwinter/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Paradise Rock Club",
+        "url": "https://www.ticketmaster.com/street-dogs-wreck-the-halls-boston-massachusetts-12-18-2026/event/01006530E5334BEB",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Berklee Performance Center",
+        "url": "https://www.berklee.edu/BPC/events/pink-martini-all-stars-a-season-of-stars",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Brighton Music Hall",
+        "url": "https://www.ticketmaster.com/manic-focus-18-boston-massachusetts-12-18-2026/event/01006545D7F64D76",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Warehouse XI",
+        "url": "https://www.axs.com/events/1666903",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Rockwell",
+        "url": "https://therockwell.org/calendar/gladdy8rs-12-18/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Scullers Jazz Club",
+        "url": "https://www.ticketweb.com/search?q=soulful+motown",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "unresolved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "House of Blues Boston",
+        "url": "https://www.ticketmaster.com/pigeons-playing-ping-pong-nye-2026-boston-massachusetts-12-31-2026/event/010064EFE3B83EE5",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Plough and Stars",
+        "url": "https://app.songkick.com/concerts/43274107-samantha-farrell-at-plough-and-stars",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "unresolved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Royale",
+        "url": "https://www.axs.com/events/1676076/portugal-the-man-in-the-mountain-in-the-cloud-tickets?skin=boweryboston",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Roadrunner",
+        "url": "https://www.axs.com/events/1612796/something-in-the-way-fest-2027-tickets",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Jazz Urbane Cafe",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Middle East",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Burren",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "McCarthy's",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "New England Conservatory",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "O'Brien's Pub",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Mad Monkfish",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Wally's Cafe",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Club Café",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sally O'Brien's",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Satellite",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lizard Lounge",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Silhouette Lounge",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Square Root",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Black Rose",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Druid",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Lilypad",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Mr. Dooley's",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Cantab Lounge",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Green Dragon Tavern",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Toad",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "ZuZu",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Bebop",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Kestra",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Redbones",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Row Hotel",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Tryst",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Rosa y Marigold",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Deep Cuts",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lou's",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Off the Rails Boston",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sonia",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Aeronaut Brewing",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lower Mills Tavern",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lithuanian Club",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Jungle",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Sinclair",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Beehive",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Phoenix Landing",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Midway Cafe",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Regattabar",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Grace By Nia",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Hobgoblin",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Mrs. Murphy's",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Portico Brewing",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Brighton Elks Lodge",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "the Armory",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Emmets Irish Pub",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Brendan Behan Pub",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Porter Belly's",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Medford Brewing Company",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Crystal Ballroom",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Hennessy’s Bar",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Huntington Theatre",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Multicultural Arts Center",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Hibernian Hall",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Long Live Roxbury",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Fenway Center",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Emerson Colonial Theatre",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Somerville Theatre",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "MGM Music Hall",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Red Room",
+        "url": "https://bostonshows.org/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Alice & Monarch",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lord Hobo Boston",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Remnant Brewing",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sunset Cantina",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Carrie Nation (Cocktail Club)",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lamplighter Brewing Co. - CX Taproom",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Local 149",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lulu's Allston",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Puddingstone Tavern",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Brown Jug",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Publick House",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Top Mix Bar & Kitchen - Cambridge",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Trillium Brewing Company (Fort Point)",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Hamilton Restaurant",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Night Shift Brewing",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Charlie's Kitchen",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Locke Bar & Restaurant",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Quiet Few",
+        "url": "https://karaokeandtrivia.com/ma/boston/trivia",
+        "record_source_type": "listed_recurring_event",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      }
+    ],
+    "note": "Shared listing or organizer URLs are not distinct verified venue calendars. This run did not complete individual primary-calendar and public-social confirmation for all 100 records."
+  },
+  "verified_new_sources": [
+    {
+      "canonical_id": "boston-photographer-lori-hynes",
+      "public_professional_name": "Lori Hynes",
+      "entity_type": "individual",
+      "hub": "boston",
+      "actual_city_state": "Boston, MA",
+      "category_ids": [
+        1
+      ],
+      "verified_specialties": [
+        "concert photography",
+        "live music editorial photography"
+      ],
+      "official_urls": [
+        "https://www.acoustifiedmedia.com/show-reviews/contributors"
+      ],
+      "source_evidence_urls": [
+        "https://www.acoustifiedmedia.com/show-reviews/contributors"
+      ],
+      "verification_date": "2026-12-24",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "status": "verified_public_professional_source"
+    },
+    {
+      "canonical_id": "boston-judge-amps",
+      "public_professional_name": "JUDGE Amps",
+      "entity_type": "organization_or_business",
+      "hub": "boston",
+      "actual_city_state": "Somerville, MA",
+      "category_ids": [
+        36
+      ],
+      "verified_specialties": [
+        "Amplifier and pedal repair"
+      ],
+      "official_urls": [
+        "https://www.judgeamps.com/"
+      ],
+      "source_evidence_urls": [
+        "https://www.judgeamps.com/"
+      ],
+      "verification_date": "2026-12-24",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "status": "verified_primary_public_source"
+    },
+    {
+      "canonical_id": "boston-bergsten-music",
+      "public_professional_name": "Bergsten Music",
+      "entity_type": "organization_or_business",
+      "hub": "boston",
+      "actual_city_state": "Hingham, MA",
+      "category_ids": [
+        57
+      ],
+      "verified_specialties": [
+        "Backline equipment rentals"
+      ],
+      "official_urls": [
+        "https://bergstenmusic.com/instrument-rentals-contact/"
+      ],
+      "source_evidence_urls": [
+        "https://bergstenmusic.com/instrument-rentals-contact/"
+      ],
+      "verification_date": "2026-12-24",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "status": "verified_primary_public_source"
+    }
+  ],
+  "editorial": {
+    "articles_added": 1,
+    "story_slug": "ica-boston-foster-prize-2027-four-artists",
+    "calendar_events_added": 1,
+    "calendar_feed_records": 300,
+    "calendar_rendered_listing_count": 304,
+    "additional_upcoming_sports_feed_records": 4,
+    "existing_events_cancelled_or_removed": 0,
+    "category_links_added": 2,
+    "ticket_watch_entries_added": 1,
+    "ticket_watch_total": 11,
+    "added_event_sources": [
+      "https://www.icaboston.org/articles/ica-boston-announces-recipients-of-the-2027-james-and-audrey-foster-prize/"
+    ],
+    "added_ticket_watch": "oasis-gillette-2027"
+  },
+  "deployment": {
+    "repo_write_verified": true,
+    "desktop_width_px": 1363,
+    "story_and_original_credited_graphic_live": true,
+    "search_returned_story_and_listing": true,
+    "calendar_opened": true,
+    "directory_search_control_opened": true,
+    "category_links_live": true,
+    "major_ticket_and_status_live": true,
+    "mobile_render_checked": false,
+    "shared_assets_verified": [
+      "network-type.css",
+      "fpns.js",
+      "ent27.js"
+    ],
+    "commits": {
+      "index.html": "8be32b5e76e2202f4eb3cd1afb5dbd9e6fe7d451",
+      "data/headlines.json": "4060c761c1ae0b0d2bbe37ebf35556b0bb5181b2",
+      "data/cal.json": "098ec0907df59720130a12a5fd42c9d520e981f1",
+      "data/major-events.json": "5d25523cfb8a262147a45f0991f476b956d4e650",
+      "research/photographer-source-roster.json": "211e5abf34f5c30a4af6fb5938551356acb942eb",
+      "what-we-cover/index.html": "a328da01d9c04585bf9ce710fbb7bd1edf02e5ae"
+    }
+  },
+  "open_issues": [
+    "The Boston Tattoo Convention organizer homepage and event-specific ticket page returned conflicting editions across public retrievals. Ticket status was left as-is."
+  ],
+  "budget": {
+    "apify_used": false,
+    "incremental_vendor_spend": false
+  }
+}
