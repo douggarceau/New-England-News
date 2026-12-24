@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24T08:42:07-05:00",
+ "asof": "2026-12-24T13:35:00-05:00",
  "events": [
   {
    "date": "2026-12-24",
@@ -303,6 +303,21 @@
   },
   {
    "date": "2026-12-31",
+   "time": "",
+   "artists": "Samantha Farrell",
+   "venue": "Plough and Stars",
+   "hood": "Cambridge",
+   "genre": "live",
+   "price": "",
+   "ages": "",
+   "url": "https://app.songkick.com/concerts/43274107-samantha-farrell-at-plough-and-stars",
+   "src": "Songkick",
+   "hours": "",
+   "address": "",
+   "blurb": ""
+  },
+  {
+   "date": "2026-12-31",
    "time": "5:00 PM",
    "artists": "Ellis Paul & Friends",
    "venue": "Club Passim",
@@ -372,21 +387,6 @@
    "ages": "",
    "url": "https://www.bso.org/events/2026-nye-with-samara-joy?performance=2026-12-31-20:00",
    "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-31",
-   "time": "",
-   "artists": "Samantha Farrell",
-   "venue": "Plough and Stars",
-   "hood": "Cambridge",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://app.songkick.com/concerts/43274107-samantha-farrell-at-plough-and-stars",
-   "src": "Songkick",
    "hours": "",
    "address": "",
    "blurb": ""
