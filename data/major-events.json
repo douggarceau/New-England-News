@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-20",
+  "last_verified": "2026-12-24",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -183,6 +183,34 @@
       "verified_at": "2026-12-16",
       "notes": "Subject to final city licensing.",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "oasis-gillette-2027",
+      "event_name": "Oasis Live ’27",
+      "event_type": "Concert",
+      "venue": "Gillette Stadium",
+      "actual_city_state": "Foxborough, MA",
+      "event_start": "2027-08-10T19:00:00",
+      "event_end": null,
+      "performance_dates": [
+        "2027-08-10",
+        "2027-08-13",
+        "2027-08-14"
+      ],
+      "official_event_url": "https://www.gillettestadium.com/events/oasis-live-27/",
+      "primary_ticket_url": "https://www.ticketmaster.com/oasis-tickets/artist/766720",
+      "ticket_status": "Sold out at primary sale",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.gillettestadium.com/events/oasis-live-27/",
+        "https://www.ticketmaster.com/oasis-tickets/artist/766720",
+        "https://www.oasisinet.com/news/oasis-live-27/"
+      ],
+      "verified_at": "2026-12-24",
+      "timezone": "America/New_York",
+      "notes": "All three performances at 7:00 PM ET. Gillette Stadium says face-value resale through Ticketmaster is expected nearer the shows. Sale-start times unconfirmed in reviewed sources."
     },
     {
       "id": "kenny27",
