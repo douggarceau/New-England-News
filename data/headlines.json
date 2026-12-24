@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T13:40:00-05:00",
+ "asof": "2026-12-24T07:40:00-05:00",
  "items": [
   {
    "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
@@ -21,51 +21,6 @@
    "town": "Downtown",
    "date": "2026-12-17",
    "rank": 6
-  },
-  {
-   "h": "Thursday Night at the Gardner runs 5 to 9 p.m. with timed reservations",
-   "sum": "The museum's Thursday evening program is listed for Dec. 17 on its own page.",
-   "outlet": "Isabella Stewart Gardner Museum",
-   "url": "https://www.gardnermuseum.org/experience/thursday-nights",
-   "town": "Fenway",
-   "date": "2026-12-16",
-   "rank": 5
-  },
-  {
-   "h": "SoWa Christmas Market runs through Dec. 27 in the South End",
-   "sum": "Friday hours are 4 to 10 p.m. and Saturday 10 a.m. to 10 p.m.; admission is $10, with children 12 and under admitted without charge.",
-   "outlet": "SoWa Boston",
-   "url": "https://www.sowaboston.com/sowa-christmas-market/",
-   "town": "South End",
-   "date": "2026-12-16",
-   "rank": 9
-  },
-  {
-   "h": "Wintery Songs in Eleventy Part Harmony runs Dec. 16 and 17 at Passim",
-   "sum": "The holiday program is listed at $40, or $38 for members, plus a $3 processing fee and $2 preservation fee.",
-   "outlet": "Passim",
-   "url": "https://www.passim.org/live-music/events/wintery-songs-in-eleventy-part-harmony/",
-   "town": "Cambridge",
-   "date": "2026-12-16",
-   "rank": 10
-  },
-  {
-   "h": "Ronnie DeVoe to appear at Boston Arts Academy Foundation benefit",
-   "sum": "The foundation lists a December 21 program with DeVoe at City Winery’s Haymarket Lounge; doors at 6 p.m., program at 7:30 p.m.",
-   "outlet": "Boston Arts Academy Foundation",
-   "url": "https://bostonartsacademy.org/foundation-event/the-art-of-possibility-with-ronnie-devoe/",
-   "town": "Boston",
-   "date": "2026-12-16",
-   "rank": 4
-  },
-  {
-   "h": "NESN adds guitar-centered music series Life in Six Strings",
-   "sum": "A December 15 announcement confirms that Kylie Olsson’s program is broadcasting on NESN, with episodes featuring guitarists including Steve Vai and Nuno Bettencourt.",
-   "outlet": "Life in Six Strings (press release)",
-   "url": "https://www.prnewswire.com/news-releases/music-docuseries-life-in-six-strings-to-debut-on-nesn-beginning-december-2026-302964796.html",
-   "town": "Boston",
-   "date": "2026-12-16",
-   "rank": 4
   },
   {
    "h": "Midwinter Revels: American Crossroads at Sanders Theatre, Dec. 11 to 28",
@@ -97,15 +52,6 @@
    "date": "2026-12-15",
    "rank": 2,
    "box": true
-  },
-  {
-   "h": "Physical Intelligence releases a new robot model as OpenAI's Skydive fuels robotics debate",
-   "sum": "The company says the model takes plain-English instructions and recovers from errors.",
-   "outlet": "Fortune",
-   "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
-   "town": "National",
-   "date": "2026-12-16",
-   "rank": 6
   },
   {
    "h": "Blue Heron presents Christmas in Medieval England at First Church in Cambridge",
@@ -183,6 +129,16 @@
    "town": "Boston",
    "date": "2026-12-23",
    "rank": 5
+  },
+  {
+   "h": "Boston Ballet's Spring Experience 2027 presents three Balanchine works in May",
+   "sum": "Performances run May 13 to 23, 2027, at the Citizens Opera House, curated by Suzanne Farrell.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-ballet-spring-experience-2027",
+   "story": "boston-ballet-spring-experience-2027",
+   "town": "Boston",
+   "date": "2026-12-24",
+   "rank": 4
   }
  ]
 }
