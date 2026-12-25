@@ -585,7 +585,10 @@
       "source_evidence_urls": [
         "https://www.galleryspacemedia.com/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.facebook.com/GallerySpaceMedia/",
+        "https://www.instagram.com/galleryspacemedia/"
+      ],
       "status": "official_public_professional_bio_checked_2026-12-23_social_urls_not_asserted",
       "specialties": [
         "concert photography and music editorial photography"
@@ -608,6 +611,28 @@
           "url": "https://www.galleryspacemedia.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.facebook.com/GallerySpaceMedia/",
+          "kind": "public_social",
+          "state": "page_retrieved_activity_not_reassessed"
+        },
+        {
+          "url": "https://www.instagram.com/galleryspacemedia/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.facebook.com/GallerySpaceMedia/",
+          "evidence_url": "https://www.galleryspacemedia.com/about",
+          "verified_date": "2026-12-25"
+        },
+        {
+          "url": "https://www.instagram.com/galleryspacemedia/",
+          "evidence_url": "https://www.galleryspacemedia.com/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -659,7 +684,9 @@
         "https://www.faithwinphotos.com/about",
         "https://news.northeastern.edu/2025/05/12/concert-photography-faith-nguyen-northeastern/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/faithwinphotos/"
+      ],
       "status": "verified_public_professional_source",
       "specialties": [
         "concert photography",
@@ -684,6 +711,18 @@
           "url": "https://www.faithwinphotos.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/faithwinphotos/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/faithwinphotos/",
+          "evidence_url": "https://www.faithwinphotos.com/about",
+          "verified_date": "2026-12-25"
         }
       ]
     }
