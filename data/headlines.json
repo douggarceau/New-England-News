@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T07:40:00-05:00",
+ "asof": "2026-12-25T13:32:00-05:00",
  "items": [
   {
    "h": "Four Greater Boston artists win the ICA’s 2027 Foster Prize",
@@ -131,6 +131,16 @@
    "town": "Boston",
    "date": "2026-12-24",
    "rank": 4
+  },
+  {
+   "h": "Handel and Haydn Premieres Kiss and Tell at Jordan Hall in January",
+   "sum": "Damien Geter and Tsitsi Jaji's new work premieres Jan. 29 and 30, 2027, at 7:30 p.m.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=handel-and-haydn-kiss-and-tell-world-premiere-2027",
+   "story": "handel-and-haydn-kiss-and-tell-world-premiere-2027",
+   "town": "Boston",
+   "date": "2026-12-25",
+   "rank": 5
   }
  ]
 }

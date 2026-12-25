@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T13:29:55Z",
+ "asof": "2026-12-25T18:32:00Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -888,39 +888,6 @@
   },
   {
    "date": "2027-01-18",
-   "time": "11:59 PM",
-   "artists": "2027 Graffiti/Street Artist-in-Residence submission deadline",
-   "venue": "Lynch Family Skatepark",
-   "hood": "East Cambridge",
-   "genre": "arts",
-   "price": "",
-   "ages": "",
-   "url": "https://thecharles.org/our-work/lynch-family-skatepark/",
-   "src": "Charles River Conservancy",
-   "hours": "",
-   "address": "North Point Park, Cambridge, MA",
-   "blurb": "Rolling submission deadline for the June–September 2027 residency.",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-19",
-   "source_url": "https://thecharles.org/our-work/lynch-family-skatepark/"
-  },
-  {
-   "date": "2027-01-18",
-   "time": "4:00 PM",
-   "artists": "24th Annual Dr. Martin Luther King, Jr. Tribute Concert: Beyond the Mountaintop",
-   "venue": "Symphony Hall",
-   "hood": "Back Bay",
-   "genre": "classical",
-   "price": "",
-   "ages": "",
-   "url": "https://www.bso.org/events/27-boston-childrens-chorus?performance=2027-01-18-16:00",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2027-01-18",
    "time": "10:00 AM",
    "artists": "MLK Day Open House at the MFA",
    "venue": "Museum of Fine Arts, Boston",
@@ -956,6 +923,39 @@
    "last_verified_at": "2026-12-25",
    "source_url": "https://www.icaboston.org/events/martin-luther-king-jr-day-free-admission/",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "11:59 PM",
+   "artists": "2027 Graffiti/Street Artist-in-Residence submission deadline",
+   "venue": "Lynch Family Skatepark",
+   "hood": "East Cambridge",
+   "genre": "arts",
+   "price": "",
+   "ages": "",
+   "url": "https://thecharles.org/our-work/lynch-family-skatepark/",
+   "src": "Charles River Conservancy",
+   "hours": "",
+   "address": "North Point Park, Cambridge, MA",
+   "blurb": "Rolling submission deadline for the June–September 2027 residency.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-19",
+   "source_url": "https://thecharles.org/our-work/lynch-family-skatepark/"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "4:00 PM",
+   "artists": "24th Annual Dr. Martin Luther King, Jr. Tribute Concert: Beyond the Mountaintop",
+   "venue": "Symphony Hall",
+   "hood": "Back Bay",
+   "genre": "classical",
+   "price": "",
+   "ages": "",
+   "url": "https://www.bso.org/events/27-boston-childrens-chorus?performance=2027-01-18-16:00",
+   "src": "",
+   "hours": "",
+   "address": "",
+   "blurb": ""
   },
   {
    "date": "2027-01-19",
@@ -3847,21 +3847,6 @@
   },
   {
    "date": "2027-04-15",
-   "time": "8:00 PM",
-   "artists": "49 Winchester",
-   "venue": "Royale",
-   "hood": "Downtown",
-   "genre": "live",
-   "price": "",
-   "ages": "18+",
-   "url": "https://www.axs.com/events/1659310/49-winchester-tickets?skin=boweryboston",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2027-04-15",
    "end": "2027-09-06",
    "time": "",
    "artists": "Still Growing and Blooming: Betty, George, and Francesca Woodman",
@@ -3879,6 +3864,21 @@
    "last_verified_at": "2026-12-25",
    "source_url": "https://www.icaboston.org/exhibitions/still-growing-and-blooming-betty-george-and-francesca-woodman/",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "8:00 PM",
+   "artists": "49 Winchester",
+   "venue": "Royale",
+   "hood": "Downtown",
+   "genre": "live",
+   "price": "",
+   "ages": "18+",
+   "url": "https://www.axs.com/events/1659310/49-winchester-tickets?skin=boweryboston",
+   "src": "",
+   "hours": "",
+   "address": "",
+   "blurb": ""
   },
   {
    "date": "2027-04-16",
