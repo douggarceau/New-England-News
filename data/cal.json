@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T07:40:00-05:00",
+ "asof": "2026-12-25T13:29:55Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -918,6 +918,44 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-18",
+   "time": "10:00 AM",
+   "artists": "MLK Day Open House at the MFA",
+   "venue": "Museum of Fine Arts, Boston",
+   "hood": "Fenway, Boston",
+   "genre": "public observance",
+   "price": "Free for Massachusetts residents with ID",
+   "ages": "",
+   "url": "https://www.mfa.org/event/open-house/mlk-day",
+   "src": "Museum of Fine Arts, Boston",
+   "hours": "10:00 AM–5:00 PM",
+   "address": "465 Huntington Avenue, Boston, MA",
+   "blurb": "First-come, first-served admission for Massachusetts residents. Activities include quilt-inspired art-making and live music.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.mfa.org/event/open-house/mlk-day",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "11:00 AM",
+   "artists": "MLK Day pop-up art-making at ICA Boston",
+   "venue": "Institute of Contemporary Art/Boston",
+   "hood": "Seaport, Boston",
+   "genre": "public observance",
+   "price": "Free with advance reservation",
+   "ages": "",
+   "url": "https://www.icaboston.org/events/martin-luther-king-jr-day-free-admission/",
+   "src": "ICA/Boston",
+   "hours": "Art-making 11:00 AM–3:00 PM",
+   "address": "25 Harbor Shore Drive, Boston, MA",
+   "blurb": "Free advance admission reservations open January 17 at 10:00 AM Eastern.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.icaboston.org/events/martin-luther-king-jr-day-free-admission/",
+   "timezone": "America/New_York"
   },
   {
    "date": "2027-01-19",
@@ -3823,6 +3861,26 @@
    "blurb": ""
   },
   {
+   "date": "2027-04-15",
+   "end": "2027-09-06",
+   "time": "",
+   "artists": "Still Growing and Blooming: Betty, George, and Francesca Woodman",
+   "venue": "Institute of Contemporary Art/Boston",
+   "hood": "Seaport, Boston",
+   "genre": "arts",
+   "price": "Check museum admission",
+   "ages": "",
+   "url": "https://www.icaboston.org/exhibitions/still-growing-and-blooming-betty-george-and-francesca-woodman/",
+   "src": "ICA/Boston",
+   "hours": "",
+   "address": "25 Harbor Shore Drive, Boston, MA",
+   "blurb": "The first museum survey to exhibit the Woodman family’s work together spans ceramics, painting and photography.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.icaboston.org/exhibitions/still-growing-and-blooming-betty-george-and-francesca-woodman/",
+   "timezone": "America/New_York"
+  },
+  {
    "date": "2027-04-16",
    "time": "7:30 PM",
    "artists": "DENNY LOVE: SHOW LOVE TOUR",
@@ -4528,6 +4586,26 @@
    "last_verified_at": "2026-12-20",
    "source_url": "https://bostontattooconvention.com/schedule-of-events/",
    "event_type": "convention"
+  },
+  {
+   "date": "2027-12-03",
+   "end": "2027-12-05",
+   "time": "4:00 PM",
+   "artists": "FAN EXPO Boston",
+   "venue": "Thomas Michael Menino Convention & Exhibition Center",
+   "hood": "Seaport, Boston",
+   "genre": "convention",
+   "price": "See organizer ticket page",
+   "ages": "",
+   "url": "https://fanexpohq.com/fanexpoboston/",
+   "src": "FAN EXPO Boston",
+   "hours": "Fri 4:00–9:00 PM; Sat 10:00 AM–7:00 PM; Sun 10:00 AM–5:00 PM",
+   "address": "415 Summer Street, Boston, MA",
+   "blurb": "Three days of fandom programming. Qualifying advance pass holders have a Friday preview at 2:00 PM.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://fanexpohq.com/fanexpoboston/",
+   "timezone": "America/New_York"
   }
  ]
 }
