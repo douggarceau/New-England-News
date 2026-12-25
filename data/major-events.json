@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-25",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -53,18 +53,19 @@
       "event_type": "Concert",
       "venue": "Fenway Park",
       "actual_city_state": "Boston, MA",
-      "event_start": "2027-05-29",
+      "event_start": "2027-05-29T18:00:00",
       "event_end": null,
-      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts",
+      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts/noah-kahan",
       "primary_ticket_url": null,
-      "ticket_status": "Announced — check current ticket availability",
+      "ticket_status": "Six dates confirmed; consult Fenway’s date-specific ticket links for availability",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://www.mlb.com/redsox/tickets/concerts"
+        "https://www.mlb.com/redsox/tickets/concerts/noah-kahan",
+        "https://noahkahan.com/pages/tour"
       ],
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-25",
       "performance_dates": [
         "2027-05-29",
         "2027-05-30",
@@ -73,7 +74,7 @@
         "2027-06-21",
         "2027-06-22"
       ],
-      "notes": "Six shows. Subject to final city licensing.",
+      "notes": "Fenway lists doors at 5 PM and showtime at 6 PM for all six dates. Subject to final city licensing.",
       "timezone": "America/New_York"
     },
     {
@@ -246,20 +247,43 @@
       "actual_city_state": "Wilmington, MA",
       "event_start": "2027-09-17T16:00:00",
       "event_end": "2027-09-19T19:00:00",
-      "official_event_url": "https://bostontattooconvention.com/tc-events/boston-tattoo-convention-2026/",
+      "official_event_url": "https://bostontattooconvention.com/",
       "primary_ticket_url": null,
-      "ticket_status": "Organizer says 2027 tickets on sale soon",
+      "ticket_status": "Organizer homepage says on sale; linked checkout says sales open soon",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
+        "https://bostontattooconvention.com/",
         "https://bostontattooconvention.com/tc-events/boston-tattoo-convention-2026/",
         "https://bostontattooconvention.com/about/",
         "https://bostontattooconvention.com/schedule-of-events/"
       ],
-      "verified_at": "2026-12-20",
+      "verified_at": "2026-12-25",
       "timezone": "America/New_York",
-      "notes": "Friday 4 PM–midnight; Saturday noon–midnight; Sunday noon–7 PM."
+      "notes": "Schedule lists Friday 4 PM–midnight, Saturday noon–midnight, Sunday noon–7 PM. The conflicting checkout status prevents a verified purchase link."
+    },
+    {
+      "id": "fan-expo-boston-2027",
+      "event_name": "FAN EXPO Boston",
+      "event_type": "Convention",
+      "venue": "Thomas Michael Menino Convention & Exhibition Center",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-12-03T16:00:00",
+      "event_end": "2027-12-05T17:00:00",
+      "official_event_url": "https://fanexpohq.com/fanexpoboston/",
+      "primary_ticket_url": "https://fanexpohq.com/fanexpoboston/buy-tickets/",
+      "ticket_status": "Organizer advertises 2027 tickets. Exact general and presale opening times unconfirmed.",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://fanexpohq.com/fanexpoboston/",
+        "https://fanexpohq.com/fanexpoboston/buy-tickets/"
+      ],
+      "verified_at": "2026-12-25",
+      "timezone": "America/New_York",
+      "notes": "Friday 4–9 PM; Saturday 10 AM–7 PM; Sunday 10 AM–5 PM. Friday 2 PM preview for qualifying advance passes."
     }
   ]
 }
