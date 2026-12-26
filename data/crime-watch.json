@@ -1,7 +1,63 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-26",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1224-traveler-st-arraignment",
+   "date": "2026-12-24",
+   "kind": "Homicide",
+   "area": "South End",
+   "dept": "POLICE",
+   "headline": "Man accused in South End parking lot stabbing pleads not guilty to murder, held without bail",
+   "body": [
+    "The 45-year-old Boston man accused of fatally stabbing a security guard in a South End parking lot pleaded not guilty to first-degree murder at his arraignment Thursday, Dec. 24, in Boston Municipal Court and was ordered held without bail, The Boston Globe reported. Court records give his name as Roberto Mercado Falero; earlier reports, including NBC Boston's, identified him as Ricardo Mercado Falero. He is accused in the Dec. 20 death of a 42-year-old Boston man who worked security at the lot near Traveler Street and Frontage Road, beneath Interstate 93. His next court date is Jan. 22, the Globe reported.",
+    "In court, Suffolk County prosecutor Julie Higgins said video appeared to show the guard asking two people on a walkway to leave, and police said the encounter turned physical, according to the Globe. State Police reviewed footage showing a large knife and traced Mercado Falero's movements through a GPS ankle monitor he was ordered to wear in an earlier case, the report said. That case, a charge of assault and battery with a dangerous weapon in a 2025 non-fatal stabbing at a homeless shelter, is pending in Suffolk Superior Court; a judge denied prosecutors' November request to revoke his bail and ordered the monitor instead. Police said that in an interview he allegedly admitted the stabbing and claimed self-defense. He is presumed innocent."
+   ],
+   "sources": [
+    [
+     "The Boston Globe, Dec. 24, 2026",
+     "https://www.bostonglobe.com/2026/12/24/metro/south-end-stabbing-suspect-prior-stabbing-case/"
+    ],
+    [
+     "NBC Boston, Dec. 23, 2026",
+     "https://www.nbcboston.com/news/local/boston-parking-lot-stabbing-arrest/4068079/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   },
+   "follows": [
+    "bos-1223-traveler-st-arrest",
+    "bos-1220-traveler-st"
+   ]
+  },
+  {
+   "id": "bos-1223-mattapan-chase-guns",
+   "date": "2026-12-23",
+   "kind": "Arrest",
+   "area": "Mattapan",
+   "dept": "POLICE",
+   "headline": "Three arrested and four loaded guns recovered after stolen car flees officers in Mattapan and strikes a motorist",
+   "body": [
+    "Boston police arrested three people and recovered four loaded firearms after a reported stolen car fled officers in Mattapan on Wednesday evening, Dec. 23, and struck a motorist and three other vehicles, the department said. Officers on patrol near Franklin Field at about 6:48 p.m. saw a vehicle whose occupants wore hoods, masks and black latex gloves, according to police. When officers tried to stop it, the car sped off, hit a motorist at Blue Hill and Talbot avenues and continued along Blue Hill Avenue before stopping at Columbia Road, where the occupants ran. The motorist was taken to a hospital with injuries that were not life-threatening, police said.",
+    "“Officers apprehended two of the suspects on Michigan Avenue and a third suspect on Franklin Park Road,” the department said; a fourth person got away. Police said two guns were taken from the people who fled and two more were found in a search of the car: a Smith & Wesson revolver and three semiautomatic pistols. Anthony Michael Boselli, 18, of Jamaica Plain, Jamaun Terrell Coakley-Thompson, 25, of Roxbury, and a 15-year-old Quincy boy, whom police did not name, are charged with unlicensed carrying of a loaded firearm, possession of ammunition without a firearms identification card, possession of a large-capacity feeding device, receiving a stolen motor vehicle, leaving the scene of a crash causing personal injury and reckless operation, police said. They were expected to be arraigned in Dorchester District Court. All are presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston Police Department, Dec. 24, 2026",
+     "https://police.boston.gov/2026/12/24/officers-arrest-three-and-recover-four-firearms-in-dorchester/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1223-traveler-st-arrest",
    "date": "2026-12-23",
@@ -538,6 +594,15 @@
  ],
  "statements": [
   {
+   "date": "2026-12-24",
+   "area": "Mattapan",
+   "headline": "Boston police on the Mattapan chase and four guns recovered",
+   "url": "https://police.boston.gov/2026/12/24/officers-arrest-three-and-recover-four-firearms-in-dorchester/",
+   "who": "Boston Police Department",
+   "source": "Boston Police Department",
+   "quote": "Officers apprehended two of the suspects on Michigan Avenue and a third suspect on Franklin Park Road."
+  },
+  {
    "date": "2026-12-21",
    "area": "Dorchester",
    "headline": "Boston police announce additional arrest in Dorchester shots-fired investigation",
@@ -872,23 +937,26 @@
    "opened": "2026-12-21",
    "storyIds": [
     "bos-1220-traveler-st",
-    "bos-1223-traveler-st-arrest"
+    "bos-1223-traveler-st-arrest",
+    "bos-1224-traveler-st-arraignment"
    ],
-   "status": "open: Boston man, 45, charged with murder Dec. 23",
+   "status": "open: pleaded not guilty to first-degree murder Dec. 24; held without bail",
    "watch": [
-    "arraignment",
-    "bail",
     "indictment",
-    "Suffolk DA statements"
+    "court dates",
+    "Suffolk DA statements",
+    "prior Suffolk Superior Court case"
    ],
-   "next": "2026-12-24 arraignment, Boston Municipal Court, Central Division",
+   "next": "2027-01-22 court date, Boston Municipal Court",
    "sources": [
     "https://www.yahoo.com/news/articles/man-dies-stabbing-boston-parking-113945398.html",
     "https://www.boston25news.com/news/local/da-one-person-dead-after-stabbing-south-end/45YNNCITHFE63JY4VEYLLGQGH4/",
     "https://www.universalhub.com/crime/2026/man-fatally-stabbed-traveler-street-under-i-93",
     "https://whdh.com/news/da-identifies-security-guard-killed-in-south-end-stabbing/",
     "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest/74784847",
-    "https://whdh.com/news/man-arrested-in-connection-with-deadly-security-guard-stabbing-in-bostons-south-end/"
+    "https://whdh.com/news/man-arrested-in-connection-with-deadly-security-guard-stabbing-in-bostons-south-end/",
+    "https://www.bostonglobe.com/2026/12/24/metro/south-end-stabbing-suspect-prior-stabbing-case/",
+    "https://www.nbcboston.com/news/local/boston-parking-lot-stabbing-arrest/4068079/"
    ]
   },
   {
@@ -993,6 +1061,25 @@
     "https://boston.com/news/crime/2026/12/20/2-18-year-olds-charged-in-everett-shooting"
    ],
    "match": "elbabor|zageralla"
+  },
+  {
+   "id": "bos-mattapan-chase-guns",
+   "title": "Stolen-car chase and four guns recovered in Mattapan (Dec. 23)",
+   "area": "Mattapan",
+   "opened": "2026-12-24",
+   "storyIds": [
+    "bos-1223-mattapan-chase-guns"
+   ],
+   "status": "open: three charged; one person fled and was not caught",
+   "watch": [
+    "arraignment in Dorchester District Court",
+    "arrest of the fourth person",
+    "dangerousness hearings"
+   ],
+   "next": "Arraignment, Dorchester District Court",
+   "sources": [
+    "https://police.boston.gov/2026/12/24/officers-arrest-three-and-recover-four-firearms-in-dorchester/"
+   ]
   }
  ]
 }
