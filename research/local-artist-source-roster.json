@@ -22,10 +22,17 @@
         "https://www.mfa.org/event/open-house/mlk-day"
       ],
       "verification_date": "2026-12-25",
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "status": "verified_public_professional_source",
-      "last_check_state": "current_public_professional_activity_evidenced",
-      "last_news_date": null
+      "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://www.mfa.org/event/open-house/mlk-day",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "canonical_id": "boston-community-music-center-boston",
@@ -45,357 +52,1100 @@
         "https://www.mfa.org/event/open-house/mlk-day"
       ],
       "verification_date": "2026-12-25",
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
+      "status": "verified_public_professional_source",
+      "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://cmcb.org/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
+    },
+    {
+      "canonical_id": "boston-francesca-mcneeley",
+      "public_professional_name": "Francesca McNeeley",
+      "entity_type": "individual",
+      "hub": "boston",
+      "actual_city_state": "Boston, MA",
+      "category_ids": [
+        3
+      ],
+      "official_urls": [
+        "https://www.afarcry.org/bios/francesca"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.afarcry.org/bios/francesca",
+        "https://www.afarcry.org/all-concerts/boston-haiti-jp"
+      ],
+      "verification_date": "2026-12-26",
+      "last_checked_at": "2026-12-26T13:55:38Z",
+      "status": "verified_public_professional_source",
+      "last_check_state": "current_public_professional_activity_evidenced",
+      "last_news_date": null
+    },
+    {
+      "canonical_id": "boston-charlot-lucien",
+      "public_professional_name": "Charlot Lucien",
+      "entity_type": "individual",
+      "hub": "boston",
+      "actual_city_state": "Foxborough, MA",
+      "category_ids": [
+        27
+      ],
+      "official_urls": [
+        "https://www.nestorytelling.org/charlot-lucien/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.nestorytelling.org/charlot-lucien/",
+        "https://www.afarcry.org/all-concerts/boston-haiti-jp"
+      ],
+      "verification_date": "2026-12-26",
+      "last_checked_at": "2026-12-26T13:55:38Z",
+      "status": "verified_public_professional_source",
+      "last_check_state": "current_public_professional_activity_evidenced",
+      "last_news_date": null
+    },
+    {
+      "canonical_id": "boston-a-far-cry",
+      "public_professional_name": "A Far Cry",
+      "entity_type": "organization",
+      "hub": "boston",
+      "actual_city_state": "Boston, MA",
+      "category_ids": [
+        3,
+        9
+      ],
+      "official_urls": [
+        "https://www.afarcry.org/all-concerts"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.afarcry.org/all-concerts",
+        "https://www.afarcry.org/all-concerts/boston-haiti-jp",
+        "https://www.afarcry.org/all-concerts/boston-haiti-cambridge"
+      ],
+      "verification_date": "2026-12-26",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "status": "verified_public_professional_source",
       "last_check_state": "current_public_professional_activity_evidenced",
       "last_news_date": null
     }
   ],
-  "as_of": "2026-12-25",
-  "verified_source_individuals": 1,
-  "verified_source_organizations": 1,
+  "as_of": "2026-12-26",
+  "verified_source_individuals": 3,
+  "verified_source_organizations": 2,
   "last_discovery_run": {
-    "date": "2026-12-25",
-    "keyword_category_locality_queries": [
+    "date": "2026-12-26",
+    "search_mode": "grouped exact phrases by category and locality",
+    "category_keyword_locality_queries": [
       {
-        "id": 1,
-        "keyword": "burlesque photographer",
-        "locality": "Malden"
-      },
-      {
-        "id": 2,
-        "keyword": "art model",
-        "locality": "Dedham"
-      },
-      {
-        "id": 3,
-        "keyword": "independent musician",
-        "locality": "Salem MA"
-      },
-      {
-        "id": 4,
-        "keyword": "event videographer",
-        "locality": "Taunton"
-      },
-      {
-        "id": 5,
-        "keyword": "independent podcast host",
-        "locality": "Somerville"
-      },
-      {
-        "id": 6,
-        "keyword": "local music writer",
-        "locality": "Revere"
-      },
-      {
-        "id": 7,
-        "keyword": "radio interview host",
-        "locality": "Natick"
-      },
-      {
-        "id": 8,
-        "keyword": "venue owner",
-        "locality": "Peabody"
-      },
-      {
-        "id": 9,
-        "keyword": "punk show promoter",
-        "locality": "Providence"
-      },
-      {
-        "id": 10,
-        "keyword": "music artwork designer",
+        "category_id": 1,
+        "keywords": [
+          "event photographer",
+          "live photographer",
+          "live concert photographer",
+          "rock and roll photographer",
+          "burlesque photographer",
+          "cabaret photographer",
+          "music photographer",
+          "concert photographer"
+        ],
         "locality": "Medford"
       },
       {
-        "id": 11,
-        "keyword": "album producer",
-        "locality": "Watertown"
-      },
-      {
-        "id": 12,
-        "keyword": "analog recording studio",
-        "locality": "Haverhill"
-      },
-      {
-        "id": 13,
-        "keyword": "independent record label",
-        "locality": "Brockton"
-      },
-      {
-        "id": 14,
-        "keyword": "independent artist management",
-        "locality": "Cambridge"
-      },
-      {
-        "id": 15,
-        "keyword": "production technician",
+        "category_id": 1,
+        "keywords": [
+          "performance photographer",
+          "festival photographer",
+          "punk rock photographer",
+          "metal concert photographer",
+          "hardcore show photographer",
+          "indie music photographer",
+          "live band photographer",
+          "gig photographer"
+        ],
         "locality": "Chelsea"
       },
       {
-        "id": 16,
-        "keyword": "vinyl shop",
-        "locality": "Framingham"
-      },
-      {
-        "id": 17,
-        "keyword": "vintage clothing shop",
-        "locality": "Gloucester"
-      },
-      {
-        "id": 18,
-        "keyword": "cabaret show organizer",
-        "locality": "Nashua"
-      },
-      {
-        "id": 19,
-        "keyword": "music history archive",
-        "locality": "Quincy"
-      },
-      {
-        "id": 20,
-        "keyword": "independent arts influencer",
+        "category_id": 1,
+        "keywords": [
+          "tour photographer",
+          "backstage photographer",
+          "band portrait photographer",
+          "artist promo photographer",
+          "music photojournalist",
+          "event photojournalist",
+          "street culture photographer",
+          "nightlife photographer"
+        ],
         "locality": "Waltham"
       },
       {
-        "id": 21,
-        "keyword": "hot rod club",
-        "locality": "Lawrence"
-      },
-      {
-        "id": 22,
-        "keyword": "custom automotive paint",
-        "locality": "Plymouth"
-      },
-      {
-        "id": 23,
-        "keyword": "flash tattoo event",
-        "locality": "Boston"
-      },
-      {
-        "id": 24,
-        "keyword": "retro hair salon",
-        "locality": "Everett"
-      },
-      {
-        "id": 25,
-        "keyword": "performance wardrobe",
+        "category_id": 1,
+        "keywords": [
+          "club photographer",
+          "theater photographer",
+          "dance photographer",
+          "drag performance photographer",
+          "tattoo convention photographer",
+          "roller derby photographer",
+          "circus photographer",
+          "sideshow photographer"
+        ],
         "locality": "Norwood"
       },
       {
-        "id": 26,
-        "keyword": "vintage dance studio",
-        "locality": "Beverly"
-      },
-      {
-        "id": 27,
-        "keyword": "cabaret host",
-        "locality": "Worcester"
-      },
-      {
-        "id": 28,
-        "keyword": "bartender competition",
-        "locality": "Brookline"
-      },
-      {
-        "id": 29,
-        "keyword": "band merch designer",
-        "locality": "Newton"
-      },
-      {
-        "id": 30,
-        "keyword": "independent music community",
+        "category_id": 1,
+        "keywords": [
+          "car show photographer",
+          "photography collective",
+          "photography exhibition",
+          "documentary photographer"
+        ],
         "locality": "Lowell"
       },
       {
-        "id": 31,
-        "keyword": "acoustic house concert",
+        "category_id": 2,
+        "keywords": [
+          "alternative model",
+          "pinup model",
+          "tattoo model",
+          "fashion model",
+          "editorial model",
+          "runway model",
+          "vintage model",
+          "art model"
+        ],
+        "locality": "Watertown"
+      },
+      {
+        "category_id": 3,
+        "keywords": [
+          "local band",
+          "solo musician",
+          "independent musician",
+          "punk band",
+          "rock band",
+          "metal band",
+          "indie artist",
+          "local singer songwriter"
+        ],
+        "locality": "Haverhill"
+      },
+      {
+        "category_id": 4,
+        "keywords": [
+          "live music videographer",
+          "concert videographer",
+          "music video director",
+          "independent filmmaker",
+          "documentary filmmaker",
+          "event videographer",
+          "live performance film",
+          "short film collective"
+        ],
+        "locality": "Brockton"
+      },
+      {
+        "category_id": 5,
+        "keywords": [
+          "independent podcast host",
+          "music podcast",
+          "arts podcast",
+          "culture podcast",
+          "local interview podcast",
+          "band interview podcast",
+          "community podcast",
+          "podcast producer"
+        ],
+        "locality": "Cambridge"
+      },
+      {
+        "category_id": 6,
+        "keywords": [
+          "music journalist",
+          "music blogger",
+          "concert reviewer",
+          "local music writer",
+          "arts reporter",
+          "independent music magazine",
+          "culture editor",
+          "music publication contributor"
+        ],
+        "locality": "Chelsea"
+      },
+      {
+        "category_id": 7,
+        "keywords": [
+          "community radio host",
+          "college radio presenter",
+          "music radio personality",
+          "radio music director",
+          "independent radio station",
+          "specialty music program",
+          "radio interview host",
+          "local broadcast producer"
+        ],
+        "locality": "Framingham"
+      },
+      {
+        "category_id": 8,
+        "keywords": [
+          "live music club owner",
+          "venue owner",
+          "booking agent",
+          "talent buyer",
+          "club booker",
+          "independent music venue manager",
+          "bar music coordinator",
+          "concert venue proprietor"
+        ],
+        "locality": "Gloucester"
+      },
+      {
+        "category_id": 9,
+        "keywords": [
+          "concert promoter",
+          "event promoter",
+          "independent promoter",
+          "local festival organizer",
+          "punk show promoter",
+          "burlesque event producer",
+          "arts event organizer",
+          "live music production company"
+        ],
+        "locality": "Nashua"
+      },
+      {
+        "category_id": 10,
+        "keywords": [
+          "album cover designer",
+          "record sleeve artist",
+          "digital illustrator",
+          "band branding designer",
+          "music graphic designer",
+          "album art photographer",
+          "independent visual artist",
+          "music artwork designer"
+        ],
+        "locality": "Quincy"
+      },
+      {
+        "category_id": 11,
+        "keywords": [
+          "record producer",
+          "independent music producer",
+          "album producer",
+          "rock producer",
+          "punk recording producer",
+          "producer engineer",
+          "music mixing producer",
+          "local studio producer"
+        ],
+        "locality": "Waltham"
+      },
+      {
+        "category_id": 12,
+        "keywords": [
+          "recording studio owner",
+          "audio engineer",
+          "recording engineer",
+          "mixing engineer",
+          "mastering engineer",
+          "analog recording studio",
+          "independent recording studio",
+          "studio technician"
+        ],
+        "locality": "Lawrence"
+      },
+      {
+        "category_id": 13,
+        "keywords": [
+          "independent record label",
+          "DIY record label",
+          "local record company",
+          "vinyl label",
+          "punk label",
+          "indie label founder",
+          "record label owner",
+          "cassette label"
+        ],
+        "locality": "Plymouth"
+      },
+      {
+        "category_id": 14,
+        "keywords": [
+          "artist manager",
+          "band manager",
+          "music management",
+          "independent artist management",
+          "touring artist manager",
+          "talent management",
+          "artist development manager",
+          "band representation"
+        ],
+        "locality": "Boston"
+      },
+      {
+        "category_id": 15,
+        "keywords": [
+          "live sound engineer",
+          "front of house engineer",
+          "monitor engineer",
+          "lighting technician",
+          "concert lighting designer",
+          "stage technician",
+          "production technician",
+          "audio visual crew"
+        ],
+        "locality": "Everett"
+      },
+      {
+        "category_id": 16,
+        "keywords": [
+          "independent record store",
+          "vinyl shop",
+          "used record store",
+          "record shop owner",
+          "record swap organizer",
+          "record store in-store events",
+          "record store day participating store",
+          "independent music retailer"
+        ],
+        "locality": "Norwood"
+      },
+      {
+        "category_id": 17,
+        "keywords": [
+          "vintage fashion designer",
+          "retro clothing designer",
+          "rockabilly clothing",
+          "alternative stylist",
+          "vintage clothing shop",
+          "pinup fashion",
+          "independent fashion boutique",
+          "costume stylist"
+        ],
+        "locality": "Beverly"
+      },
+      {
+        "category_id": 18,
+        "keywords": [
+          "burlesque performer",
+          "cabaret performer",
+          "burlesque troupe",
+          "neo burlesque",
+          "drag cabaret",
+          "variety show performer",
+          "burlesque producer",
+          "cabaret show organizer"
+        ],
+        "locality": "Worcester"
+      },
+      {
+        "category_id": 19,
+        "keywords": [
+          "local music historian",
+          "music archivist",
+          "music history archive",
+          "recording history researcher",
+          "punk history historian",
+          "oral history music",
+          "music museum curator",
+          "local scene archivist"
+        ],
+        "locality": "Brookline"
+      },
+      {
+        "category_id": 20,
+        "keywords": [
+          "local culture creator",
+          "music content creator",
+          "venue fan page",
+          "band fan community",
+          "local scene social account",
+          "independent arts influencer",
+          "music community administrator",
+          "public event community"
+        ],
+        "locality": "Newton"
+      },
+      {
+        "category_id": 21,
+        "keywords": [
+          "hot rod club",
+          "classic car club",
+          "custom car club",
+          "rockabilly car club",
+          "car show organizer",
+          "vintage car meet",
+          "hot rod event promoter",
+          "motor club president"
+        ],
+        "locality": "Lowell"
+      },
+      {
+        "category_id": 22,
+        "keywords": [
+          "custom car painter",
+          "automotive pinstriper",
+          "airbrush car artist",
+          "custom automotive paint",
+          "hot rod painter",
+          "motorcycle paint artist",
+          "automotive graphics designer",
+          "custom paint shop"
+        ],
         "locality": "Lynn"
       },
       {
-        "id": 32,
-        "keyword": "all ages concert collective",
+        "category_id": 23,
+        "keywords": [
+          "tattoo artist",
+          "tattoo studio",
+          "body piercing studio",
+          "piercing specialist",
+          "tattoo convention organizer",
+          "traditional tattoo artist",
+          "flash tattoo event",
+          "independent tattoo shop"
+        ],
         "locality": "Pawtucket"
       },
       {
-        "id": 33,
-        "keyword": "zine fest organizer",
+        "category_id": 24,
+        "keywords": [
+          "pinup hair stylist",
+          "retro hair salon",
+          "vintage makeup artist",
+          "burlesque makeup artist",
+          "rockabilly hairstylist",
+          "alternative makeup artist",
+          "editorial makeup artist",
+          "vintage beauty specialist"
+        ],
         "locality": "Malden"
       },
       {
-        "id": 34,
-        "keyword": "concert poster collective",
+        "category_id": 25,
+        "keywords": [
+          "burlesque costume designer",
+          "cabaret costumer",
+          "showgirl costume maker",
+          "stage costume designer",
+          "performance wardrobe",
+          "corsetry designer",
+          "drag costume maker",
+          "custom theatrical costume"
+        ],
         "locality": "Dedham"
       },
       {
-        "id": 35,
-        "keyword": "bootleg archive authorized",
+        "category_id": 26,
+        "keywords": [
+          "swing dance instructor",
+          "rockabilly dance teacher",
+          "lindy hop instructor",
+          "jive dance teacher",
+          "swing dance social",
+          "balboa dance class",
+          "rock and roll dance",
+          "vintage dance studio"
+        ],
         "locality": "Salem MA"
       },
       {
-        "id": 36,
-        "keyword": "guitar pedal repair",
+        "category_id": 27,
+        "keywords": [
+          "show emcee",
+          "event host",
+          "cabaret host",
+          "burlesque emcee",
+          "concert host",
+          "variety show host",
+          "open mic host",
+          "live event presenter"
+        ],
         "locality": "Taunton"
       },
       {
-        "id": 37,
-        "keyword": "band rehearsal studio",
+        "category_id": 28,
+        "keywords": [
+          "nightclub bartender",
+          "music venue bartender",
+          "bar manager",
+          "cocktail event bartender",
+          "dive bar bartender",
+          "bartender competition",
+          "bartender appreciation event",
+          "hospitality industry event"
+        ],
         "locality": "Somerville"
       },
       {
-        "id": 38,
-        "keyword": "roller derby media coordinator",
+        "category_id": 29,
+        "keywords": [
+          "band merch designer",
+          "screen printing studio",
+          "tour merchandise printer",
+          "independent t-shirt printer",
+          "band poster printer",
+          "merchandise artist",
+          "patch maker",
+          "music merchandise shop"
+        ],
         "locality": "Revere"
       },
       {
-        "id": 39,
-        "keyword": "circus festival",
+        "category_id": 30,
+        "keywords": [
+          "music street team",
+          "grassroots music promoter",
+          "local fan organizer",
+          "independent music community",
+          "DIY promotional collective",
+          "show flyer distributor",
+          "music volunteer group",
+          "fan-run concert community"
+        ],
         "locality": "Natick"
       },
       {
-        "id": 40,
-        "keyword": "music public relations",
+        "category_id": 31,
+        "keywords": [
+          "DIY house show",
+          "house concert organizer",
+          "basement show organizer",
+          "living room concert",
+          "backyard show",
+          "independent house venue",
+          "acoustic house concert",
+          "public house show announcement"
+        ],
         "locality": "Peabody"
       },
       {
-        "id": 41,
-        "keyword": "consensual touring musician housing",
+        "category_id": 32,
+        "keywords": [
+          "all ages music venue",
+          "all ages concert collective",
+          "youth music organization",
+          "all ages punk show",
+          "community arts music program",
+          "youth concert promoter",
+          "all ages DIY space",
+          "teen music showcase"
+        ],
         "locality": "Providence"
       },
       {
-        "id": 42,
-        "keyword": "public artist hospitality resource",
+        "category_id": 33,
+        "keywords": [
+          "independent zine publisher",
+          "punk zine",
+          "music fanzine",
+          "art zine",
+          "zine fest organizer",
+          "DIY print publisher",
+          "independent comic zine",
+          "local zine collective"
+        ],
         "locality": "Medford"
       },
       {
-        "id": 43,
-        "keyword": "residency venue accommodation",
+        "category_id": 34,
+        "keywords": [
+          "concert poster artist",
+          "show flyer designer",
+          "gig poster printer",
+          "screen printed gig poster",
+          "rock poster art",
+          "music event illustrator",
+          "poster exhibition",
+          "concert poster collective"
+        ],
         "locality": "Watertown"
       },
       {
-        "id": 44,
-        "keyword": "short term rental group policy",
+        "category_id": 35,
+        "keywords": [
+          "live concert recording fan",
+          "live music taper",
+          "bootleg archive authorized",
+          "concert footage creator",
+          "live set video",
+          "fan concert photographer",
+          "live session archivist",
+          "community music videographer"
+        ],
         "locality": "Haverhill"
       },
       {
-        "id": 45,
-        "keyword": "hostel group room",
+        "category_id": 36,
+        "keywords": [
+          "guitar luthier",
+          "guitar repair shop",
+          "custom guitar builder",
+          "bass repair technician",
+          "instrument setup technician",
+          "guitar pedal repair",
+          "guitar restoration",
+          "independent instrument maker"
+        ],
         "locality": "Brockton"
       },
       {
-        "id": 46,
-        "keyword": "arts live work housing",
+        "category_id": 37,
+        "keywords": [
+          "band rehearsal studio",
+          "music practice room",
+          "hourly rehearsal space",
+          "rehearsal space operator",
+          "band lockout studio",
+          "shared rehearsal collective",
+          "music practice facility",
+          "rehearsal room rental"
+        ],
         "locality": "Cambridge"
       },
       {
-        "id": 47,
-        "keyword": "artist shared work live program",
+        "category_id": 38,
+        "keywords": [
+          "roller derby league",
+          "roller derby team",
+          "roller derby announcer",
+          "roller derby media coordinator",
+          "roller derby event",
+          "roller skate club",
+          "roller derby tournament",
+          "roller derby volunteer organizer"
+        ],
         "locality": "Chelsea"
       },
       {
-        "id": 48,
-        "keyword": "affordable arts housing",
+        "category_id": 39,
+        "keywords": [
+          "circus performer",
+          "sideshow performer",
+          "freak show performer",
+          "circus arts collective",
+          "variety performer",
+          "aerial arts troupe",
+          "circus festival",
+          "sideshow show producer"
+        ],
         "locality": "Framingham"
       },
       {
-        "id": 49,
-        "keyword": "music community housing board",
+        "category_id": 40,
+        "keywords": [
+          "band publicist",
+          "music public relations",
+          "independent music PR",
+          "artist publicity agency",
+          "record release publicist",
+          "concert press relations",
+          "music media relations",
+          "local artist promotion service"
+        ],
         "locality": "Gloucester"
       },
       {
-        "id": 50,
-        "keyword": "composer residency lodging",
+        "category_id": 41,
+        "keywords": [
+          "touring band hospitality network",
+          "musician couch swap",
+          "band lodging exchange",
+          "artist hospitality program",
+          "consensual touring musician housing",
+          "music community accommodation",
+          "performer lodging network",
+          "touring band overnight resources"
+        ],
         "locality": "Nashua"
       },
       {
-        "id": 51,
-        "keyword": "crew van rental",
+        "category_id": 42,
+        "keywords": [
+          "house concert hospitality",
+          "house concert network",
+          "performer accommodation program",
+          "house concert host program",
+          "artist lodging policy",
+          "folk concert network",
+          "traveling musician hosting",
+          "public artist hospitality resource"
+        ],
         "locality": "Quincy"
       },
       {
-        "id": 52,
-        "keyword": "shared tour itinerary",
+        "category_id": 43,
+        "keywords": [
+          "touring artist accommodation venue",
+          "music venue artist lodging",
+          "residency venue accommodation",
+          "venue guest rooms musicians",
+          "artist green room lodging",
+          "performer housing venue",
+          "tour hospitality venue",
+          "music retreat accommodation"
+        ],
         "locality": "Waltham"
       },
       {
-        "id": 53,
-        "keyword": "professional tour driver",
+        "category_id": 44,
+        "keywords": [
+          "short term group accommodation musicians",
+          "vacation rental musician friendly policy",
+          "group lodging touring bands",
+          "artist friendly rental listing",
+          "band travel accommodation",
+          "short term rental group policy",
+          "touring group lodging",
+          "music festival group accommodation"
+        ],
         "locality": "Lawrence"
       },
       {
-        "id": 54,
-        "keyword": "backline freight",
+        "category_id": 45,
+        "keywords": [
+          "hostel group room",
+          "hostel private bunk room",
+          "budget hostel bands",
+          "group travel lodging",
+          "music tour hostel",
+          "hostel dorm private booking",
+          "budget accommodation group travelers",
+          "hostel group booking policy"
+        ],
         "locality": "Plymouth"
       },
       {
-        "id": 55,
-        "keyword": "overnight parking facility",
+        "category_id": 46,
+        "keywords": [
+          "artist live work space",
+          "creative loft program",
+          "artist studio apartment",
+          "arts live work housing",
+          "artist workspace directory",
+          "affordable artist loft",
+          "creative studio housing",
+          "artist housing development"
+        ],
         "locality": "Boston"
       },
       {
-        "id": 56,
-        "keyword": "tour drive time planning",
+        "category_id": 47,
+        "keywords": [
+          "artist housing cooperative",
+          "creative housing co-op",
+          "artist collective housing",
+          "community arts housing",
+          "nonprofit artist housing",
+          "artist cooperative residency",
+          "artist shared work live program",
+          "cooperative studio housing"
+        ],
         "locality": "Everett"
       },
       {
-        "id": 57,
-        "keyword": "concert backline service",
+        "category_id": 48,
+        "keywords": [
+          "income restricted artist housing",
+          "affordable arts housing",
+          "artist affordable apartment program",
+          "artist housing application",
+          "affordable creative housing",
+          "artist housing nonprofit",
+          "housing lottery artist program",
+          "income qualified artist apartment"
+        ],
         "locality": "Norwood"
       },
       {
-        "id": 58,
-        "keyword": "touring band support slots",
+        "category_id": 49,
+        "keywords": [
+          "musician touring sublet public listing",
+          "artist temporary rental",
+          "creative housing exchange",
+          "public furnished short term rental",
+          "music community housing board",
+          "artist studio sublease",
+          "temporary artist lodging",
+          "musician relocation resources"
+        ],
         "locality": "Beverly"
       },
       {
-        "id": 59,
-        "keyword": "load-in coordinator",
+        "category_id": 50,
+        "keywords": [
+          "artist residency housing",
+          "live in artist residency",
+          "residential music residency",
+          "artist residency application",
+          "creative retreat lodging",
+          "arts fellowship housing",
+          "residency accommodation program",
+          "composer residency lodging"
+        ],
         "locality": "Worcester"
       },
       {
-        "id": 60,
-        "keyword": "independent musician budgeting",
+        "category_id": 51,
+        "keywords": [
+          "passenger van rental",
+          "touring band van rental",
+          "crew van rental",
+          "affordable passenger van",
+          "cargo van rental musicians",
+          "van hire touring artists",
+          "group vehicle rental",
+          "band tour vehicle rental"
+        ],
         "locality": "Brookline"
       },
       {
-        "id": 61,
-        "keyword": "established independent producer",
+        "category_id": 52,
+        "keywords": [
+          "shared band transport",
+          "tour van cost sharing",
+          "musician transportation collective",
+          "band equipment rideshare",
+          "tour vehicle sharing program",
+          "shared tour itinerary",
+          "tour fuel budget planning",
+          "music community transport resource"
+        ],
         "locality": "Newton"
       },
       {
-        "id": 62,
-        "keyword": "independent musician recording producer",
+        "category_id": 53,
+        "keywords": [
+          "professional tour driver",
+          "band tour chauffeur",
+          "relief driver service",
+          "touring crew transport",
+          "tour bus driver service",
+          "artist transportation company",
+          "tour driver public listing",
+          "licensed passenger transport"
+        ],
         "locality": "Lowell"
       },
       {
-        "id": 63,
-        "keyword": "band member mix engineer",
+        "category_id": 54,
+        "keywords": [
+          "band gear trailer rental",
+          "cargo trailer rental musicians",
+          "music equipment transportation",
+          "backline freight",
+          "instrument transport service",
+          "tour logistics equipment",
+          "secure gear transport",
+          "stage equipment delivery"
+        ],
         "locality": "Lynn"
       },
       {
-        "id": 64,
-        "keyword": "DIY recording collective",
+        "category_id": 55,
+        "keywords": [
+          "secured vehicle parking",
+          "overnight commercial van parking",
+          "gated parking facility",
+          "secure garage for touring vehicles",
+          "venue secure parking policy",
+          "insured vehicle storage",
+          "overnight parking facility",
+          "tour vehicle parking guidance"
+        ],
         "locality": "Pawtucket"
       },
       {
-        "id": 65,
-        "keyword": "lo-fi recording artist",
+        "category_id": 56,
+        "keywords": [
+          "ferry schedule route planning",
+          "tour drive time planning",
+          "venue load-in schedule",
+          "regional ferry travel",
+          "tour route logistics",
+          "transportation service alerts",
+          "concert venue access directions",
+          "touring route travel advisory"
+        ],
         "locality": "Malden"
       },
       {
-        "id": 66,
-        "keyword": "smartphone live event videographer",
+        "category_id": 57,
+        "keywords": [
+          "backline rental",
+          "guitar amp rental",
+          "drum kit rental",
+          "instrument rental",
+          "concert backline service",
+          "stage equipment hire",
+          "shared band equipment program",
+          "local music gear rental"
+        ],
         "locality": "Dedham"
       },
       {
-        "id": 67,
-        "keyword": "dive bar live bands",
+        "category_id": 58,
+        "keywords": [
+          "band show swap",
+          "DIY show exchange",
+          "local support act booking",
+          "tour date fill-in show",
+          "independent booking network",
+          "local band booking contact",
+          "regional gig exchange",
+          "touring band support slots"
+        ],
         "locality": "Salem MA"
       },
       {
-        "id": 68,
-        "keyword": "local jazz player",
+        "category_id": 59,
+        "keywords": [
+          "tour manager",
+          "venue production manager",
+          "load-in coordinator",
+          "stage manager",
+          "concert advance coordinator",
+          "tour production manager",
+          "artist liaison",
+          "show logistics coordinator"
+        ],
         "locality": "Taunton"
+      },
+      {
+        "category_id": 60,
+        "keywords": [
+          "tour budget planning",
+          "band performance fee guide",
+          "tour break even calculator",
+          "music business workshop",
+          "tour financing guidance",
+          "independent musician budgeting",
+          "concert revenue model",
+          "touring grant resources"
+        ],
+        "locality": "Somerville"
+      },
+      {
+        "category_id": 61,
+        "keywords": [
+          "established independent producer",
+          "independent album producer credits",
+          "local established producer",
+          "studio production discography",
+          "independent musician production mentor",
+          "record producer interview",
+          "artist producer portfolio",
+          "music production workshop"
+        ],
+        "locality": "Revere"
+      },
+      {
+        "category_id": 62,
+        "keywords": [
+          "musician producer",
+          "band member producer",
+          "artist producing bands",
+          "independent musician recording producer",
+          "producer musician collaborations",
+          "band recording credits",
+          "artist production studio",
+          "self producing musician"
+        ],
+        "locality": "Natick"
+      },
+      {
+        "category_id": 63,
+        "keywords": [
+          "band demo recording",
+          "musician demo producer",
+          "demo recording service",
+          "DIY band demo",
+          "independent demo engineer",
+          "artist recording side project",
+          "band member mix engineer",
+          "demo recording workshop"
+        ],
+        "locality": "Peabody"
+      },
+      {
+        "category_id": 64,
+        "keywords": [
+          "home recording studio",
+          "DIY recording collective",
+          "bedroom producer collective",
+          "community recording studio",
+          "home studio engineer",
+          "music recording cooperative",
+          "low cost recording studio",
+          "independent recording group"
+        ],
+        "locality": "Providence"
+      },
+      {
+        "category_id": 65,
+        "keywords": [
+          "four track recording",
+          "cassette four track recorder artist",
+          "analog tape producer",
+          "basement recording studio",
+          "lo-fi recording artist",
+          "tape recording workshop",
+          "DIY cassette label",
+          "analog recording collective"
+        ],
+        "locality": "Medford"
+      },
+      {
+        "category_id": 66,
+        "keywords": [
+          "phone camera artist",
+          "mobile phone photographer",
+          "smartphone concert photographer",
+          "phone camera journalist",
+          "mobile photojournalist",
+          "iPhone street photographer",
+          "mobile documentary filmmaker",
+          "smartphone live event videographer"
+        ],
+        "locality": "Watertown"
+      },
+      {
+        "category_id": 67,
+        "keywords": [
+          "neighborhood live music venue",
+          "local gig calendar",
+          "dive bar live bands",
+          "coffeehouse music venue",
+          "independent club concert calendar",
+          "small venue live performance",
+          "pub live music listing",
+          "community music stage"
+        ],
+        "locality": "Haverhill"
+      },
+      {
+        "category_id": 68,
+        "keywords": [
+          "local bar band",
+          "working club musician",
+          "resident live band",
+          "weekly gig musician",
+          "local cover band",
+          "local jazz player",
+          "pub acoustic musician",
+          "regional live performer"
+        ],
+        "locality": "Brockton"
       }
     ],
     "venue_names_searched": 100,
@@ -404,7 +1154,7 @@
         "name": "Symphony Hall",
         "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-16-15:00",
         "source_type": "existing_calendar_record",
-        "state": "unresolved"
+        "state": "page_retrieved"
       },
       {
         "name": "Club Passim",
@@ -482,7 +1232,7 @@
         "name": "Warehouse XI",
         "url": "https://www.axs.com/events/1666903",
         "source_type": "existing_calendar_record",
-        "state": "page_retrieved"
+        "state": "unresolved"
       },
       {
         "name": "The Rockwell",
@@ -512,13 +1262,13 @@
         "name": "Royale",
         "url": "https://www.axs.com/events/1676076/portugal-the-man-in-the-mountain-in-the-cloud-tickets?skin=boweryboston",
         "source_type": "existing_calendar_record",
-        "state": "page_retrieved"
+        "state": "unresolved"
       },
       {
         "name": "Roadrunner",
         "url": "https://www.axs.com/events/1612796/something-in-the-way-fest-2027-tickets",
         "source_type": "existing_calendar_record",
-        "state": "page_retrieved"
+        "state": "unresolved"
       },
       {
         "name": "Jazz Urbane Cafe",
@@ -1000,6 +1750,8 @@
         "source_type": "listed_recurring_event",
         "state": "page_retrieved"
       }
-    ]
+    ],
+    "directory_endpoints_sampled": 15,
+    "directory_endpoints_retrievable": 13
   }
 }
