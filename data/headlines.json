@@ -1,6 +1,36 @@
 {
- "asof": "2026-12-25T13:32:00-05:00",
+ "asof": "2026-12-26T07:31:00-05:00",
  "items": [
+  {
+   "h": "Back Bay Chorale Sing-In on Bernstein's Chichester Psalms, Feb. 6",
+   "sum": "Back Bay Chorale invites the public to sing Leonard Bernstein's Chichester Psalms at Old South Church, 645 Boylston Street, on Saturday, February 6, 2027, at 3 p.m.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=back-bay-chorale-chichester-psalms-sing-in-2027",
+   "story": "back-bay-chorale-chichester-psalms-sing-in-2027",
+   "town": "Back Bay",
+   "date": "2026-12-26",
+   "rank": 8
+  },
+  {
+   "h": "Boston Children's Chorus Holds Dr. King Tribute at Symphony Hall, Jan. 18",
+   "sum": "The 24th annual Dr. Martin Luther King Jr. Tribute Concert, Beyond the Mountaintop, is Monday, January 18, 2027, at 4 p.m. in Symphony Hall, 301 Massachusetts Avenue.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-childrens-chorus-mlk-tribute-symphony-hall-2027",
+   "story": "boston-childrens-chorus-mlk-tribute-symphony-hall-2027",
+   "town": "Boston",
+   "date": "2026-12-26",
+   "rank": 6
+  },
+  {
+   "h": "Mexodus Runs at the A.R.T.'s Loeb Drama Center Through Jan. 10",
+   "sum": "A hip-hop musical about the southern route of the Underground Railroad plays Loeb Drama Center in Cambridge through January 10, 2027.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=mexodus-aart-loeb-drama-center-2027",
+   "story": "mexodus-aart-loeb-drama-center-2027",
+   "town": "Back Bay",
+   "date": "2026-12-26",
+   "rank": 4
+  },
   {
    "h": "Four Greater Boston artists win the ICA’s 2027 Foster Prize",
    "sum": "The Seaport museum will show work by Nelly Kate, Siyā Paz, Skooby Laposky and Vivian Tran beginning August 26, 2027.",
@@ -18,7 +48,7 @@
    "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
    "story": "boston-pops-holiday-pops-2026-symphony-hall",
    "town": "Boston",
-   "date": "2026-12-22",
+   "date": "2026-12-26",
    "rank": 2,
    "lead": true
   },

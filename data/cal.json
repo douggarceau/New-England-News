@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T18:32:00Z",
+ "asof": "2026-12-26T07:31:00-05:00",
  "events": [
   {
    "date": "2026-12-26",
@@ -1694,6 +1694,21 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-02-06",
+   "time": "3:00 PM",
+   "artists": "Back Bay Chorale: Resounding Together, Chichester Psalms Community Sing-In",
+   "venue": "Old South Church",
+   "hood": "Back Bay",
+   "genre": "community",
+   "price": "No charge; registration requested",
+   "ages": "",
+   "url": "https://bbcboston.org/current-season/resounding-together-chichester-psalms",
+   "src": "Back Bay Chorale",
+   "hours": "3:00 PM",
+   "address": "645 Boylston Street, Boston, MA",
+   "blurb": "Community sing-in on Leonard Bernstein's Chichester Psalms. Singers bring their own score."
   },
   {
    "date": "2027-02-06",
