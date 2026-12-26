@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-25",
+  "last_verified": "2026-12-26",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -144,6 +144,28 @@
       "timezone": "America/New_York"
     },
     {
+      "id": "bon-jovi-gillette-2027",
+      "event_name": "Bon Jovi: Forever Tour",
+      "event_type": "Concert",
+      "venue": "Gillette Stadium",
+      "actual_city_state": "Foxborough, MA",
+      "event_start": "2027-07-28T18:30:00",
+      "event_end": null,
+      "official_event_url": "https://www.gillettestadium.com/events/bon-jovi-forever-tour/",
+      "primary_ticket_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-foxborough-massachusetts-07-28-2027/event/01006550A128B0D0",
+      "ticket_status": "General sale opened; check primary inventory",
+      "general_on_sale_start": "2026-10-30T10:00:00",
+      "presale_start": "2026-10-28T08:00:00",
+      "presale_end": "2026-10-29T22:00:00",
+      "source_urls": [
+        "https://www.gillettestadium.com/events/bon-jovi-forever-tour/",
+        "https://www.ticketmaster.com/bon-jovi-forever-tour-foxborough-massachusetts-07-28-2027/event/01006550A128B0D0"
+      ],
+      "verified_at": "2026-12-26",
+      "timezone": "America/New_York",
+      "notes": "Presale times shown are for the official Bon Jovi Fan Club. The artist presale opened at 10 AM on Oct. 28."
+    },
+    {
       "id": "fob27",
       "event_name": "Fall Out Boy",
       "event_type": "Concert",
@@ -238,6 +260,32 @@
         "2027-08-28"
       ],
       "timezone": "America/New_York"
+    },
+    {
+      "id": "u2-gillette-2027",
+      "event_name": "U2: The Greatest Show on Earth World Tour",
+      "event_type": "Concert",
+      "venue": "Gillette Stadium",
+      "actual_city_state": "Foxborough, MA",
+      "event_start": "2027-09-14T19:30:00",
+      "event_end": null,
+      "official_event_url": "https://www.gillettestadium.com/events/u2-the-greatest-show-on-earth-world-tour-2/",
+      "primary_ticket_url": null,
+      "ticket_status": "Venue lists tickets; confirm inventory by date",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.gillettestadium.com/events/u2-the-greatest-show-on-earth-world-tour-2/",
+        "https://www.ticketmaster.com/u2-the-greatest-show-on-earth-foxborough-massachusetts-09-17-2027/event/0100657CF0F165AE"
+      ],
+      "verified_at": "2026-12-26",
+      "timezone": "America/New_York",
+      "performance_dates": [
+        "2027-09-14",
+        "2027-09-17"
+      ],
+      "notes": "Both shows start at 7:30 PM. The venue direct purchase link verified here was for September 17; visit the venue for date-specific purchases."
     },
     {
       "id": "tattoo27",
