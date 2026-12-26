@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26T07:31:00-05:00",
+ "asof": "2026-12-26T13:45:00-05:00",
  "items": [
   {
    "h": "Back Bay Chorale Sing-In on Bernstein's Chichester Psalms, Feb. 6",
@@ -170,6 +170,16 @@
    "story": "handel-and-haydn-kiss-and-tell-world-premiere-2027",
    "town": "Boston",
    "date": "2026-12-25",
+   "rank": 5
+  },
+  {
+   "h": "A Pilgrim's Solace brings Sophie Michaux and Tiny Glass Tavern to three Greater Boston churches in January",
+   "sum": "Concerts are set for January 15 to 17, 2027, in Cambridge, Weston and Beverly Farms.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=a-pilgrims-solace-tiny-glass-tavern-jan-2027",
+   "story": "a-pilgrims-solace-tiny-glass-tavern-jan-2027",
+   "town": "Cambridge",
+   "date": "2026-12-26",
    "rank": 5
   }
  ]
