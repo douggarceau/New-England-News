@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26T07:31:00-05:00",
+ "asof": "2026-12-26T13:55:38Z",
  "events": [
   {
    "date": "2026-12-26",
@@ -671,6 +671,44 @@
    "blurb": ""
   },
   {
+   "date": "2027-01-09",
+   "time": "3:00 PM",
+   "artists": "A Far Cry: Coming to Boston: From Haiti",
+   "venue": "St. John’s Episcopal Church",
+   "hood": "Jamaica Plain, Boston",
+   "genre": "live",
+   "price": "See organizer ticket page",
+   "ages": "",
+   "url": "https://www.afarcry.org/all-concerts/boston-haiti-jp",
+   "src": "A Far Cry",
+   "hours": "3:00–5:00 PM",
+   "address": "1 Roanoke Avenue, Jamaica Plain, Boston, MA",
+   "blurb": "Chamber music curated by Francesca McNeeley, with Haitian storyteller Charlot Lucien.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.afarcry.org/all-concerts/boston-haiti-jp",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "3:00 PM",
+   "artists": "A Far Cry: Coming to Boston: From Haiti",
+   "venue": "First Church Cambridge",
+   "hood": "Cambridge",
+   "genre": "live",
+   "price": "See organizer ticket page",
+   "ages": "",
+   "url": "https://www.afarcry.org/all-concerts/boston-haiti-cambridge",
+   "src": "A Far Cry",
+   "hours": "3:00–5:00 PM",
+   "address": "11 Garden Street, Cambridge, MA",
+   "blurb": "Cambridge performance of the same program, with Francesca McNeeley and Charlot Lucien.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.afarcry.org/all-concerts/boston-haiti-cambridge",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
    "date": "2027-01-12",
    "time": "7:30 PM",
    "artists": "Hold On To Your Butts",
@@ -1228,6 +1266,25 @@
    "blurb": ""
   },
   {
+   "date": "2027-01-24",
+   "time": "1:30 PM",
+   "artists": "Ava Pakiam and Cole Anderson",
+   "venue": "Isabella Stewart Gardner Museum · Calderwood Hall",
+   "hood": "Fenway, Boston",
+   "genre": "live",
+   "price": "Check museum ticket page",
+   "ages": "",
+   "url": "https://www.gardnermuseum.org/calendar/ava-pakiam-violin",
+   "src": "Isabella Stewart Gardner Museum",
+   "hours": "1:30–3:30 PM",
+   "address": "25 Evans Way, Boston, MA",
+   "blurb": "Violin and piano open the Gardner’s winter and spring concert series.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.gardnermuseum.org/calendar/ava-pakiam-violin",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
    "date": "2027-01-26",
    "time": "8:00 PM",
    "artists": "Boston Speakers Series–Andrew Ross Sorkin",
@@ -1484,6 +1541,25 @@
    "hours": "",
    "address": "301 Massachusetts Ave, Boston, MA 02115",
    "blurb": "Sung in Russian with English supertitles. Andris Nelsons conducts; presented by the BSO with BLO."
+  },
+  {
+   "date": "2027-01-31",
+   "time": "1:30 PM",
+   "artists": "Claremont Trio",
+   "venue": "Isabella Stewart Gardner Museum · Calderwood Hall",
+   "hood": "Fenway, Boston",
+   "genre": "live",
+   "price": "Sold out as of Dec. 26",
+   "ages": "",
+   "url": "https://www.gardnermuseum.org/calendar/claremont-trio-0",
+   "src": "Isabella Stewart Gardner Museum",
+   "hours": "",
+   "address": "25 Evans Way, Boston, MA",
+   "blurb": "The gallery lists this performance as sold out.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.gardnermuseum.org/calendar/claremont-trio-0",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
   },
   {
    "date": "2027-02-02",
@@ -4548,6 +4624,25 @@
    "blurb": ""
   },
   {
+   "date": "2027-07-28",
+   "time": "6:30 PM",
+   "artists": "Bon Jovi: Forever Tour",
+   "venue": "Gillette Stadium",
+   "hood": "Foxborough",
+   "genre": "live",
+   "price": "",
+   "ages": "",
+   "url": "https://www.gillettestadium.com/events/bon-jovi-forever-tour/",
+   "src": "Gillette Stadium and Ticketmaster",
+   "hours": "",
+   "address": "1 Patriot Place, Foxborough, MA",
+   "blurb": "Gillette lists a 6:30 PM start. See Ticketmaster for current primary inventory.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.gillettestadium.com/events/bon-jovi-forever-tour/",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
    "date": "2027-08-15",
    "time": "7:00 PM",
    "artists": "Sienna Spiro: My House Tour (Extended)",
@@ -4583,6 +4678,25 @@
    "end": "2028-01-23"
   },
   {
+   "date": "2027-09-14",
+   "time": "7:30 PM",
+   "artists": "U2: The Greatest Show on Earth World Tour",
+   "venue": "Gillette Stadium",
+   "hood": "Foxborough",
+   "genre": "live",
+   "price": "",
+   "ages": "",
+   "url": "https://www.gillettestadium.com/events/u2-the-greatest-show-on-earth-world-tour-2/",
+   "src": "Gillette Stadium",
+   "hours": "",
+   "address": "1 Patriot Place, Foxborough, MA",
+   "blurb": "U2 with Stephen Wilson Jr. See the stadium for date-specific ticket information.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.gillettestadium.com/events/u2-the-greatest-show-on-earth-world-tour-2/",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
    "date": "2027-09-17",
    "end": "2027-09-19",
    "time": "4:00 PM",
@@ -4601,6 +4715,25 @@
    "last_verified_at": "2026-12-20",
    "source_url": "https://bostontattooconvention.com/schedule-of-events/",
    "event_type": "convention"
+  },
+  {
+   "date": "2027-09-17",
+   "time": "7:30 PM",
+   "artists": "U2: The Greatest Show on Earth World Tour",
+   "venue": "Gillette Stadium",
+   "hood": "Foxborough",
+   "genre": "live",
+   "price": "",
+   "ages": "",
+   "url": "https://www.gillettestadium.com/events/u2-the-greatest-show-on-earth-world-tour-2/",
+   "src": "Gillette Stadium",
+   "hours": "",
+   "address": "1 Patriot Place, Foxborough, MA",
+   "blurb": "U2 with Stephen Wilson Jr. See the stadium for date-specific ticket information.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.gillettestadium.com/events/u2-the-greatest-show-on-earth-world-tour-2/",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
   },
   {
    "date": "2027-12-03",
