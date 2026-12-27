@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1224-allston-shooting",
+   "date": "2026-12-24",
+   "kind": "Shooting",
+   "area": "Allston",
+   "dept": "POLICE",
+   "headline": "Person shot near Commonwealth Avenue in Allston on Christmas Eve walks into Brighton hospital",
+   "body": [
+    "Boston police are investigating a shooting in Allston on Christmas Eve after a person with a gunshot wound walked into Boston Medical Center-Brighton on Cambridge Street shortly after 10 p.m. Thursday, Dec. 24, Boston 25 News reported. Preliminary information from police places the shooting near 1202 Commonwealth Avenue.",
+    "Police described the injuries as not life-threatening, according to the report. No arrest had been reported, and police have not released a description of a suspect. The shooting remains under investigation."
+   ],
+   "sources": [
+    [
+     "Boston 25 News, Dec. 24, 2026",
+     "https://www.boston25news.com/news/local/police-investigating-shooting-allston/HD43NS2WUVB4XCFCEDDGE4DYGE/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1224-traveler-st-arraignment",
    "date": "2026-12-24",
@@ -1079,6 +1103,25 @@
    "next": "Arraignment, Dorchester District Court",
    "sources": [
     "https://police.boston.gov/2026/12/24/officers-arrest-three-and-recover-four-firearms-in-dorchester/"
+   ]
+  },
+  {
+   "id": "bos-allston-comm-ave-shooting",
+   "title": "Shooting near 1202 Commonwealth Avenue, Allston (Dec. 24)",
+   "area": "Allston",
+   "opened": "2026-12-27",
+   "storyIds": [
+    "bos-1224-allston-shooting"
+   ],
+   "status": "open: no arrest reported",
+   "watch": [
+    "arrest",
+    "charges",
+    "Boston police statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.boston25news.com/news/local/police-investigating-shooting-allston/HD43NS2WUVB4XCFCEDDGE4DYGE/"
    ]
   }
  ]
