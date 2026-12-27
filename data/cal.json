@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-27T07:35:00-05:00",
+ "asof": "2026-12-27T13:32:00-05:00",
  "events": [
   {
    "date": "2026-12-03",
@@ -20,21 +20,6 @@
    "last_verified_at": "2026-12-27",
    "source_url": "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
    "timezone": "America/New_York"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "1:00 PM",
-   "artists": "Midwinter Revels: American Crossroads",
-   "venue": "Sanders Theatre, Harvard University",
-   "hood": "Cambridge",
-   "genre": "theater",
-   "price": "See Harvard Box Office for tiered prices",
-   "ages": "",
-   "url": "https://revels.org/event/midwinter/",
-   "src": "Revels",
-   "hours": "",
-   "address": "45 Quincy Street, Cambridge, MA",
-   "blurb": "A Solstice Celebration. Songs, dances and stories from cultures around the world."
   },
   {
    "date": "2026-12-27",
