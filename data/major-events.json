@@ -26,6 +26,29 @@
       "timezone": "America/New_York"
     },
     {
+      "id": "pax-east-boston-2027",
+      "event_name": "PAX East",
+      "event_type": "Convention",
+      "venue": "Boston Convention and Exhibition Center",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-04-22T10:00:00",
+      "event_end": "2027-04-25T18:00:00",
+      "official_event_url": "https://east.paxsite.com/en-us.html",
+      "primary_ticket_url": "https://east.paxsite.com/en-us/registration.html",
+      "ticket_status": "On sale via organizer",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://east.paxsite.com/en-us.html",
+        "https://east.paxsite.com/en-us/registration.html",
+        "https://east.paxsite.com/en-us/exhibit-at-pax/exhibitor-manual.html"
+      ],
+      "verified_at": "2026-12-27",
+      "timezone": "America/New_York",
+      "notes": "The public expo hall runs 10 AM–6 PM daily. Early-bird badge prices end January 13 at 11:59 PM ET. The organizer does not give an original sale opening time."
+    },
+    {
       "id": "judas-priest27",
       "event_name": "Judas Priest: Only The Strong Survive Tour",
       "event_type": "Concert",
