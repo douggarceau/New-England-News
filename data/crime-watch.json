@@ -1,7 +1,35 @@
 {
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-1228-merrimac-murder-arraignment",
+   "date": "2026-12-28",
+   "kind": "Homicide",
+   "area": "Merrimac",
+   "dept": "POLICE",
+   "headline": "New Hampshire man charged with murder in Christmas Eve killing of 89-year-old Merrimac woman pleads not guilty, collapses in court",
+   "body": [
+    "A 59-year-old Laconia, N.H., man charged with murder in the death of an 89-year-old woman in her Merrimac home pleaded not guilty Monday, Dec. 28, in Newburyport District Court, Boston 25 News reported. According to the Essex County District Attorney’s Office, Merrimac police received a 911 call on Thursday, Dec. 24, reporting a breaking and entering at a home on Woodland Street, and officers found the woman dead of an apparent homicide. Thomas J. Straw was identified as a person of interest, taken into custody on an outstanding New Hampshire warrant and later charged with murder.",
+    "At his arraignment, Straw pleaded not guilty to murder and to being a fugitive from justice, then collapsed in front of the judge, the station reported. His attorney said he was taken to a hospital for evaluation, and the rest of the arraignment did not go forward Monday; no new court date was reported. Authorities have not said what led to the killing. Straw is presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston 25 News, Dec. 28, 2026",
+     "https://www.boston25news.com/news/local/man-charged-connection-murder-89-year-old-merrimac-collapses-during-arraignment/W7JAUQXEPNBMHBIZX6IPWG6A6Y/"
+    ],
+    [
+     "Boston 25 News, Dec. 27, 2026",
+     "https://www.boston25news.com/news/local/man-charged-with-murder-after-89-year-old-found-dead-inside-merrimac-home-officials-say/YNVF5WQTF5DOZL2SUYDHQTWBAU/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the word POLICE",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1224-allston-shooting",
    "date": "2026-12-24",
@@ -600,6 +628,14 @@
  ],
  "headlines": [
   {
+   "date": "2026-12-27",
+   "headline": "Woman, 22, hospitalized with possible gunshot wound after early-morning crash near Pleasant Street in Brockton; no suspects",
+   "url": "https://www.wcvb.com/article/police-investigating-brockton-crash-shooting-that-left-woman-injured/74798316",
+   "area": "Brockton",
+   "source": "WCVB",
+   "kind": "shooting"
+  },
+  {
    "date": "2026-12-15",
    "headline": "Men stabbed at Chauncy Street entrance to Downtown Crossing station; attacker sought",
    "url": "https://www.universalhub.com/crime/2026/men-stabbed-downtown-crossing-subway-entrance",
@@ -1122,6 +1158,27 @@
    "next": "",
    "sources": [
     "https://www.boston25news.com/news/local/police-investigating-shooting-allston/HD43NS2WUVB4XCFCEDDGE4DYGE/"
+   ]
+  },
+  {
+   "id": "bos-merrimac-homicide",
+   "title": "Killing of an 89-year-old woman in her Merrimac home (Dec. 24)",
+   "area": "Merrimac",
+   "opened": "2026-12-28",
+   "storyIds": [
+    "bos-1228-merrimac-murder-arraignment"
+   ],
+   "status": "open: accused pleaded not guilty Dec. 28; arraignment interrupted when he collapsed",
+   "watch": [
+    "resumed arraignment",
+    "bail ruling",
+    "indictment",
+    "Essex County DA statements"
+   ],
+   "next": "Resumed arraignment, Newburyport District Court (date not reported)",
+   "sources": [
+    "https://www.boston25news.com/news/local/man-charged-with-murder-after-89-year-old-found-dead-inside-merrimac-home-officials-say/YNVF5WQTF5DOZL2SUYDHQTWBAU/",
+    "https://www.boston25news.com/news/local/man-charged-connection-murder-89-year-old-merrimac-collapses-during-arraignment/W7JAUQXEPNBMHBIZX6IPWG6A6Y/"
    ]
   }
  ]
