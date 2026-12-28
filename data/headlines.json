@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-28T07:50:00-05:00",
+ "asof": "2026-12-28T13:45:00-05:00",
  "items": [
   {
    "h": "Back Bay Chorale Sing-In on Bernstein's Chichester Psalms, Feb. 6",
@@ -171,6 +171,16 @@
    "story": "a-pilgrims-solace-tiny-glass-tavern-jan-2027",
    "town": "Cambridge",
    "date": "2026-12-26",
+   "rank": 5
+  },
+  {
+   "h": "BSO's Stravinsky Ballets run Feb. 18 to 27 at Symphony Hall",
+   "sum": "Three Stravinsky ballet scores over two weekends, with Andris Nelsons conducting Petrushka and The Firebird",
+   "outlet": "Boston Symphony Orchestra",
+   "url": "https://www.bso.org/events/stravinsky-ballets",
+   "story": "bso-stravinsky-ballets-symphony-hall-feb-2027",
+   "town": "Back Bay",
+   "date": "2026-12-28",
    "rank": 5
   }
  ]
