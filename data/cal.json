@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-28T07:50:00-05:00",
+ "asof": "2026-12-28T13:48:30.239Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -4544,6 +4544,25 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-07-17",
+   "time": "11:30 AM",
+   "artists": "Levitate Music & Arts Festival",
+   "venue": "Marshfield Fairgrounds",
+   "hood": "Marshfield",
+   "genre": "festival",
+   "price": "Holiday presale via Front Gate Tickets",
+   "ages": "",
+   "url": "https://levitatemusicfestival.com/tickets",
+   "src": "Levitate Music & Arts Festival",
+   "address": "140 Main St., Marshfield, MA",
+   "blurb": "The July 17–18 festival returns to the Marshfield Fairgrounds. The primary seller shows first-day doors at 11:30 a.m.",
+   "end": "2027-07-18",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-28",
+   "source_url": "https://levitatemusicfestival.com/tickets",
+   "timezone": "America/New_York"
   },
   {
    "date": "2027-07-24",
