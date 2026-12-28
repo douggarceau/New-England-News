@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-26",
+  "last_verified": "2026-12-28",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -123,6 +123,28 @@
         "2027-06-26"
       ],
       "timezone": "America/New_York"
+    },
+    {
+      "id": "levitate-music-arts-festival-2027",
+      "event_name": "Levitate Music & Arts Festival",
+      "event_type": "Festival",
+      "venue": "Marshfield Fairgrounds",
+      "actual_city_state": "Marshfield, MA",
+      "event_start": "2027-07-17T11:30:00",
+      "event_end": "2027-07-18",
+      "official_event_url": "https://levitatemusicfestival.com/tickets",
+      "primary_ticket_url": "https://levitatemusicfestival.frontgatetickets.com/",
+      "ticket_status": "Holiday presale available from the primary seller",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://levitatemusicfestival.com/tickets",
+        "https://levitatemusicfestival.frontgatetickets.com/"
+      ],
+      "verified_at": "2026-12-28",
+      "timezone": "America/New_York",
+      "notes": "Time is first-day doors. The exact presale opening time, general on-sale time and final closing time remain unconfirmed."
     },
     {
       "id": "lowell27",
