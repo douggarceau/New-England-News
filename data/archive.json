@@ -5232,5 +5232,51 @@
    "harrison avenue boston",
    "local makers market boston"
   ]
+ },
+ {
+  "slug": "muppet-christmas-carol-boston-pops-symphony-hall-2026",
+  "topic": "family",
+  "date": "2026-12-15",
+  "until": "2026-12-28",
+  "minutes": 1,
+  "title": "The Muppet Christmas Carol in Concert at Symphony Hall, Dec. 27 and 28",
+  "dek": "The Boston Pops accompany a screening of the 1992 film at 2:00 PM on December 27 and 28 at Symphony Hall in Back Bay.",
+  "body": [
+   "Disney's The Muppet Christmas Carol in Concert brings the 1992 film to Symphony Hall, 301 Massachusetts Avenue, with the Boston Pops performing the score live under conductor Lawrence Loh. The Boston Symphony Orchestra's event page describes the production as a screening of the film with the orchestra playing live. The score is by Miles Goodman, and the songs are by Paul Williams.",
+   "The story is Charles Dickens' holiday tale, told by the Muppets. The BSO page describes it this way: \"The Muppets perform Charles Dickens' classic holiday tale, with Kermit the Frog playing Bob Cratchit.\"",
+   "## Performances and tickets",
+   "The Boston Pops play two performances, on Sunday, December 27, at 2:00 PM, and Monday, December 28, at 2:00 PM. The BSO page gives no doors time, price range or age policy. Ticket pages are listed for each date on secure.bso.org. The page also carries a presale note with an unfilled date, so the on-sale status should be confirmed on bso.org before purchase."
+  ],
+  "sources": [
+   {
+    "outlet": "Boston Symphony Orchestra",
+    "title": "Disney's The Muppet Christmas Carol in Concert",
+    "date": "2026-12-15",
+    "url": "https://www.bso.org/events/disneys-the-muppet-christmas-carol-in-concert"
+   }
+  ]
+ },
+ {
+  "slug": "midwinter-revels-american-crossroads-sanders-2026",
+  "topic": "stage",
+  "date": "2026-12-09",
+  "until": "2026-12-28",
+  "minutes": 1,
+  "title": "Midwinter Revels: American Crossroads at Sanders Theatre",
+  "dek": "A preview opens Friday, December 11, at 7:00 PM, and performances at Harvard's Sanders Theatre run through Monday, December 28.",
+  "body": [
+   "Midwinter Revels returns to Sanders Theatre in Memorial Hall at Harvard University this December with a production titled American Crossroads. The program is subtitled A Solstice Celebration and is built from songs, dances and stories from cultures around the world. A preview opens Friday, December 11, at 7:00 PM, and performances continue through Monday, December 28.",
+   "The production draws on 19th-century songs and stories from the Great Plains and on touchstones of the American frontier. The company describes its subject as \"the American story 250 years in the making.\" A Cultural Day on Sunday, December 13, has shows at 1:00 PM and 6:00 PM. The Winter Solstice performance is Monday, December 21, at 7:00 PM. A Family Day on Saturday, December 26, has shows at 2:00 PM and 7:00 PM.",
+   "The creative team includes Jeffrey Binder as director, Elijah Botkin as music director, Andy Taylor as choreographer and Chris Newell as script historian. Jake Blount leads the band as fiddler. David Coffin serves as master of ceremonies, Regie Gibson plays the station master, and the Boston United Chinese Dance Troupe is a featured ensemble.",
+   "Tickets are sold through the Harvard Box Office at boxoffice.harvard.edu and are priced in tiers. A discount program, 35 Under 35, offers tickets at $35 each. Parking at no charge requires advance registration. A virtual encore pass is listed at $35 per ticket and can be viewed from Tuesday, December 29, at 12:00 PM ET through Sunday, January 10, 2027, at 11:59 PM ET."
+  ],
+  "sources": [
+   {
+    "outlet": "Revels",
+    "title": "Midwinter Revels: American Crossroads",
+    "date": "2026-12-09",
+    "url": "https://revels.org/event/midwinter/"
+   }
+  ]
  }
 ]
