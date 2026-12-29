@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-28",
+  "last_verified": "2026-12-29",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -165,6 +165,28 @@
       ],
       "verified_at": "2026-12-16",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "leon-bridges-mgm-boston-2027",
+      "event_name": "Leon Bridges Presents: The Happiness Anytime Tour",
+      "event_type": "Concert",
+      "venue": "MGM Music Hall at Fenway",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-07-24T20:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.livenation.com/event/vv177Z_KGkIKdRri/leon-bridges-presents-the-happiness-anytime-tour",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/0100653A130EF7AC",
+      "ticket_status": "Public ticket link available through Live Nation and Ticketmaster",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.livenation.com/event/vv177Z_KGkIKdRri/leon-bridges-presents-the-happiness-anytime-tour",
+        "https://www.ticketmaster.com/event/0100653A130EF7AC"
+      ],
+      "verified_at": "2026-12-29",
+      "timezone": "America/New_York",
+      "notes": "Presale and general on-sale launch times were not confirmed. Venue upgrades are separate from admission."
     },
     {
       "id": "foo27",
