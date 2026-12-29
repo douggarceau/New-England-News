@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29T07:40:00-05:00",
+ "asof": "2026-12-29T13:46:34.063Z",
  "events": [
   {
    "date": "2026-12-29",
@@ -221,7 +221,7 @@
    "venue": "Crowne Plaza Woburn",
    "hood": "Woburn",
    "genre": "record show",
-   "price": "$5 standard; early admission listed separately",
+   "price": "$5; 9 a.m. early entry $10; cash only",
    "ages": "All ages",
    "url": "https://www.bostonvinylrecordshows.com/",
    "src": "Boston MA Vinyl Record Shows",
@@ -229,8 +229,9 @@
    "address": "15 Middlesex Canal Park Rd, Woburn, MA",
    "blurb": "One-day show with 60 tables of new and used vinyl, CDs and other music media.",
    "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-22",
-   "source_url": "https://www.bostonvinylrecordshows.com/"
+   "last_verified_at": "2026-12-29",
+   "source_url": "https://www.bostonvinylrecordshows.com/",
+   "timezone": "America/New_York"
   },
   {
    "date": "2027-01-03",
@@ -1957,6 +1958,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-02-12",
+   "time": "5:30 PM",
+   "artists": "sweat variant gallery performance",
+   "venue": "Institute of Contemporary Art/Boston",
+   "hood": "Seaport",
+   "genre": "art",
+   "price": "See ICA for museum admission",
+   "ages": "",
+   "url": "https://www.icaboston.org/exhibitions/sweat-variant-luminous-and-indiscreet/",
+   "src": "Institute of Contemporary Art/Boston",
+   "address": "25 Harbor Shore Drive, Boston, MA",
+   "blurb": "Boston-area dancers activate the installation my tongue is a blade in the Fotene Demoulas Gallery. The performance lasts three hours.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-29",
+   "source_url": "https://www.icaboston.org/exhibitions/sweat-variant-luminous-and-indiscreet/",
+   "timezone": "America/New_York"
   },
   {
    "date": "2027-02-13",
@@ -4526,13 +4545,17 @@
    "venue": "MGM Music Hall at Fenway",
    "hood": "Fenway",
    "genre": "live",
-   "price": "",
+   "price": "See primary seller",
    "ages": "",
    "url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-boston-massachusetts-07-24-2027/event/0100653A130EF7AC",
-   "src": "",
+   "src": "Live Nation",
    "hours": "",
-   "address": "",
-   "blurb": ""
+   "address": "2 Lansdowne Street, Boston, MA",
+   "blurb": "Live Nation lists Leon Bridges at MGM Music Hall at Fenway.",
+   "source_url": "https://www.livenation.com/event/vv177Z_KGkIKdRri/leon-bridges-presents-the-happiness-anytime-tour",
+   "last_verified_at": "2026-12-29",
+   "verification_status": "primary_source_checked",
+   "timezone": "America/New_York"
   },
   {
    "date": "2027-07-28",
