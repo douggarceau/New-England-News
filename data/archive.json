@@ -1,5 +1,35 @@
 [
  {
+  "slug": "boston-pops-holiday-pops-2026-symphony-hall",
+  "topic": "music",
+  "date": "2026-12-27",
+  "until": "2026-12-29",
+  "title": "Boston Pops Holiday Pops Runs Through December 28 at Symphony Hall",
+  "dek": "Keith Lockhart leads the Boston Pops at Symphony Hall in Back Bay through December 28, with Kids' Matinees on December 23 and 24 and The Muppet Christmas Carol in Concert on December 27 and 28.",
+  "body": [
+   "The Boston Pops will give 41 Holiday Pops performances at Symphony Hall this season, led by Keith Lockhart, according to the season announcement on BroadwayWorld. WBUR's November 24 roundup of holiday productions also lists the Holiday Pops run at Symphony Hall from December 3 to 28.",
+   "The season listings name the Tanglewood Festival Chorus, the Metropolitan Chorale and the BSO x NEC Honors Children's Chorus among the performers. The Boston Symphony Orchestra's holiday schedule lists the Pops performance on December 21 at 7:30 PM.",
+   "Family programming continues through the season end. The remaining Kids' Matinees are scheduled at 11:00 AM on December 23 and 24. Disney's The Muppet Christmas Carol in Concert is set for 2:00 PM on December 27 and 28, and WBUR names Lawrence Loh as conductor for those performances.",
+   "Every attendee needs a ticket, the Boston Symphony Orchestra's page states, regardless of age. Tickets are sold at bso.org, by phone at 888-266-1200, and at the Symphony Hall Box Office. Symphony Hall is at 301 Massachusetts Avenue in Back Bay."
+  ],
+  "sources": [
+   {
+    "outlet": "BroadwayWorld",
+    "title": "Sutton Foster to Join Boston Pops for 2026 Holiday Pops Season",
+    "date": "2026-09-03",
+    "url": "https://www.broadwayworld.com/article/Sutton-Foster-to-Join-Boston-Pops-for-2026-Holiday-Pops-Season-20260903"
+   },
+   {
+    "outlet": "WBUR",
+    "title": "11 holiday productions to see this season",
+    "date": "2026-11-24",
+    "url": "https://www.wbur.org/news/2026/11/24/11-holiday-productions-to-see-this-season"
+   }
+  ],
+  "minutes": 1,
+  "lead": true
+ },
+ {
   "slug": "bso-haydn-creation-symphony-hall-2026",
   "topic": "music",
   "date": "2026-10-30",

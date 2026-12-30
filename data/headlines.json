@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29T13:37:50.993600-05:00",
+ "asof": "2026-12-30T07:40:00-05:00",
  "items": [
   {
    "h": "Back Bay Chorale Sing-In on Bernstein's Chichester Psalms, Feb. 6",
@@ -40,17 +40,6 @@
    "town": "Seaport",
    "date": "2026-12-24",
    "rank": 5
-  },
-  {
-   "h": "Boston Pops Holiday Pops runs through Dec. 28 at Symphony Hall",
-   "sum": "Keith Lockhart leads the Pops at Symphony Hall through December 28, with Kids' Matinees on December 23 and 24.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-pops-holiday-pops-2026-symphony-hall",
-   "story": "boston-pops-holiday-pops-2026-symphony-hall",
-   "town": "Boston",
-   "date": "2026-12-27",
-   "rank": 2,
-   "lead": true
   },
   {
    "h": "City Hall Galleries open winter exhibitions with artist reception",
@@ -94,13 +83,14 @@
   },
   {
    "h": "First Night Boston 2027 lineup: organ, jazz and brass on Dec. 31",
-   "sum": "Performances at Copley Square, the Boston Public Library, Old South Church and other sites, all listed as no charge.",
+   "sum": "Performances run from 10:00 a.m. to 11:10 p.m. on Thursday, December 31, at Copley Square, the Boston Public Library and Old South Church.",
    "outlet": "The Boston Rambler",
    "url": "?story=first-night-boston-2027-lineup-dec-31",
    "story": "first-night-boston-2027-lineup-dec-31",
    "town": "Boston",
-   "date": "2026-12-21",
-   "rank": 5
+   "date": "2026-12-30",
+   "rank": 2,
+   "lead": true
   },
   {
    "h": "Renoir and Love Opens at the MFA on February 28, 2027",
@@ -120,7 +110,8 @@
    "story": "boston-ballet-winter-experience-2027",
    "town": "Boston",
    "date": "2026-12-23",
-   "rank": 5
+   "rank": 2,
+   "box": true
   },
   {
    "h": "Boston Ballet's Spring Experience 2027 presents three Balanchine works in May",
@@ -161,6 +152,15 @@
    "town": "Back Bay",
    "date": "2026-12-28",
    "rank": 5
+  },
+  {
+   "h": "First Night 2027 live music set for Copley Square and Boston Public Library stages",
+   "sum": "The Boston Globe lists the First Night performers and showtimes for December 31, including the Boston Public Library and Old South Church.",
+   "outlet": "Boston Globe",
+   "url": "https://www.bostonglobe.com/2026/12/28/arts/first-night-live-music-2027/",
+   "town": "Boston",
+   "date": "2026-12-28",
+   "rank": 6
   }
  ]
 }
