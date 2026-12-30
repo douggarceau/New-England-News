@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-29",
+  "last_verified": "2026-12-30",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -273,6 +273,50 @@
       "verified_at": "2026-12-16",
       "notes": "Subject to final city licensing.",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "all-time-low-leader-bank-2027-08-07",
+      "event_name": "All Time Low presents So Wrong, It’s Right FOREVER",
+      "event_type": "Concert",
+      "venue": "Leader Bank Pavilion",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-08-07T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.livenation.com/event/vv1A8vPO_GAG8Mxp/all-time-low-presents-so-wrong-it-s-right-forever",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/010065819C437896",
+      "ticket_status": "Primary ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.livenation.com/event/vv1A8vPO_GAG8Mxp/all-time-low-presents-so-wrong-it-s-right-forever",
+        "https://www.ticketmaster.com/event/010065819C437896"
+      ],
+      "verified_at": "2026-12-30",
+      "timezone": "America/New_York",
+      "notes": "August 7 performance. Exact presale and general sale-opening times remain unconfirmed."
+    },
+    {
+      "id": "all-time-low-leader-bank-2027-08-08",
+      "event_name": "All Time Low presents So Wrong, It’s Right FOREVER",
+      "event_type": "Concert",
+      "venue": "Leader Bank Pavilion",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-08-08T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.livenation.com/event/vv1AvZkpvGkeBV5A7/all-time-low-presents-so-wrong-it-s-right-forever",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/01006581BAD0B144",
+      "ticket_status": "Primary ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.livenation.com/event/vv1AvZkpvGkeBV5A7/all-time-low-presents-so-wrong-it-s-right-forever",
+        "https://www.ticketmaster.com/event/01006581BAD0B144"
+      ],
+      "verified_at": "2026-12-30",
+      "timezone": "America/New_York",
+      "notes": "August 8 performance. Exact presale and general sale-opening times remain unconfirmed."
     },
     {
       "id": "oasis-gillette-2027",
