@@ -1168,14 +1168,13 @@
    "storyIds": [
     "bos-1228-merrimac-murder-arraignment"
    ],
-   "status": "open: accused pleaded not guilty Dec. 28; arraignment interrupted when he collapsed",
+   "status": "open: pleaded not guilty Dec. 28; held without bail",
    "watch": [
-    "resumed arraignment",
-    "bail ruling",
-    "indictment",
+    "grand jury indictment",
+    "Superior Court arraignment",
     "Essex County DA statements"
    ],
-   "next": "Resumed arraignment, Newburyport District Court (date not reported)",
+   "next": "Next court date Feb. 10, 2027, Newburyport District Court (CBS Boston, Dec. 28); prosecutors said they plan to seek a grand jury indictment on more serious charges",
    "sources": [
     "https://www.boston25news.com/news/local/man-charged-with-murder-after-89-year-old-found-dead-inside-merrimac-home-officials-say/YNVF5WQTF5DOZL2SUYDHQTWBAU/",
     "https://www.boston25news.com/news/local/man-charged-connection-murder-89-year-old-merrimac-collapses-during-arraignment/W7JAUQXEPNBMHBIZX6IPWG6A6Y/"
