@@ -22,7 +22,7 @@
         "https://www.mfa.org/event/open-house/mlk-day"
       ],
       "verification_date": "2026-12-25",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -52,7 +52,7 @@
         "https://www.mfa.org/event/open-house/mlk-day"
       ],
       "verification_date": "2026-12-25",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -87,7 +87,7 @@
         "https://www.afarcry.org/all-concerts/boston-haiti-jp"
       ],
       "verification_date": "2026-12-26",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -122,7 +122,7 @@
         "https://www.afarcry.org/all-concerts/boston-haiti-jp"
       ],
       "verification_date": "2026-12-26",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -159,7 +159,7 @@
         "https://www.afarcry.org/all-concerts/boston-haiti-cambridge"
       ],
       "verification_date": "2026-12-26",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -202,7 +202,7 @@
         "https://www.cambridgeart.org/caa-canal-photography-exhibit/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -241,7 +241,7 @@
         "https://www.cambridgeart.org/beyond-form/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -270,7 +270,7 @@
         "https://www.cambridgeart.org/beyond-form/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -302,7 +302,7 @@
         "https://www.cambridgeart.org/caa-canal-photography-exhibit/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -341,7 +341,7 @@
         "https://www.winteractive.org/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -374,7 +374,7 @@
         "https://sowa.massart.edu/exhibition/now-then-forever-curatorial-practices/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -416,7 +416,7 @@
         "https://sowa.massart.edu/exhibition/now-then-forever-curatorial-practices/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -454,7 +454,7 @@
         "https://levitatemusicfestival.frontgatetickets.com/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -494,25 +494,25 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://ethansbrossard.com/about",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://griffinmuseum.org/show/ethan-brossard-between-dusk-and-the-dawn/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://griffinmuseum.org/gallery-location/winchester/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "direct_access_unresolved"
         }
       ],
       "evidence": "The Griffin Museum lists a solo photography exhibition in Winchester. Location refers to the verified exhibition, and the photographer’s website confirms the practice."
@@ -535,20 +535,20 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.bostonvinylrecordshows.com/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://musicexpos.com/woburn/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         }
       ],
       "evidence": "Organizer documents its Woburn vinyl show and vendor information."
@@ -572,20 +572,20 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://griffinmuseum.org/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://griffinmuseum.org/show/ethan-brossard-between-dusk-and-the-dawn/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "direct_access_unresolved"
         }
       ],
       "evidence": "Museum's public program documents photography shows in Winchester."
@@ -608,35 +608,119 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.icaboston.org/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://www.icaboston.org/exhibitions/sweat-variant-luminous-and-indiscreet/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         }
       ],
       "evidence": "The ICA’s own exhibition page documents its Boston gallery program."
+    },
+    {
+      "canonical_id": "boston-ning-ding",
+      "public_professional_name": "Ning Ding",
+      "entity_type": "individual",
+      "hub": "boston",
+      "actual_city_state": "Waltham, MA",
+      "category_ids": [
+        1
+      ],
+      "official_urls": [
+        "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
+        "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
+        "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/"
+      ],
+      "evidence": "Cambridge Art Association lists Ding in Waltham and credits a photographic work in its current show. ND Awards credits the artist independently.",
+      "verification_date": "2026-12-30",
+      "last_checked_at": "2026-12-30",
+      "last_news_date": null,
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        }
+      ]
+    },
+    {
+      "canonical_id": "boston-leica-gallery",
+      "public_professional_name": "Leica Gallery Boston",
+      "entity_type": "organization",
+      "hub": "boston",
+      "actual_city_state": "Boston, MA",
+      "category_ids": [
+        1,
+        9,
+        67
+      ],
+      "official_urls": [
+        "https://leica-camera.com/en-US/leica-galleries/leica-gallery-boston",
+        "https://www.eventbrite.com/e/opening-reception-meeting-point-with-teresa-freitas-tickets-2006790460288",
+        "https://www.prnewswire.com/news-releases/leica-gallery-boston-presents-teresa-freitas-meeting-point-302967367.html"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://leica-camera.com/en-US/leica-galleries/leica-gallery-boston",
+        "https://www.eventbrite.com/e/opening-reception-meeting-point-with-teresa-freitas-tickets-2006790460288",
+        "https://www.prnewswire.com/news-releases/leica-gallery-boston-presents-teresa-freitas-meeting-point-302967367.html"
+      ],
+      "evidence": "The gallery lists its Boston address and published photography exhibit program.",
+      "verification_date": "2026-12-30",
+      "last_checked_at": "2026-12-30",
+      "last_news_date": null,
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_endpoints": [
+        {
+          "url": "https://leica-camera.com/en-US/leica-galleries/leica-gallery-boston",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://www.eventbrite.com/e/opening-reception-meeting-point-with-teresa-freitas-tickets-2006790460288",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/leica-gallery-boston-presents-teresa-freitas-meeting-point-302967367.html",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        }
+      ]
     }
   ],
-  "as_of": "2026-12-29",
-  "verified_source_individuals": 8,
-  "verified_source_organizations": 9,
+  "as_of": "2026-12-30",
+  "verified_source_individuals": 9,
+  "verified_source_organizations": 10,
   "last_discovery_run": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "version": "2026-12-16.7",
-    "search_mode": "72_grouped_exact_phrase_or_queries_plus_targeted_official_source_review",
+    "search_mode": "grouped_exact_phrase_or_queries_and_targeted_primary_sources",
     "category_keyword_locality_queries": [
       {
         "category_id": 1,
+        "locality": "Watertown",
         "keywords": [
           "event photographer",
           "live photographer",
@@ -646,11 +730,11 @@
           "cabaret photographer",
           "music photographer",
           "concert photographer"
-        ],
-        "locality": "Waltham"
+        ]
       },
       {
         "category_id": 1,
+        "locality": "Framingham",
         "keywords": [
           "performance photographer",
           "festival photographer",
@@ -660,11 +744,11 @@
           "indie music photographer",
           "live band photographer",
           "gig photographer"
-        ],
-        "locality": "Norwood"
+        ]
       },
       {
         "category_id": 1,
+        "locality": "Lawrence",
         "keywords": [
           "tour photographer",
           "backstage photographer",
@@ -674,11 +758,11 @@
           "event photojournalist",
           "street culture photographer",
           "nightlife photographer"
-        ],
-        "locality": "Lowell"
+        ]
       },
       {
         "category_id": 1,
+        "locality": "Beverly",
         "keywords": [
           "club photographer",
           "theater photographer",
@@ -688,21 +772,21 @@
           "roller derby photographer",
           "circus photographer",
           "sideshow photographer"
-        ],
-        "locality": "Salem MA"
+        ]
       },
       {
         "category_id": 1,
+        "locality": "Lynn",
         "keywords": [
           "car show photographer",
           "photography collective",
           "photography exhibition",
           "documentary photographer"
-        ],
-        "locality": "Peabody"
+        ]
       },
       {
         "category_id": 2,
+        "locality": "Haverhill",
         "keywords": [
           "alternative model",
           "pinup model",
@@ -712,11 +796,11 @@
           "runway model",
           "vintage model",
           "art model"
-        ],
-        "locality": "Lawrence"
+        ]
       },
       {
         "category_id": 3,
+        "locality": "Brockton",
         "keywords": [
           "local band",
           "solo musician",
@@ -726,11 +810,11 @@
           "metal band",
           "indie artist",
           "local singer songwriter"
-        ],
-        "locality": "Plymouth"
+        ]
       },
       {
         "category_id": 4,
+        "locality": "Cambridge",
         "keywords": [
           "live music videographer",
           "concert videographer",
@@ -740,11 +824,11 @@
           "event videographer",
           "live performance film",
           "short film collective"
-        ],
-        "locality": "Boston"
+        ]
       },
       {
         "category_id": 5,
+        "locality": "Chelsea",
         "keywords": [
           "independent podcast host",
           "music podcast",
@@ -754,11 +838,11 @@
           "band interview podcast",
           "community podcast",
           "podcast producer"
-        ],
-        "locality": "Everett"
+        ]
       },
       {
         "category_id": 6,
+        "locality": "Framingham",
         "keywords": [
           "music journalist",
           "music blogger",
@@ -768,11 +852,11 @@
           "independent music magazine",
           "culture editor",
           "music publication contributor"
-        ],
-        "locality": "Norwood"
+        ]
       },
       {
         "category_id": 7,
+        "locality": "Gloucester",
         "keywords": [
           "community radio host",
           "college radio presenter",
@@ -782,11 +866,11 @@
           "specialty music program",
           "radio interview host",
           "local broadcast producer"
-        ],
-        "locality": "Beverly"
+        ]
       },
       {
         "category_id": 8,
+        "locality": "Nashua",
         "keywords": [
           "live music club owner",
           "venue owner",
@@ -796,11 +880,11 @@
           "independent music venue manager",
           "bar music coordinator",
           "concert venue proprietor"
-        ],
-        "locality": "Worcester"
+        ]
       },
       {
         "category_id": 9,
+        "locality": "Quincy",
         "keywords": [
           "concert promoter",
           "event promoter",
@@ -810,11 +894,11 @@
           "burlesque event producer",
           "arts event organizer",
           "live music production company"
-        ],
-        "locality": "Brookline"
+        ]
       },
       {
         "category_id": 10,
+        "locality": "Dedham",
         "keywords": [
           "album cover designer",
           "record sleeve artist",
@@ -824,11 +908,11 @@
           "album art photographer",
           "independent visual artist",
           "music artwork designer"
-        ],
-        "locality": "Waltham"
+        ]
       },
       {
         "category_id": 11,
+        "locality": "Salem MA",
         "keywords": [
           "record producer",
           "independent music producer",
@@ -838,11 +922,11 @@
           "producer engineer",
           "music mixing producer",
           "local studio producer"
-        ],
-        "locality": "Lawrence"
+        ]
       },
       {
         "category_id": 12,
+        "locality": "Taunton",
         "keywords": [
           "recording studio owner",
           "audio engineer",
@@ -852,11 +936,11 @@
           "analog recording studio",
           "independent recording studio",
           "studio technician"
-        ],
-        "locality": "Plymouth"
+        ]
       },
       {
         "category_id": 13,
+        "locality": "Somerville",
         "keywords": [
           "independent record label",
           "DIY record label",
@@ -866,11 +950,11 @@
           "indie label founder",
           "record label owner",
           "cassette label"
-        ],
-        "locality": "Boston"
+        ]
       },
       {
         "category_id": 14,
+        "locality": "Revere",
         "keywords": [
           "artist manager",
           "band manager",
@@ -880,11 +964,11 @@
           "talent management",
           "artist development manager",
           "band representation"
-        ],
-        "locality": "Everett"
+        ]
       },
       {
         "category_id": 15,
+        "locality": "Natick",
         "keywords": [
           "live sound engineer",
           "front of house engineer",
@@ -894,11 +978,11 @@
           "stage technician",
           "production technician",
           "audio visual crew"
-        ],
-        "locality": "Norwood"
+        ]
       },
       {
         "category_id": 16,
+        "locality": "Peabody",
         "keywords": [
           "independent record store",
           "vinyl shop",
@@ -908,11 +992,11 @@
           "record store in-store events",
           "record store day participating store",
           "independent music retailer"
-        ],
-        "locality": "Beverly"
+        ]
       },
       {
         "category_id": 17,
+        "locality": "Providence",
         "keywords": [
           "vintage fashion designer",
           "retro clothing designer",
@@ -922,11 +1006,11 @@
           "pinup fashion",
           "independent fashion boutique",
           "costume stylist"
-        ],
-        "locality": "Worcester"
+        ]
       },
       {
         "category_id": 18,
+        "locality": "Medford",
         "keywords": [
           "burlesque performer",
           "cabaret performer",
@@ -936,11 +1020,11 @@
           "variety show performer",
           "burlesque producer",
           "cabaret show organizer"
-        ],
-        "locality": "Brookline"
+        ]
       },
       {
         "category_id": 19,
+        "locality": "Watertown",
         "keywords": [
           "local music historian",
           "music archivist",
@@ -950,11 +1034,11 @@
           "oral history music",
           "music museum curator",
           "local scene archivist"
-        ],
-        "locality": "Newton"
+        ]
       },
       {
         "category_id": 20,
+        "locality": "Haverhill",
         "keywords": [
           "local culture creator",
           "music content creator",
@@ -964,11 +1048,11 @@
           "independent arts influencer",
           "music community administrator",
           "public event community"
-        ],
-        "locality": "Lowell"
+        ]
       },
       {
         "category_id": 21,
+        "locality": "Brockton",
         "keywords": [
           "hot rod club",
           "classic car club",
@@ -978,11 +1062,11 @@
           "vintage car meet",
           "hot rod event promoter",
           "motor club president"
-        ],
-        "locality": "Lynn"
+        ]
       },
       {
         "category_id": 22,
+        "locality": "Cambridge",
         "keywords": [
           "custom car painter",
           "automotive pinstriper",
@@ -992,11 +1076,11 @@
           "motorcycle paint artist",
           "automotive graphics designer",
           "custom paint shop"
-        ],
-        "locality": "Pawtucket"
+        ]
       },
       {
         "category_id": 23,
+        "locality": "Newton",
         "keywords": [
           "tattoo artist",
           "tattoo studio",
@@ -1006,11 +1090,11 @@
           "traditional tattoo artist",
           "flash tattoo event",
           "independent tattoo shop"
-        ],
-        "locality": "Everett"
+        ]
       },
       {
         "category_id": 24,
+        "locality": "Lowell",
         "keywords": [
           "pinup hair stylist",
           "retro hair salon",
@@ -1020,11 +1104,11 @@
           "alternative makeup artist",
           "editorial makeup artist",
           "vintage beauty specialist"
-        ],
-        "locality": "Norwood"
+        ]
       },
       {
         "category_id": 25,
+        "locality": "Lynn",
         "keywords": [
           "burlesque costume designer",
           "cabaret costumer",
@@ -1034,11 +1118,11 @@
           "corsetry designer",
           "drag costume maker",
           "custom theatrical costume"
-        ],
-        "locality": "Beverly"
+        ]
       },
       {
         "category_id": 26,
+        "locality": "Pawtucket",
         "keywords": [
           "swing dance instructor",
           "rockabilly dance teacher",
@@ -1048,11 +1132,11 @@
           "balboa dance class",
           "rock and roll dance",
           "vintage dance studio"
-        ],
-        "locality": "Worcester"
+        ]
       },
       {
         "category_id": 27,
+        "locality": "Malden",
         "keywords": [
           "show emcee",
           "event host",
@@ -1062,11 +1146,11 @@
           "variety show host",
           "open mic host",
           "live event presenter"
-        ],
-        "locality": "Brookline"
+        ]
       },
       {
         "category_id": 28,
+        "locality": "Dedham",
         "keywords": [
           "nightclub bartender",
           "music venue bartender",
@@ -1076,11 +1160,11 @@
           "bartender competition",
           "bartender appreciation event",
           "hospitality industry event"
-        ],
-        "locality": "Newton"
+        ]
       },
       {
         "category_id": 29,
+        "locality": "Salem MA",
         "keywords": [
           "band merch designer",
           "screen printing studio",
@@ -1090,11 +1174,11 @@
           "merchandise artist",
           "patch maker",
           "music merchandise shop"
-        ],
-        "locality": "Lowell"
+        ]
       },
       {
         "category_id": 30,
+        "locality": "Taunton",
         "keywords": [
           "music street team",
           "grassroots music promoter",
@@ -1104,11 +1188,11 @@
           "show flyer distributor",
           "music volunteer group",
           "fan-run concert community"
-        ],
-        "locality": "Lynn"
+        ]
       },
       {
         "category_id": 31,
+        "locality": "Somerville",
         "keywords": [
           "DIY house show",
           "house concert organizer",
@@ -1118,11 +1202,11 @@
           "independent house venue",
           "acoustic house concert",
           "public house show announcement"
-        ],
-        "locality": "Pawtucket"
+        ]
       },
       {
         "category_id": 32,
+        "locality": "Revere",
         "keywords": [
           "all ages music venue",
           "all ages concert collective",
@@ -1132,11 +1216,11 @@
           "youth concert promoter",
           "all ages DIY space",
           "teen music showcase"
-        ],
-        "locality": "Malden"
+        ]
       },
       {
         "category_id": 33,
+        "locality": "Natick",
         "keywords": [
           "independent zine publisher",
           "punk zine",
@@ -1146,11 +1230,11 @@
           "DIY print publisher",
           "independent comic zine",
           "local zine collective"
-        ],
-        "locality": "Dedham"
+        ]
       },
       {
         "category_id": 34,
+        "locality": "Peabody",
         "keywords": [
           "concert poster artist",
           "show flyer designer",
@@ -1160,11 +1244,11 @@
           "music event illustrator",
           "poster exhibition",
           "concert poster collective"
-        ],
-        "locality": "Salem MA"
+        ]
       },
       {
         "category_id": 35,
+        "locality": "Providence",
         "keywords": [
           "live concert recording fan",
           "live music taper",
@@ -1174,11 +1258,11 @@
           "fan concert photographer",
           "live session archivist",
           "community music videographer"
-        ],
-        "locality": "Taunton"
+        ]
       },
       {
         "category_id": 36,
+        "locality": "Everett",
         "keywords": [
           "guitar luthier",
           "guitar repair shop",
@@ -1188,11 +1272,11 @@
           "guitar pedal repair",
           "guitar restoration",
           "independent instrument maker"
-        ],
-        "locality": "Brookline"
+        ]
       },
       {
         "category_id": 37,
+        "locality": "Norwood",
         "keywords": [
           "band rehearsal studio",
           "music practice room",
@@ -1202,11 +1286,11 @@
           "shared rehearsal collective",
           "music practice facility",
           "rehearsal room rental"
-        ],
-        "locality": "Newton"
+        ]
       },
       {
         "category_id": 38,
+        "locality": "Beverly",
         "keywords": [
           "roller derby league",
           "roller derby team",
@@ -1216,11 +1300,11 @@
           "roller skate club",
           "roller derby tournament",
           "roller derby volunteer organizer"
-        ],
-        "locality": "Lowell"
+        ]
       },
       {
         "category_id": 39,
+        "locality": "Worcester",
         "keywords": [
           "circus performer",
           "sideshow performer",
@@ -1230,11 +1314,11 @@
           "aerial arts troupe",
           "circus festival",
           "sideshow show producer"
-        ],
-        "locality": "Lynn"
+        ]
       },
       {
         "category_id": 40,
+        "locality": "Brookline",
         "keywords": [
           "band publicist",
           "music public relations",
@@ -1244,11 +1328,11 @@
           "concert press relations",
           "music media relations",
           "local artist promotion service"
-        ],
-        "locality": "Pawtucket"
+        ]
       },
       {
         "category_id": 41,
+        "locality": "Newton",
         "keywords": [
           "touring band hospitality network",
           "musician couch swap",
@@ -1258,11 +1342,11 @@
           "music community accommodation",
           "performer lodging network",
           "touring band overnight resources"
-        ],
-        "locality": "Malden"
+        ]
       },
       {
         "category_id": 42,
+        "locality": "Lowell",
         "keywords": [
           "house concert hospitality",
           "house concert network",
@@ -1272,11 +1356,11 @@
           "folk concert network",
           "traveling musician hosting",
           "public artist hospitality resource"
-        ],
-        "locality": "Dedham"
+        ]
       },
       {
         "category_id": 43,
+        "locality": "Lynn",
         "keywords": [
           "touring artist accommodation venue",
           "music venue artist lodging",
@@ -1286,11 +1370,11 @@
           "performer housing venue",
           "tour hospitality venue",
           "music retreat accommodation"
-        ],
-        "locality": "Salem MA"
+        ]
       },
       {
         "category_id": 44,
+        "locality": "Pawtucket",
         "keywords": [
           "short term group accommodation musicians",
           "vacation rental musician friendly policy",
@@ -1300,11 +1384,11 @@
           "short term rental group policy",
           "touring group lodging",
           "music festival group accommodation"
-        ],
-        "locality": "Taunton"
+        ]
       },
       {
         "category_id": 45,
+        "locality": "Malden",
         "keywords": [
           "hostel group room",
           "hostel private bunk room",
@@ -1314,11 +1398,11 @@
           "hostel dorm private booking",
           "budget accommodation group travelers",
           "hostel group booking policy"
-        ],
-        "locality": "Somerville"
+        ]
       },
       {
         "category_id": 46,
+        "locality": "Dedham",
         "keywords": [
           "artist live work space",
           "creative loft program",
@@ -1328,11 +1412,11 @@
           "affordable artist loft",
           "creative studio housing",
           "artist housing development"
-        ],
-        "locality": "Revere"
+        ]
       },
       {
         "category_id": 47,
+        "locality": "Salem MA",
         "keywords": [
           "artist housing cooperative",
           "creative housing co-op",
@@ -1342,11 +1426,11 @@
           "artist cooperative residency",
           "artist shared work live program",
           "cooperative studio housing"
-        ],
-        "locality": "Natick"
+        ]
       },
       {
         "category_id": 48,
+        "locality": "Taunton",
         "keywords": [
           "income restricted artist housing",
           "affordable arts housing",
@@ -1356,11 +1440,11 @@
           "artist housing nonprofit",
           "housing lottery artist program",
           "income qualified artist apartment"
-        ],
-        "locality": "Peabody"
+        ]
       },
       {
         "category_id": 49,
+        "locality": "Quincy",
         "keywords": [
           "musician touring sublet public listing",
           "artist temporary rental",
@@ -1370,11 +1454,11 @@
           "artist studio sublease",
           "temporary artist lodging",
           "musician relocation resources"
-        ],
-        "locality": "Pawtucket"
+        ]
       },
       {
         "category_id": 50,
+        "locality": "Waltham",
         "keywords": [
           "artist residency housing",
           "live in artist residency",
@@ -1384,11 +1468,11 @@
           "arts fellowship housing",
           "residency accommodation program",
           "composer residency lodging"
-        ],
-        "locality": "Malden"
+        ]
       },
       {
         "category_id": 51,
+        "locality": "Lawrence",
         "keywords": [
           "passenger van rental",
           "touring band van rental",
@@ -1398,11 +1482,11 @@
           "van hire touring artists",
           "group vehicle rental",
           "band tour vehicle rental"
-        ],
-        "locality": "Dedham"
+        ]
       },
       {
         "category_id": 52,
+        "locality": "Plymouth",
         "keywords": [
           "shared band transport",
           "tour van cost sharing",
@@ -1412,11 +1496,11 @@
           "shared tour itinerary",
           "tour fuel budget planning",
           "music community transport resource"
-        ],
-        "locality": "Salem MA"
+        ]
       },
       {
         "category_id": 53,
+        "locality": "Boston",
         "keywords": [
           "professional tour driver",
           "band tour chauffeur",
@@ -1426,11 +1510,11 @@
           "artist transportation company",
           "tour driver public listing",
           "licensed passenger transport"
-        ],
-        "locality": "Taunton"
+        ]
       },
       {
         "category_id": 54,
+        "locality": "Everett",
         "keywords": [
           "band gear trailer rental",
           "cargo trailer rental musicians",
@@ -1440,11 +1524,11 @@
           "tour logistics equipment",
           "secure gear transport",
           "stage equipment delivery"
-        ],
-        "locality": "Somerville"
+        ]
       },
       {
         "category_id": 55,
+        "locality": "Norwood",
         "keywords": [
           "secured vehicle parking",
           "overnight commercial van parking",
@@ -1454,11 +1538,11 @@
           "insured vehicle storage",
           "overnight parking facility",
           "tour vehicle parking guidance"
-        ],
-        "locality": "Revere"
+        ]
       },
       {
         "category_id": 56,
+        "locality": "Beverly",
         "keywords": [
           "ferry schedule route planning",
           "tour drive time planning",
@@ -1468,11 +1552,11 @@
           "transportation service alerts",
           "concert venue access directions",
           "touring route travel advisory"
-        ],
-        "locality": "Natick"
+        ]
       },
       {
         "category_id": 57,
+        "locality": "Worcester",
         "keywords": [
           "backline rental",
           "guitar amp rental",
@@ -1482,11 +1566,11 @@
           "stage equipment hire",
           "shared band equipment program",
           "local music gear rental"
-        ],
-        "locality": "Peabody"
+        ]
       },
       {
         "category_id": 58,
+        "locality": "Brookline",
         "keywords": [
           "band show swap",
           "DIY show exchange",
@@ -1496,11 +1580,11 @@
           "local band booking contact",
           "regional gig exchange",
           "touring band support slots"
-        ],
-        "locality": "Providence"
+        ]
       },
       {
         "category_id": 59,
+        "locality": "Newton",
         "keywords": [
           "tour manager",
           "venue production manager",
@@ -1510,11 +1594,11 @@
           "tour production manager",
           "artist liaison",
           "show logistics coordinator"
-        ],
-        "locality": "Medford"
+        ]
       },
       {
         "category_id": 60,
+        "locality": "Lowell",
         "keywords": [
           "tour budget planning",
           "band performance fee guide",
@@ -1524,11 +1608,11 @@
           "independent musician budgeting",
           "concert revenue model",
           "touring grant resources"
-        ],
-        "locality": "Watertown"
+        ]
       },
       {
         "category_id": 61,
+        "locality": "Lynn",
         "keywords": [
           "established independent producer",
           "independent album producer credits",
@@ -1538,11 +1622,11 @@
           "record producer interview",
           "artist producer portfolio",
           "music production workshop"
-        ],
-        "locality": "Haverhill"
+        ]
       },
       {
         "category_id": 62,
+        "locality": "Cambridge",
         "keywords": [
           "musician producer",
           "band member producer",
@@ -1552,11 +1636,11 @@
           "band recording credits",
           "artist production studio",
           "self producing musician"
-        ],
-        "locality": "Taunton"
+        ]
       },
       {
         "category_id": 63,
+        "locality": "Chelsea",
         "keywords": [
           "band demo recording",
           "musician demo producer",
@@ -1566,11 +1650,11 @@
           "artist recording side project",
           "band member mix engineer",
           "demo recording workshop"
-        ],
-        "locality": "Somerville"
+        ]
       },
       {
         "category_id": 64,
+        "locality": "Framingham",
         "keywords": [
           "home recording studio",
           "DIY recording collective",
@@ -1580,11 +1664,11 @@
           "music recording cooperative",
           "low cost recording studio",
           "independent recording group"
-        ],
-        "locality": "Revere"
+        ]
       },
       {
         "category_id": 65,
+        "locality": "Gloucester",
         "keywords": [
           "four track recording",
           "cassette four track recorder artist",
@@ -1594,11 +1678,11 @@
           "tape recording workshop",
           "DIY cassette label",
           "analog recording collective"
-        ],
-        "locality": "Natick"
+        ]
       },
       {
         "category_id": 66,
+        "locality": "Nashua",
         "keywords": [
           "phone camera artist",
           "mobile phone photographer",
@@ -1608,11 +1692,11 @@
           "iPhone street photographer",
           "mobile documentary filmmaker",
           "smartphone live event videographer"
-        ],
-        "locality": "Peabody"
+        ]
       },
       {
         "category_id": 67,
+        "locality": "Quincy",
         "keywords": [
           "neighborhood live music venue",
           "local gig calendar",
@@ -1622,11 +1706,11 @@
           "small venue live performance",
           "pub live music listing",
           "community music stage"
-        ],
-        "locality": "Providence"
+        ]
       },
       {
         "category_id": 68,
+        "locality": "Waltham",
         "keywords": [
           "local bar band",
           "working club musician",
@@ -1636,15 +1720,14 @@
           "local jazz player",
           "pub acoustic musician",
           "regional live performer"
-        ],
-        "locality": "Medford"
+        ]
       }
     ],
     "categories_searched": 68,
     "distinct_keywords_searched": 572,
     "search_batches_completed": 24,
-    "distinct_existing_public_urls": 45,
-    "existing_public_urls_retrievable": 40,
+    "distinct_existing_public_urls": 53,
+    "existing_public_urls_retrievable": 45,
     "existing_public_url_check_results": [
       {
         "url": "https://www.mfa.org/event/open-house/mlk-day",
@@ -1720,6 +1803,38 @@
       },
       {
         "url": "https://levitatemusicfestival.frontgatetickets.com/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://ethansbrossard.com/about",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://griffinmuseum.org/show/ethan-brossard-between-dusk-and-the-dawn/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://griffinmuseum.org/gallery-location/winchester/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.bostonvinylrecordshows.com/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://musicexpos.com/woburn/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://griffinmuseum.org/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.icaboston.org/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.icaboston.org/exhibitions/sweat-variant-luminous-and-indiscreet/",
         "result": "page_retrieved_activity_unassessed"
       },
       {
@@ -1829,64 +1944,64 @@
     ],
     "directory_url_spot_check_results": [
       {
-        "url": "https://southbayveterinary.com",
+        "url": "https://cmcb.org",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.ebenezerbaptistchurchofboston.org",
         "result": "direct_access_unresolved"
       },
       {
-        "url": "https://urbanhounds.com",
+        "url": "https://eightstreets.org",
         "result": "page_retrieved_activity_unassessed"
       },
       {
-        "url": "https://beaconhillbarbershops.com",
-        "result": "page_retrieved_activity_unassessed"
-      },
-      {
-        "url": "https://bellasante.com",
-        "result": "page_retrieved_activity_unassessed"
-      },
-      {
-        "url": "https://www.downunderyoga.com/boston-south-end",
+        "url": "https://www.ellismemorial.org",
         "result": "direct_access_unresolved"
       },
       {
-        "url": "https://lashlamour.com",
+        "url": "https://esena.wildapricot.org",
         "result": "direct_access_unresolved"
       },
       {
-        "url": "https://marvelouscuts.com",
+        "url": "https://www.egc.org",
         "result": "page_retrieved_activity_unassessed"
       },
       {
-        "url": "https://www.mandarinoriental.com",
+        "url": "https://www.nps.gov/bost/",
         "result": "page_retrieved_activity_unassessed"
       },
       {
-        "url": "https://arboretum.harvard.edu/",
+        "url": "https://www.thefreedomtrail.org/",
         "result": "page_retrieved_activity_unassessed"
       },
       {
-        "url": "https://yourblackstone.org",
+        "url": "https://www.friendsofsouthendlibrary.org",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.ibaboston.org",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.gardnermuseum.org/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.jfklibrary.org/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.krakowwitkingallery.com/",
+        "result": "page_retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.leventhalmap.org/",
         "result": "direct_access_unresolved"
       },
       {
-        "url": "https://www.bostonharborislands.org/",
+        "url": "https://www.mfa.org/",
         "result": "page_retrieved_activity_unassessed"
-      },
-      {
-        "url": "https://esplanade.org/",
-        "result": "page_retrieved_activity_unassessed"
-      },
-      {
-        "url": "https://www.childehassampark.com",
-        "result": "page_retrieved_activity_unassessed"
-      },
-      {
-        "url": "https://www.courageoussailing.org/",
-        "result": "direct_access_unresolved"
-      },
-      {
-        "url": "https://www.hayespark.org",
-        "result": "direct_access_unresolved"
       }
     ]
   }
