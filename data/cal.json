@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T07:40:00-05:00",
+ "asof": "2026-12-30T13:51:35.923Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -387,6 +387,24 @@
    "blurb": ""
   },
   {
+   "date": "2027-01-08",
+   "time": "6:00 PM",
+   "artists": "Meeting Point with Teresa Freitas opening reception",
+   "venue": "Leica Gallery Boston",
+   "hood": "Back Bay",
+   "genre": "art",
+   "price": "See organizer for registration",
+   "ages": "",
+   "url": "https://www.eventbrite.com/e/opening-reception-meeting-point-with-teresa-freitas-tickets-2006790460288",
+   "src": "Leica Camera",
+   "address": "74 Arlington Street, Boston, MA",
+   "blurb": "The opening reception runs 6–8 p.m. The exhibition continues through March 14.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.eventbrite.com/e/opening-reception-meeting-point-with-teresa-freitas-tickets-2006790460288"
+  },
+  {
    "date": "2027-01-09",
    "time": "3:00 PM",
    "artists": "A Far Cry: Coming to Boston: From Haiti",
@@ -449,6 +467,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-09",
+   "time": "12:00 PM",
+   "artists": "Meeting Point artist talk with Teresa Freitas",
+   "venue": "Leica Gallery Boston",
+   "hood": "Back Bay",
+   "genre": "art",
+   "price": "See organizer for admission",
+   "ages": "",
+   "url": "https://www.prnewswire.com/news-releases/leica-gallery-boston-presents-teresa-freitas-meeting-point-302967367.html",
+   "src": "Leica Gallery Boston",
+   "address": "74 Arlington Street, Boston, MA",
+   "blurb": "Leica’s release lists an artist talk from noon to 2 p.m.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.prnewswire.com/news-releases/leica-gallery-boston-presents-teresa-freitas-meeting-point-302967367.html"
   },
   {
    "date": "2027-01-10",
@@ -4545,6 +4581,42 @@
    "source_url": "https://www.gillettestadium.com/events/bon-jovi-forever-tour/",
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-26"
+  },
+  {
+   "date": "2027-08-07",
+   "time": "7:00 PM",
+   "artists": "All Time Low presents So Wrong, It’s Right FOREVER",
+   "venue": "Leader Bank Pavilion",
+   "hood": "Seaport",
+   "genre": "music",
+   "price": "See Ticketmaster",
+   "ages": "",
+   "url": "https://www.livenation.com/event/vv1A8vPO_GAG8Mxp/all-time-low-presents-so-wrong-it-s-right-forever",
+   "src": "Live Nation",
+   "address": "290 Northern Avenue, Boston, MA",
+   "blurb": "First of two nights at the pavilion.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.livenation.com/event/vv1A8vPO_GAG8Mxp/all-time-low-presents-so-wrong-it-s-right-forever"
+  },
+  {
+   "date": "2027-08-08",
+   "time": "7:00 PM",
+   "artists": "All Time Low presents So Wrong, It’s Right FOREVER",
+   "venue": "Leader Bank Pavilion",
+   "hood": "Seaport",
+   "genre": "music",
+   "price": "See Ticketmaster",
+   "ages": "",
+   "url": "https://www.livenation.com/event/vv1AvZkpvGkeBV5A7/all-time-low-presents-so-wrong-it-s-right-forever",
+   "src": "Live Nation",
+   "address": "290 Northern Avenue, Boston, MA",
+   "blurb": "Second of two nights at the pavilion.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.livenation.com/event/vv1AvZkpvGkeBV5A7/all-time-low-presents-so-wrong-it-s-right-forever"
   },
   {
    "date": "2027-08-15",
