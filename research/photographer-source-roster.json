@@ -1,12 +1,12 @@
 {
   "hub": "boston",
   "category_id": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "description": "Public professional research roster. Stored public endpoints checked 2026-12-26. Successful retrieval does not verify new activity.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 22,
-    "total": 24
+    "new_evidence_reviewed": 23,
+    "total": 25
   },
   "records": [
     {
@@ -33,7 +33,7 @@
       "verified_specialties": [
         "concert and emerging local artist photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -70,7 +70,7 @@
       "verified_specialties": [
         "live events, film and street photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -110,7 +110,7 @@
       "verified_specialties": [
         "concert photography and music journalism"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -145,7 +145,7 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -180,7 +180,7 @@
       "verified_specialties": [
         "musicians, concerts and events"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -215,7 +215,7 @@
       "verified_specialties": [
         "concert photography and portraits"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -250,7 +250,7 @@
       "verified_specialties": [
         "concerts and cultural events"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -285,7 +285,7 @@
       "verified_specialties": [
         "local music and dance events"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -320,7 +320,7 @@
       "verified_specialties": [
         "live music and photojournalism"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -355,7 +355,7 @@
       "verified_specialties": [
         "music, festivals and portraits"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -390,7 +390,7 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -424,7 +424,7 @@
         "https://lisaczech.com/about/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
@@ -459,7 +459,7 @@
         "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
@@ -495,7 +495,7 @@
       "verified_specialties": [
         "live band, music and concert photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -530,7 +530,7 @@
       "verified_specialties": [
         "live music, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -565,7 +565,7 @@
       "verified_specialties": [
         "concert and nightlife photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -603,7 +603,7 @@
       "verified_specialties": [
         "concert photography and music editorial photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -662,7 +662,7 @@
         "concert photography",
         "live music editorial photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -703,7 +703,7 @@
         "live-event photography"
       ],
       "location_basis": "Professional activity documented in Boston. Portfolio describes an East Coast base.",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -757,7 +757,7 @@
         "music photography"
       ],
       "location_basis": "His about page names Orett Robinson, calls the public brand Bobby Shakes, and documents Boston reggae and dancehall concert work.",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -794,7 +794,7 @@
         "https://www.cambridgeart.org/caa-canal-photography-exhibit/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -841,7 +841,7 @@
         "https://www.cambridgeart.org/beyond-form/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -882,7 +882,7 @@
         "https://sowa.massart.edu/exhibition/now-then-forever-curatorial-practices/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -932,25 +932,25 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://ethansbrossard.com/about",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://griffinmuseum.org/show/ethan-brossard-between-dusk-and-the-dawn/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://griffinmuseum.org/gallery-location/winchester/",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "direct_access_unresolved"
         }
       ],
       "evidence": "The Griffin Museum lists a solo photography exhibition in Winchester. Location refers to the verified exhibition, and the photographer’s website confirms the practice.",
@@ -961,6 +961,51 @@
       "verified_specialties": [
         "fine-art photography",
         "exhibition photography"
+      ]
+    },
+    {
+      "canonical_id": "boston-ning-ding",
+      "public_professional_name": "Ning Ding",
+      "entity_type": "photographer_or_public_photography_brand",
+      "hub": "boston",
+      "actual_city_state": "Waltham, MA",
+      "category_ids": [
+        1
+      ],
+      "official_urls": [
+        "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
+        "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
+        "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/"
+      ],
+      "evidence": "Cambridge Art Association lists Ding in Waltham and credits a photographic work in its current show. ND Awards credits the artist independently.",
+      "verification_date": "2026-12-30",
+      "last_checked_at": "2026-12-30",
+      "last_news_date": null,
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        }
+      ],
+      "specialties": [
+        "fine-art photography",
+        "portrait photography"
+      ],
+      "verified_specialties": [
+        "fine-art photography",
+        "portrait photography"
       ]
     }
   ]
