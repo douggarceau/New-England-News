@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T13:51:35.923Z",
+ "asof": "2026-12-30T13:52:17.254Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -854,6 +854,25 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-18",
+   "time": "7:00 PM",
+   "artists": "Tavern Talk: Standing on the Common in the Heart of the Hug",
+   "venue": "Aeronaut Brewing",
+   "hood": "Somerville",
+   "genre": "community",
+   "price": "See organizer",
+   "ages": "",
+   "url": "https://www.somervillemuseum.org/calendar-events/tavern-talk-standing-on-the-common-in-the-heart-of-the-hug-with-dan-breen",
+   "src": "Somerville Museum",
+   "address": "14 Tyler Street, Somerville, MA",
+   "blurb": "Dan Breen leads a Martin Luther King Jr. Day discussion about The Embrace, Boston’s monument to Martin Luther King Jr. and Coretta Scott King.",
+   "hours": "7:00 PM–8:00 PM",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.somervillemuseum.org/calendar-events/tavern-talk-standing-on-the-common-in-the-heart-of-the-hug-with-dan-breen"
   },
   {
    "date": "2027-01-19",
