@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-31T07:40:00-05:00",
+ "asof": "2026-12-31T13:35:00-05:00",
  "items": [
   {
    "h": "Back Bay Chorale Sing-In on Bernstein's Chichester Psalms, Feb. 6",
@@ -161,6 +161,16 @@
    "town": "Boston",
    "date": "2026-12-28",
    "rank": 6
+  },
+  {
+   "h": "Andris Nelsons leads Tchaikovsky Symphonies 2 and 5 at Symphony Hall in January",
+   "sum": "Three performances, January 21 to 23, 2027, with two talks linked to the cycle.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=bso-tchaikovsky-symphonies-2-5-symphony-hall-jan-2027",
+   "story": "bso-tchaikovsky-symphonies-2-5-symphony-hall-jan-2027",
+   "town": "Boston",
+   "date": "2026-12-31",
+   "rank": 5
   }
  ]
 }
