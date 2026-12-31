@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -24,6 +24,50 @@
       "verified_at": "2026-12-20",
       "notes": "VIP early access begins at 10:00 AM; organizer lists general and VIP prices but currently marks sales ended.",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "taylor-swift-eras-collection-mfa-2027",
+      "event_name": "Taylor Swift: The Eras Collection",
+      "event_type": "Museum exhibition",
+      "venue": "Museum of Fine Arts, Boston",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-04-10",
+      "event_end": "2027-08-15",
+      "official_event_url": "https://www.mfa.org/exhibition/taylor-swift-the-eras-collection",
+      "primary_ticket_url": "https://www.mfa.org/exhibition/taylor-swift-the-eras-collection",
+      "ticket_status": "Museum lists timed-entry tickets on sale",
+      "general_on_sale_start": "2026-12-13T18:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.mfa.org/exhibition/taylor-swift-the-eras-collection",
+        "https://www.mfa.org/press-release/taylor-swift-the-eras-collection"
+      ],
+      "verified_at": "2026-12-31",
+      "timezone": "America/New_York",
+      "notes": "The museum announced early member access without publishing an exact opening time."
+    },
+    {
+      "id": "ella-langley-td-garden-2027",
+      "event_name": "Ella Langley: The Dandelion Tour",
+      "event_type": "Concert",
+      "venue": "TD Garden",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-04-10T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.tdgarden.com/events/detail/ella-langley",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/0100658194F764DE?brand=TDG&f_PPL=true",
+      "ticket_status": "Primary ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.tdgarden.com/events/detail/ella-langley",
+        "https://www.ticketmaster.com/event/0100658194F764DE?brand=TDG&f_PPL=true"
+      ],
+      "verified_at": "2026-12-31",
+      "timezone": "America/New_York",
+      "notes": "Doors 6:00 PM. Venue lists December 10, 2026 as sale day, with no time stated."
     },
     {
       "id": "pax-east-boston-2027",
@@ -197,16 +241,17 @@
       "event_start": "2027-07-27",
       "event_end": null,
       "official_event_url": "https://www.mlb.com/redsox/tickets/concerts/foo-fighters",
-      "primary_ticket_url": null,
-      "ticket_status": "Official ticket link available",
+      "primary_ticket_url": "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=41849&pid=9841075",
+      "ticket_status": "Primary ticket link available; check live inventory",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
         "https://www.mlb.com/redsox/tickets/concerts/foo-fighters",
-        "https://www.mlb.com/redsox/tickets/concerts/foo-fighters?partnerId=redirect-bos-foofighters"
+        "https://www.mlb.com/redsox/tickets/concerts/foo-fighters?partnerId=redirect-bos-foofighters",
+        "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=41849&pid=9841075"
       ],
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-31",
       "notes": "Subject to final city licensing.",
       "timezone": "America/New_York"
     },
