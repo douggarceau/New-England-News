@@ -1,51 +1,6 @@
 {
- "asof": "2026-12-30T18:40:00.000Z",
+ "asof": "2026-12-31T07:40:00-05:00",
  "events": [
-  {
-   "date": "2026-12-30",
-   "time": "7:00 PM",
-   "artists": "Ellis Paul & Friends",
-   "venue": "Club Passim",
-   "hood": "Cambridge",
-   "genre": "live",
-   "price": "$55 / Members $53",
-   "ages": "",
-   "url": "https://www.passim.org/live-music/events/ellis-paul-friends/",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-30",
-   "time": "7:30 PM",
-   "artists": "Pigeons Playing Ping Pong: NYE 2026 (21+)",
-   "venue": "Brighton Music Hall",
-   "hood": "Allston",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://www.ticketmaster.com/pigeons-playing-ping-pong-nye-2026-boston-massachusetts-12-30-2026/event/010064F5E3C3C6AF",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-12-31",
-   "time": "",
-   "artists": "Samantha Farrell",
-   "venue": "Plough and Stars",
-   "hood": "Cambridge",
-   "genre": "live",
-   "price": "",
-   "ages": "",
-   "url": "https://app.songkick.com/concerts/43274107-samantha-farrell-at-plough-and-stars",
-   "src": "Songkick",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
   {
    "date": "2026-12-31",
    "time": "5:00 PM",
@@ -117,6 +72,21 @@
    "ages": "",
    "url": "https://www.bso.org/events/2026-nye-with-samara-joy?performance=2026-12-31-20:00",
    "src": "",
+   "hours": "",
+   "address": "",
+   "blurb": ""
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "artists": "Samantha Farrell",
+   "venue": "Plough and Stars",
+   "hood": "Cambridge",
+   "genre": "live",
+   "price": "",
+   "ages": "",
+   "url": "https://app.songkick.com/concerts/43274107-samantha-farrell-at-plough-and-stars",
+   "src": "Songkick",
    "hours": "",
    "address": "",
    "blurb": ""
@@ -3854,6 +3824,21 @@
   },
   {
    "date": "2027-04-15",
+   "time": "8:00 PM",
+   "artists": "49 Winchester",
+   "venue": "Royale",
+   "hood": "Downtown",
+   "genre": "live",
+   "price": "",
+   "ages": "18+",
+   "url": "https://www.axs.com/events/1659310/49-winchester-tickets?skin=boweryboston",
+   "src": "",
+   "hours": "",
+   "address": "",
+   "blurb": ""
+  },
+  {
+   "date": "2027-04-15",
    "end": "2027-09-06",
    "time": "",
    "artists": "Still Growing and Blooming: Betty, George, and Francesca Woodman",
@@ -3871,21 +3856,6 @@
    "last_verified_at": "2026-12-25",
    "source_url": "https://www.icaboston.org/exhibitions/still-growing-and-blooming-betty-george-and-francesca-woodman/",
    "timezone": "America/New_York"
-  },
-  {
-   "date": "2027-04-15",
-   "time": "8:00 PM",
-   "artists": "49 Winchester",
-   "venue": "Royale",
-   "hood": "Downtown",
-   "genre": "live",
-   "price": "",
-   "ages": "18+",
-   "url": "https://www.axs.com/events/1659310/49-winchester-tickets?skin=boweryboston",
-   "src": "",
-   "hours": "",
-   "address": "",
-   "blurb": ""
   },
   {
    "date": "2027-04-16",
