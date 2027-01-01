@@ -1,7 +1,59 @@
 {
- "asof": "2026-12-28",
+ "asof": "2027-01-01",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-0101-blue-hill-ave-homicide",
+   "date": "2027-01-01",
+   "kind": "Homicide",
+   "area": "Dorchester",
+   "dept": "BPD",
+   "headline": "Man shot dead near Blue Hill Avenue and Brookford Street on New Year’s morning; no arrest",
+   "body": [
+    "A man was fatally shot in the area of Blue Hill Avenue and Brookford Street in Dorchester on the morning of Friday, Jan. 1, the Boston Police Department said. Officers assigned to District B-2 responded at about 7:42 a.m. to a radio call for a person shot and found an adult man with a gunshot wound. He was pronounced dead at the scene, according to the department.",
+    "Police had made no arrests and had not named any suspects, Boston 25 News reported. The department said its Homicide Unit “is actively reviewing the facts and circumstances surrounding this incident.” Police have not released the man’s age or said what led to the shooting. Anyone with information is asked to call Boston Police homicide detectives at (617) 343-4470."
+   ],
+   "sources": [
+    [
+     "Boston Police Department, Jan. 1, 2027",
+     "https://police.boston.gov/2027/01/01/boston-police-investigate-fatal-shooting-in-dorchester/"
+    ],
+    [
+     "Boston 25 News, Jan. 1, 2027",
+     "https://www.boston25news.com/news/local/man-dead-following-early-morning-shooting-dorchester-new-years-day/G5UTRVSCNJAINEWAWCFFLRAFSY/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
+  {
+   "id": "bos-1230-hyde-park-robbery-arrest",
+   "date": "2026-12-30",
+   "kind": "Arrest",
+   "area": "Hyde Park",
+   "dept": "BPD",
+   "headline": "Roxbury man, 54, arrested on armed robbery warrant in August gunpoint holdup of a Hyde Park convenience store",
+   "body": [
+    "Boston police arrested a 54-year-old Roxbury man at about 6 a.m. on Wednesday, Dec. 30, on a Suffolk Superior Court warrant for armed robbery, the department said. The warrant stems from a robbery at about 1:33 p.m. on Monday, Aug. 24, at the River Park Food Mart, 1503 River Street in Hyde Park. According to police, two people entered the store, pointed a firearm at a person inside and took money from the register and that person’s cell phone.",
+    "Richard Greene, 54, of Roxbury, was taken into custody on the warrant, police said. A second person, Charlene Greene, 36, of Worcester, was arrested in Worcester on Friday, Aug. 28, and charged with armed robbery in the same case, according to the department. No court date has been announced. Both are presumed innocent."
+   ],
+   "sources": [
+    [
+     "Boston Police Department, Dec. 30, 2026",
+     "https://police.boston.gov/2026/12/30/investigation-update-two-suspects-arrested-following-an-armed-robbery-in-hyde-park/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-1228-merrimac-murder-arraignment",
    "date": "2026-12-28",
@@ -654,6 +706,15 @@
  ],
  "statements": [
   {
+   "date": "2027-01-01",
+   "area": "Dorchester",
+   "headline": "Boston Police on the Blue Hill Avenue fatal shooting",
+   "url": "https://police.boston.gov/2027/01/01/boston-police-investigate-fatal-shooting-in-dorchester/",
+   "who": "Boston Police Department",
+   "source": "Boston Police Department",
+   "quote": "is actively reviewing the facts and circumstances surrounding this incident"
+  },
+  {
    "date": "2026-12-24",
    "area": "Mattapan",
    "headline": "Boston police on the Mattapan chase and four guns recovered",
@@ -1178,6 +1239,45 @@
    "sources": [
     "https://www.boston25news.com/news/local/man-charged-with-murder-after-89-year-old-found-dead-inside-merrimac-home-officials-say/YNVF5WQTF5DOZL2SUYDHQTWBAU/",
     "https://www.boston25news.com/news/local/man-charged-connection-murder-89-year-old-merrimac-collapses-during-arraignment/W7JAUQXEPNBMHBIZX6IPWG6A6Y/"
+   ]
+  },
+  {
+   "id": "bos-blue-hill-ave-homicide",
+   "title": "Fatal shooting near Blue Hill Avenue and Brookford Street, Dorchester (Jan. 1)",
+   "area": "Dorchester",
+   "opened": "2027-01-01",
+   "storyIds": [
+    "bos-0101-blue-hill-ave-homicide"
+   ],
+   "status": "open: no arrest reported",
+   "watch": [
+    "arrest",
+    "charges",
+    "BPD and Suffolk DA statements"
+   ],
+   "next": "Arrest and charges",
+   "sources": [
+    "https://police.boston.gov/2027/01/01/boston-police-investigate-fatal-shooting-in-dorchester/",
+    "https://www.boston25news.com/news/local/man-dead-following-early-morning-shooting-dorchester-new-years-day/G5UTRVSCNJAINEWAWCFFLRAFSY/"
+   ]
+  },
+  {
+   "id": "bos-hyde-park-food-mart-robbery",
+   "title": "Armed robbery of the River Park Food Mart, Hyde Park (Aug. 24)",
+   "area": "Hyde Park",
+   "opened": "2027-01-01",
+   "storyIds": [
+    "bos-1230-hyde-park-robbery-arrest"
+   ],
+   "status": "open: two charged; Roxbury man arrested Dec. 30 on Superior Court warrant",
+   "watch": [
+    "Suffolk Superior Court arraignment",
+    "bail",
+    "pleas"
+   ],
+   "next": "Suffolk Superior Court arraignment (date not announced)",
+   "sources": [
+    "https://police.boston.gov/2026/12/30/investigation-update-two-suspects-arrested-following-an-armed-robbery-in-hyde-park/"
    ]
   }
  ]
