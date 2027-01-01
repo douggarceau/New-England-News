@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-31T13:35:00-05:00",
+ "asof": "2027-01-01T07:35:00-05:00",
  "items": [
   {
    "h": "Back Bay Chorale Sing-In on Bernstein's Chichester Psalms, Feb. 6",
@@ -32,16 +32,6 @@
    "rank": 4
   },
   {
-   "h": "Four Greater Boston artists win the ICA’s 2027 Foster Prize",
-   "sum": "The Seaport museum will show work by Nelly Kate, Siyā Paz, Skooby Laposky and Vivian Tran beginning August 26, 2027.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=ica-boston-foster-prize-2027-four-artists",
-   "story": "ica-boston-foster-prize-2027-four-artists",
-   "town": "Seaport",
-   "date": "2026-12-24",
-   "rank": 5
-  },
-  {
    "h": "City Hall Galleries open winter exhibitions with artist reception",
    "sum": "The reception runs 5 to 7 p.m. Thursday, Dec. 17; the exhibitions are on view through Feb. 26, 2027.",
    "outlet": "The Boston Rambler",
@@ -52,14 +42,15 @@
    "rank": 6
   },
   {
-   "h": "Andris Nelsons Leads Tchaikovsky Symphonies 1 and 6 at Symphony Hall",
-   "sum": "Four performances from Thursday, January 7, 2027, at 7:30 PM through Tuesday, January 12, at Symphony Hall in the Back Bay.",
+   "h": "Andris Nelsons Leads Tchaikovsky Symphonies 1 and 6 at Symphony Hall, Jan. 7 to 12",
+   "sum": "Four Symphony Hall performances open the BSO's Tchaikovsky cycle, with Symphonies 3 and 4 and 2 and 5 to follow.",
    "outlet": "The Boston Rambler",
    "url": "?story=bso-nelsons-tchaikovsky-symphonies-1-6-2027",
    "story": "bso-nelsons-tchaikovsky-symphonies-1-6-2027",
    "town": "Back Bay",
-   "date": "2026-12-12",
-   "rank": 3
+   "date": "2027-01-01",
+   "rank": 2,
+   "lead": true
   },
   {
    "h": "Queen of Spades comes to Symphony Hall in a semi-staged production",
@@ -89,8 +80,7 @@
    "story": "first-night-boston-2027-lineup-dec-31",
    "town": "Boston",
    "date": "2026-12-31",
-   "rank": 2,
-   "lead": true
+   "rank": 2
   },
   {
    "h": "Renoir and Love Opens at the MFA on February 28, 2027",
@@ -110,8 +100,7 @@
    "story": "boston-ballet-winter-experience-2027",
    "town": "Boston",
    "date": "2026-12-23",
-   "rank": 2,
-   "box": true
+   "rank": 2
   },
   {
    "h": "Boston Ballet's Spring Experience 2027 presents three Balanchine works in May",
@@ -171,6 +160,17 @@
    "town": "Boston",
    "date": "2026-12-31",
    "rank": 5
+  },
+  {
+   "story": "boston-baroque-new-years-2026",
+   "h": "Boston Baroque Gives Its New Year's Day Concert at Sanders Theatre",
+   "sum": "A 3:00 p.m. program of Mozart and Beethoven at Sanders Theatre in Cambridge on Jan. 1.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=boston-baroque-new-years-2026",
+   "town": "Cambridge",
+   "date": "2027-01-01",
+   "box": true,
+   "rank": 2
   }
  ]
 }
