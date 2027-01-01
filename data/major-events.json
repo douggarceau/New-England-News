@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -24,6 +24,28 @@
       "verified_at": "2026-12-20",
       "notes": "VIP early access begins at 10:00 AM; organizer lists general and VIP prices but currently marks sales ended.",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "wicked-comic-con-boston-2027",
+      "event_name": "Wicked Comic Con",
+      "event_type": "Convention",
+      "venue": "The Westin Boston Seaport District",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-03-27T10:00:00",
+      "event_end": "2027-03-27T17:00:00",
+      "official_event_url": "https://www.wickedcomiccon.com/",
+      "primary_ticket_url": "https://www.eventbrite.com/e/wicked-comic-con-tickets-2002967900910",
+      "ticket_status": "Free organizer registration available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.wickedcomiccon.com/",
+        "https://www.eventbrite.com/e/wicked-comic-con-tickets-2002967900910"
+      ],
+      "verified_at": "2027-01-01",
+      "timezone": "America/New_York",
+      "notes": "The organizer’s Eventbrite page handles general registration. Opening date for registration and any presale were unconfirmed."
     },
     {
       "id": "taylor-swift-eras-collection-mfa-2027",
@@ -306,17 +328,18 @@
       "actual_city_state": "Boston, MA",
       "event_start": "2027-07-31",
       "event_end": null,
-      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts",
-      "primary_ticket_url": null,
-      "ticket_status": "Announced — check current ticket availability",
+      "official_event_url": "https://www.mlb.com/redsox/tickets/concerts/slipknot?partnerId=redirect-bos-slipknot",
+      "primary_ticket_url": "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=46849&pid=9797380",
+      "ticket_status": "Primary seller linked by Fenway Park; inventory unverified",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://www.mlb.com/redsox/tickets/concerts"
+        "https://www.mlb.com/redsox/tickets/concerts/slipknot?partnerId=redirect-bos-slipknot",
+        "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=46849&pid=9797380"
       ],
-      "verified_at": "2026-12-16",
-      "notes": "Subject to final city licensing.",
+      "verified_at": "2027-01-01",
+      "notes": "The venue announcement names Bring Me The Horizon and Lorna Shore. Subject to city licensing. Organizer page gave no confirmed start time or sale-opening timestamp; inventory could not be independently checked.",
       "timezone": "America/New_York"
     },
     {
