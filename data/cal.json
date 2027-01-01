@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01T07:35:00-05:00",
+ "asof": "2027-01-01T08:14:19-05:00",
  "events": [
   {
    "date": "2027-01-01",
@@ -302,6 +302,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-08",
+   "time": "6:00 PM",
+   "artists": "But the tree is a sister to me — opening reception",
+   "venue": "Praise Shadows Art Gallery",
+   "hood": "Brookline",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.praiseshadows.com/exhibitions/63-but-the-tree-is-a-sister-to-me-group-exhibition/",
+   "src": "Praise Shadows Art Gallery",
+   "hours": "6:00 PM–8:00 PM",
+   "address": "313A Harvard Street, Brookline, MA 02446",
+   "blurb": "Opening reception for the first exhibition from the gallery’s Curatorial Fellowship. The exhibition runs through February 13.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-01",
+   "source_url": "https://www.praiseshadows.com/exhibitions/63-but-the-tree-is-a-sister-to-me-group-exhibition/"
   },
   {
    "date": "2027-01-09",
@@ -3440,6 +3458,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-03-27",
+   "time": "10:00 AM",
+   "artists": "Wicked Comic Con",
+   "venue": "The Westin Boston Seaport District",
+   "hood": "Seaport",
+   "genre": "convention",
+   "price": "Free registration",
+   "ages": "",
+   "url": "https://www.wickedcomiccon.com/",
+   "src": "Wicked Comic Con",
+   "hours": "10:00 AM–5:00 PM",
+   "address": "425 Summer Street, Boston, MA 02210",
+   "blurb": "Comics convention with creators and exhibitors. Free registration is available through the organizer.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-01",
+   "source_url": "https://www.wickedcomiccon.com/"
   },
   {
    "date": "2027-03-28",
