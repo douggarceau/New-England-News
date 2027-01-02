@@ -1,12 +1,12 @@
 {
   "hub": "boston",
   "category_id": 1,
-  "as_of": "2027-01-01",
-  "description": "Public professional research roster. Stored public endpoints were checked January 1, 2027. Successful retrieval alone does not verify recent activity.",
+  "as_of": "2027-01-02",
+  "description": "Public professional research roster. Stored public endpoints checked January 2, 2027. Retrieval alone does not verify activity.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 24,
-    "total": 26
+    "new_evidence_reviewed": 25,
+    "total": 27
   },
   "records": [
     {
@@ -33,13 +33,13 @@
       "verified_specialties": [
         "concert and emerging local artist photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.nathansmithphotos.com/about",
           "kind": "official_or_evidence",
+          "url": "https://www.nathansmithphotos.com/about",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -70,18 +70,18 @@
       "verified_specialties": [
         "live events, film and street photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.camcavagnarophoto.com/about",
           "kind": "official_or_evidence",
+          "url": "https://www.camcavagnarophoto.com/about",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://www.instagram.com/camcavagnaro/",
           "kind": "public_social",
+          "url": "https://www.instagram.com/camcavagnaro/",
           "state": "no_direct_page_retrieved"
         }
       ]
@@ -110,13 +110,13 @@
       "verified_specialties": [
         "concert photography and music journalism"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://riffboston.com/photography",
           "kind": "official_or_evidence",
+          "url": "https://riffboston.com/photography",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -145,13 +145,13 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://adamtanner.squarespace.com/about",
           "kind": "official_or_evidence",
+          "url": "https://adamtanner.squarespace.com/about",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -180,13 +180,13 @@
       "verified_specialties": [
         "musicians, concerts and events"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.brentgoldmanevents.com/about",
           "kind": "official_or_evidence",
+          "url": "https://www.brentgoldmanevents.com/about",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -215,13 +215,13 @@
       "verified_specialties": [
         "concert photography and portraits"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://mikaylaransonphoto.mypixieset.com/about/",
           "kind": "official_or_evidence",
+          "url": "https://mikaylaransonphoto.mypixieset.com/about/",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -250,13 +250,13 @@
       "verified_specialties": [
         "concerts and cultural events"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://michaelrotiroti.com/event-photographer-boston.html",
           "kind": "official_or_evidence",
+          "url": "https://michaelrotiroti.com/event-photographer-boston.html",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -285,13 +285,13 @@
       "verified_specialties": [
         "local music and dance events"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://alyssamayphoto.com/about-me",
           "kind": "official_or_evidence",
+          "url": "https://alyssamayphoto.com/about-me",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -320,13 +320,13 @@
       "verified_specialties": [
         "live music and photojournalism"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://photos.yardhawk.net/about.html",
           "kind": "official_or_evidence",
+          "url": "https://photos.yardhawk.net/about.html",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -355,13 +355,13 @@
       "verified_specialties": [
         "music, festivals and portraits"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.boneydiego.com/about",
           "kind": "official_or_evidence",
+          "url": "https://www.boneydiego.com/about",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -390,13 +390,13 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.pham.photo/",
           "kind": "official_or_evidence",
+          "url": "https://www.pham.photo/",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -424,14 +424,14 @@
         "https://lisaczech.com/about/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://lisaczech.com/about/",
           "kind": "official_or_evidence",
+          "url": "https://lisaczech.com/about/",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -459,14 +459,14 @@
         "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/",
           "kind": "official_or_evidence",
+          "url": "https://www.redeyedphoto.com/live-music-photography-portfolio-boston/",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -495,13 +495,13 @@
       "verified_specialties": [
         "live band, music and concert photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
-          "url": "https://www.stagelightphotography.com/",
           "kind": "official_or_evidence",
+          "url": "https://www.stagelightphotography.com/",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -530,13 +530,13 @@
       "verified_specialties": [
         "live music, event and portrait photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
-          "url": "https://egardnerart.com/about",
           "kind": "official_or_evidence",
+          "url": "https://egardnerart.com/about",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -565,13 +565,13 @@
       "verified_specialties": [
         "concert and nightlife photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
-          "url": "https://andrewmacrobert.com/",
           "kind": "official_or_evidence",
+          "url": "https://andrewmacrobert.com/",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -603,23 +603,23 @@
       "verified_specialties": [
         "concert photography and music editorial photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.galleryspacemedia.com/about",
           "kind": "official_or_evidence",
+          "url": "https://www.galleryspacemedia.com/about",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://www.facebook.com/GallerySpaceMedia/",
           "kind": "public_social",
+          "url": "https://www.facebook.com/GallerySpaceMedia/",
           "state": "no_direct_page_retrieved"
         },
         {
-          "url": "https://www.instagram.com/galleryspacemedia/",
           "kind": "public_social",
+          "url": "https://www.instagram.com/galleryspacemedia/",
           "state": "no_direct_page_retrieved"
         }
       ],
@@ -662,13 +662,13 @@
         "concert photography",
         "live music editorial photography"
       ],
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.acoustifiedmedia.com/show-reviews/contributors",
           "kind": "official_or_evidence",
+          "url": "https://www.acoustifiedmedia.com/show-reviews/contributors",
           "state": "page_retrieved_activity_unassessed"
         }
       ]
@@ -703,23 +703,23 @@
         "live-event photography"
       ],
       "location_basis": "Professional activity documented in Boston. Portfolio describes an East Coast base.",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
+          "kind": "official_or_evidence",
           "url": "https://www.faithwinphotos.com/about",
-          "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         },
         {
+          "kind": "official_or_evidence",
           "url": "https://news.northeastern.edu/2025/05/12/concert-photography-faith-nguyen-northeastern/",
-          "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://www.instagram.com/faithwinphotos/",
           "kind": "public_social",
+          "url": "https://www.instagram.com/faithwinphotos/",
           "state": "no_direct_page_retrieved"
         }
       ],
@@ -757,19 +757,19 @@
         "music photography"
       ],
       "location_basis": "His about page names Orett Robinson, calls the public brand Bobby Shakes, and documents Boston reggae and dancehall concert work.",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
-      "last_check_state": "no_direct_page_retrieved",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://bobbyshakes.com/about.html",
           "kind": "official_or_evidence",
-          "state": "no_direct_page_retrieved"
+          "url": "https://bobbyshakes.com/about.html",
+          "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://bobbyshakes.com/credits.html",
           "kind": "official_or_evidence",
-          "state": "no_direct_page_retrieved"
+          "url": "https://bobbyshakes.com/credits.html",
+          "state": "page_retrieved_activity_unassessed"
         }
       ]
     },
@@ -794,24 +794,24 @@
         "https://www.cambridgeart.org/caa-canal-photography-exhibit/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
+          "kind": "official_or_evidence",
           "url": "https://www.cambridgeart.org/beyond-form/",
-          "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         },
         {
+          "kind": "official_or_evidence",
           "url": "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
-          "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://www.instagram.com/navid.abz/",
           "kind": "public_social",
+          "url": "https://www.instagram.com/navid.abz/",
           "state": "no_direct_page_retrieved"
         }
       ],
@@ -841,14 +841,14 @@
         "https://www.cambridgeart.org/beyond-form/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
-          "url": "https://www.cambridgeart.org/beyond-form/",
           "kind": "official_or_evidence",
+          "url": "https://www.cambridgeart.org/beyond-form/",
           "state": "page_retrieved_activity_unassessed"
         }
       ],
@@ -882,24 +882,24 @@
         "https://sowa.massart.edu/exhibition/now-then-forever-curatorial-practices/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
+          "kind": "official_or_evidence",
           "url": "https://www.fedaeid.com/about",
-          "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         },
         {
+          "kind": "official_or_evidence",
           "url": "https://sowa.massart.edu/artist/feda-eid/",
-          "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://sowa.massart.edu/exhibition/now-then-forever-curatorial-practices/",
           "kind": "official_or_evidence",
+          "url": "https://sowa.massart.edu/exhibition/now-then-forever-curatorial-practices/",
           "state": "page_retrieved_activity_unassessed"
         }
       ],
@@ -932,24 +932,24 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
-          "url": "https://ethansbrossard.com/about",
           "kind": "official_or_evidence",
+          "url": "https://ethansbrossard.com/about",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://griffinmuseum.org/show/ethan-brossard-between-dusk-and-the-dawn/",
           "kind": "official_or_evidence",
+          "url": "https://griffinmuseum.org/show/ethan-brossard-between-dusk-and-the-dawn/",
           "state": "no_direct_page_retrieved"
         },
         {
-          "url": "https://griffinmuseum.org/gallery-location/winchester/",
           "kind": "official_or_evidence",
+          "url": "https://griffinmuseum.org/gallery-location/winchester/",
           "state": "no_direct_page_retrieved"
         }
       ],
@@ -983,19 +983,19 @@
       ],
       "evidence": "Cambridge Art Association lists Ding in Waltham and credits a photographic work in its current show. ND Awards credits the artist independently.",
       "verification_date": "2026-12-30",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_news_date": null,
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
         {
-          "url": "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
           "kind": "official_or_evidence",
+          "url": "https://www.cambridgeart.org/caa-canal-photography-exhibit/",
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/",
           "kind": "official_or_evidence",
+          "url": "https://ndawards.net/winners-gallery/nd-awards-2026/professional/portrait/hm/25618/",
           "state": "page_retrieved_activity_unassessed"
         }
       ],
@@ -1030,25 +1030,25 @@
       "verification_date": "2027-01-01",
       "status": "verified_public_professional_source",
       "last_news_date": null,
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "last_check_endpoints": [
         {
+          "kind": "official_or_evidence",
           "url": "https://www.suzigrossman.com/about-the-artist--cv.html",
-          "kind": "official_or_evidence",
-          "state": "public_source_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
+          "kind": "official_or_evidence",
           "url": "https://www.praiseshadows.com/exhibitions/63-but-the-tree-is-a-sister-to-me-group-exhibition/",
-          "kind": "official_or_evidence",
-          "state": "public_source_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://www.instagram.com/dr_suzz/",
           "kind": "public_social",
+          "url": "https://www.instagram.com/dr_suzz/",
           "state": "no_direct_page_retrieved"
         }
       ],
-      "last_check_state": "verified_public_source_evidence",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "specialties": [
         "cyanotypes",
         "alternative photographic processes"
@@ -1056,6 +1056,51 @@
       "verified_specialties": [
         "cyanotypes",
         "alternative photographic processes"
+      ]
+    },
+    {
+      "canonical_id": "boston-photographer-ralph-robinson",
+      "public_professional_name": "Ralph Robinson",
+      "entity_type": "photographer_or_public_photography_brand",
+      "hub": "boston",
+      "actual_city_state": "Cambridge, MA",
+      "category_ids": [
+        1
+      ],
+      "official_urls": [
+        "https://www.ralphrobinsonimagery.com/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.ralphrobinsonimagery.com/",
+        "https://www.cambridgeart.org/red-2027/"
+      ],
+      "verification_date": "2027-01-02",
+      "last_news_date": null,
+      "status": "verified_public_professional_source",
+      "last_checked_at": "2027-01-02",
+      "last_check_endpoints": [
+        {
+          "kind": "official_or_evidence",
+          "url": "https://www.ralphrobinsonimagery.com/",
+          "state": "public_source_evidence_reviewed"
+        },
+        {
+          "kind": "official_or_evidence",
+          "url": "https://www.cambridgeart.org/red-2027/",
+          "state": "public_source_evidence_reviewed"
+        }
+      ],
+      "last_check_state": "verified_public_source_evidence",
+      "specialties": [
+        "photogravure",
+        "nature photography",
+        "printmaking"
+      ],
+      "verified_specialties": [
+        "photogravure",
+        "nature photography",
+        "printmaking"
       ]
     }
   ]
