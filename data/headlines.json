@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01T13:31:00-05:00",
+ "asof": "2027-01-02T07:35:00-05:00",
  "items": [
   {
    "h": "Boston Celtic Music Festival Runs Jan. 14 to 17",
@@ -110,7 +110,8 @@
    "story": "boston-ballet-winter-experience-2027",
    "town": "Boston",
    "date": "2026-12-23",
-   "rank": 2
+   "rank": 2,
+   "box": true
   },
   {
    "h": "Boston Ballet's Spring Experience 2027 presents three Balanchine works in May",
@@ -170,17 +171,6 @@
    "town": "Boston",
    "date": "2026-12-31",
    "rank": 5
-  },
-  {
-   "story": "boston-baroque-new-years-2026",
-   "h": "Boston Baroque Gives Its New Year's Day Concert at Sanders Theatre",
-   "sum": "A 3:00 p.m. program of Mozart and Beethoven at Sanders Theatre in Cambridge on Jan. 1.",
-   "outlet": "The Boston Rambler",
-   "url": "?story=boston-baroque-new-years-2026",
-   "town": "Cambridge",
-   "date": "2027-01-01",
-   "box": true,
-   "rank": 2
   }
  ]
 }
