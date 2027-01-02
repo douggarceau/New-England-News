@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-02T07:35:00-05:00",
+ "asof": "2027-01-02T08:15:53-05:00",
  "events": [
   {
    "date": "2027-01-02",
@@ -128,6 +128,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-07",
+   "time": "6:00 PM",
+   "artists": "RED 2027 — opening reception",
+   "venue": "Kathryn Schultz Gallery and CAA at University Place",
+   "hood": "Cambridge",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.cambridgeart.org/red-2027/",
+   "src": "Cambridge Art Association",
+   "hours": "6:00 PM–8:00 PM",
+   "address": "25 Lowell St and 124 Mount Auburn St, Cambridge, MA",
+   "blurb": "Kate Kostopoulos juried the regional exhibition at two Cambridge galleries. The works remain on view through February 19.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://www.cambridgeart.org/red-2027/"
   },
   {
    "date": "2027-01-08",
@@ -272,6 +290,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-08",
+   "time": "5:00 PM",
+   "artists": "Linda Bond: Response — opening reception",
+   "venue": "Kingston Gallery",
+   "hood": "South End",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.kingstongallery.com/main-bond-2027",
+   "src": "Kingston Gallery",
+   "hours": "5:00 PM–8:00 PM",
+   "address": "450 Harrison Ave, No. 43, Boston, MA 02118",
+   "blurb": "The first solo show by Bond at Kingston includes drawings, prints and installations from more than two decades.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://www.kingstongallery.com/main-bond-2027"
   },
   {
    "date": "2027-01-09",
@@ -690,6 +726,24 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-01-17",
+   "time": "2:00 PM",
+   "artists": "Linda Bond and Vicki McKenna — artists’ talk",
+   "venue": "Kingston Gallery",
+   "hood": "South End",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.kingstongallery.com/",
+   "src": "Kingston Gallery",
+   "hours": "2:00 PM–4:00 PM",
+   "address": "450 Harrison Ave, No. 43, Boston, MA 02118",
+   "blurb": "Photographic Resource Center executive director Catherine LeComte-Lecce moderates the conversation.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://www.kingstongallery.com/"
   },
   {
    "date": "2027-01-18",
