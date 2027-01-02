@@ -1,7 +1,35 @@
 {
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "dept": "BPD",
  "stories": [
+  {
+   "id": "bos-0101-fenway-burbank-st-shooting",
+   "date": "2027-01-01",
+   "kind": "Shooting",
+   "area": "Fenway",
+   "dept": "BPD",
+   "headline": "Man shot on Burbank Street in the Fenway before dawn on New Year’s Day; no arrest",
+   "body": [
+    "A man was shot at 58 Burbank Street in the Fenway at about 5:51 a.m. on Friday, Jan. 1, The Boston Globe reported, citing Boston police. He was taken to a hospital. The Globe reported that his injuries were believed to be life-threatening; Boston 25 News, citing a police spokesperson, reported that the injuries were not life-threatening. Police have not released the man’s age.",
+    "No arrest had been made as of Friday, and the shooting remained under active investigation, according to the Globe. It was one of two shootings in Boston on New Year’s morning; less than two hours later, a man was found fatally shot near Blue Hill Avenue and Brookford Street in Dorchester. Police have not said whether the two are connected. Anyone with information can call Boston Police CrimeStoppers at 1-800-494-TIPS or text “TIP” to CRIME (27463)."
+   ],
+   "sources": [
+    [
+     "The Boston Globe, Jan. 1, 2027",
+     "https://www.bostonglobe.com/2027/01/01/metro/new-years-day-fatal-shooting-boston/"
+    ],
+    [
+     "Boston 25 News, Jan. 1, 2027",
+     "https://www.yahoo.com/news/articles/one-person-hospitalized-early-morning-134210536.html"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-bpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters BPD",
+    "credit": "The Boston Rambler",
+    "graphic": true
+   }
+  },
   {
    "id": "bos-0101-blue-hill-ave-homicide",
    "date": "2027-01-01",
@@ -1258,7 +1286,8 @@
    "next": "Arrest and charges",
    "sources": [
     "https://police.boston.gov/2027/01/01/boston-police-investigate-fatal-shooting-in-dorchester/",
-    "https://www.boston25news.com/news/local/man-dead-following-early-morning-shooting-dorchester-new-years-day/G5UTRVSCNJAINEWAWCFFLRAFSY/"
+    "https://www.boston25news.com/news/local/man-dead-following-early-morning-shooting-dorchester-new-years-day/G5UTRVSCNJAINEWAWCFFLRAFSY/",
+    "https://www.bostonglobe.com/2027/01/01/metro/new-years-day-fatal-shooting-boston/"
    ]
   },
   {
@@ -1278,6 +1307,26 @@
    "next": "Suffolk Superior Court arraignment (date not announced)",
    "sources": [
     "https://police.boston.gov/2026/12/30/investigation-update-two-suspects-arrested-following-an-armed-robbery-in-hyde-park/"
+   ]
+  },
+  {
+   "id": "bos-fenway-burbank-st-shooting",
+   "title": "Shooting at 58 Burbank Street, Fenway (Jan. 1)",
+   "area": "Fenway",
+   "opened": "2027-01-02",
+   "storyIds": [
+    "bos-0101-fenway-burbank-st-shooting"
+   ],
+   "status": "open: no arrest",
+   "watch": [
+    "arrest",
+    "charges",
+    "Boston police statements"
+   ],
+   "next": "Arrest and charges",
+   "sources": [
+    "https://www.bostonglobe.com/2027/01/01/metro/new-years-day-fatal-shooting-boston/",
+    "https://www.yahoo.com/news/articles/one-person-hospitalized-early-morning-134210536.html"
    ]
   }
  ]
