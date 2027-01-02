@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "boston",
   "timezone": "America/New_York",
-  "last_verified": "2027-01-01",
+  "last_verified": "2027-01-02",
   "events": [
     {
       "id": "world-oddities-boston-2027",
@@ -167,6 +167,28 @@
       "timezone": "America/New_York"
     },
     {
+      "id": "roxfilm-boston-2027",
+      "event_name": "Roxbury International Film Festival",
+      "event_type": "Film festival",
+      "venue": "2027 venues to be announced",
+      "actual_city_state": "Boston, MA",
+      "event_start": "2027-06-24",
+      "event_end": "2027-07-02",
+      "official_event_url": "https://www.roxfilmfest.com/2027festival",
+      "primary_ticket_url": "https://roxfilm2027passes.eventbrite.com/",
+      "ticket_status": "Organizer advertises early-bird passes; checkout unverified",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.roxfilmfest.com/2027festival",
+        "https://roxfilm2027passes.eventbrite.com/"
+      ],
+      "verified_at": "2027-01-02",
+      "timezone": "America/New_York",
+      "notes": "Organizer says early-bird pricing runs through March 31. Screening hours, opening sale timestamp and independently checked inventory were unavailable."
+    },
+    {
       "id": "morgan27",
       "event_name": "Morgan Wallen",
       "event_type": "Concert",
@@ -326,7 +348,7 @@
       "event_type": "Concert",
       "venue": "Fenway Park",
       "actual_city_state": "Boston, MA",
-      "event_start": "2027-07-31",
+      "event_start": "2027-07-31T17:30:00",
       "event_end": null,
       "official_event_url": "https://www.mlb.com/redsox/tickets/concerts/slipknot?partnerId=redirect-bos-slipknot",
       "primary_ticket_url": "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=46849&pid=9797380",
@@ -336,10 +358,11 @@
       "presale_end": null,
       "source_urls": [
         "https://www.mlb.com/redsox/tickets/concerts/slipknot?partnerId=redirect-bos-slipknot",
-        "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=46849&pid=9797380"
+        "https://mlb.tickets.com/?agency=RSXV_CONCERTS_MPV&orgid=46849&pid=9797380",
+        "https://www.livenation.com/event/vv177Z_KGkUJknox/slipknot-sic-est-stadium-tour"
       ],
-      "verified_at": "2027-01-01",
-      "notes": "The venue announcement names Bring Me The Horizon and Lorna Shore. Subject to city licensing. Organizer page gave no confirmed start time or sale-opening timestamp; inventory could not be independently checked.",
+      "verified_at": "2027-01-02",
+      "notes": "Live Nation lists a 5:30 PM show. Fenway lists Bring Me The Horizon and Lorna Shore and notes final city licensing. Inventory and opening sale timestamps were unconfirmed.",
       "timezone": "America/New_York"
     },
     {
@@ -415,6 +438,28 @@
       "notes": "All three performances at 7:00 PM ET. Gillette Stadium says face-value resale through Ticketmaster is expected nearer the shows. Sale-start times unconfirmed in reviewed sources."
     },
     {
+      "id": "lonely-seal-arlington-2027",
+      "event_name": "Lonely Seal International Film, Screenplay and Music Festival",
+      "event_type": "Film festival",
+      "venue": "Regent Theatre",
+      "actual_city_state": "Arlington, MA",
+      "event_start": "2027-08-25",
+      "event_end": "2027-08-29",
+      "official_event_url": "https://lonelysealfestival.com/",
+      "primary_ticket_url": null,
+      "ticket_status": "Dates announced; 2027 ticket on-sale unconfirmed",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://lonelysealfestival.com/",
+        "https://filmfreeway.com/lonelysealfestival"
+      ],
+      "verified_at": "2027-01-02",
+      "timezone": "America/New_York",
+      "notes": "The organizer confirms the 2027 venue and dates. Older venue event and ticket pages refer to the 2026 edition."
+    },
+    {
       "id": "kenny27",
       "event_name": "Kenny Chesney",
       "event_type": "Concert",
@@ -473,10 +518,10 @@
       "venue": "Shriners Auditorium",
       "actual_city_state": "Wilmington, MA",
       "event_start": "2027-09-17T16:00:00",
-      "event_end": "2027-09-19T19:00:00",
-      "official_event_url": "https://bostontattooconvention.com/",
+      "event_end": null,
+      "official_event_url": "https://bostontattooconvention.com/tc-events/boston-tattoo-convention-2026/",
       "primary_ticket_url": null,
-      "ticket_status": "Organizer homepage says on sale; linked checkout says sales open soon",
+      "ticket_status": "Organizer checkout says 2027 tickets will go on sale soon",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
@@ -486,9 +531,9 @@
         "https://bostontattooconvention.com/about/",
         "https://bostontattooconvention.com/schedule-of-events/"
       ],
-      "verified_at": "2026-12-25",
+      "verified_at": "2027-01-02",
       "timezone": "America/New_York",
-      "notes": "Schedule lists Friday 4 PM–midnight, Saturday noon–midnight, Sunday noon–7 PM. The conflicting checkout status prevents a verified purchase link."
+      "notes": "Organizer confirms Sept. 17–19 in Wilmington. The schedule and ticket page disagree on Sunday end time, so event end time is unconfirmed. The checkout shows no verified launch time."
     },
     {
       "id": "fan-expo-boston-2027",
