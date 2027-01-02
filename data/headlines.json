@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-02T07:35:00-05:00",
+ "asof": "2027-01-02T13:32:00-05:00",
  "items": [
   {
    "h": "Boston Celtic Music Festival Runs Jan. 14 to 17",
@@ -170,6 +170,16 @@
    "story": "bso-tchaikovsky-symphonies-2-5-symphony-hall-jan-2027",
    "town": "Boston",
    "date": "2026-12-31",
+   "rank": 5
+  },
+  {
+   "h": "GBH Outspoken Saturdays starts 2027 at the Boston Public Library, Jan. 9",
+   "sum": "A spoken word poetry event for emerging artists, 2:00 to 4:00 p.m., GBH Studio at the library in Copley Square.",
+   "outlet": "The Boston Rambler",
+   "url": "?story=gbh-outspoken-saturdays-january-2027-bpl",
+   "story": "gbh-outspoken-saturdays-january-2027-bpl",
+   "town": "Back Bay",
+   "date": "2027-01-02",
    "rank": 5
   }
  ]
